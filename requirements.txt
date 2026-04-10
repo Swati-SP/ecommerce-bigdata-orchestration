@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+seaborn
+pyspark
+streamlit
+apache-airflow==2.9.1

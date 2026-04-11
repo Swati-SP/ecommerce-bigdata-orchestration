@@ -467,3 +467,2459 @@
 2026-04-10 12:28:02.770528 - ✅ Analysis completed
 2026-04-10 12:28:02.770528 - 🎉 Pipeline completed successfully
 
+2026-04-11 10:03:09.423468 - 🚀 Pipeline started
+2026-04-11 10:03:12.055049 - ✅ Ingestion completed
+2026-04-11 10:03:13.044134 - ✅ Cleaning completed
+2026-04-11 10:03:14.033092 - ✅ Transformation completed
+2026-04-11 10:03:27.392756 - ❌ Error: Analysis failed
+
+2026-04-11 10:03:57.395939 - 🚀 Pipeline started
+2026-04-11 10:03:59.434510 - ✅ Ingestion completed
+2026-04-11 10:04:01.217819 - ✅ Cleaning completed
+2026-04-11 10:04:02.830971 - ✅ Transformation completed
+2026-04-11 10:04:07.575120 - ❌ Error: Analysis failed
+
+2026-04-11 10:04:37.576924 - 🚀 Pipeline started
+2026-04-11 10:04:38.547253 - ✅ Ingestion completed
+2026-04-11 10:04:39.338894 - ✅ Cleaning completed
+2026-04-11 10:04:40.173008 - ✅ Transformation completed
+2026-04-11 10:04:43.515037 - ❌ Error: Analysis failed
+
+2026-04-11 10:05:13.519413 - 🚀 Pipeline started
+2026-04-11 10:05:14.890601 - ✅ Ingestion completed
+2026-04-11 10:05:16.409831 - ✅ Cleaning completed
+2026-04-11 10:05:17.979270 - ✅ Transformation completed
+2026-04-11 10:05:24.517598 - ❌ Error: Analysis failed
+
+2026-04-11 10:05:54.527726 - 🚀 Pipeline started
+2026-04-11 10:05:55.920761 - ✅ Ingestion completed
+2026-04-11 10:05:57.831451 - ✅ Cleaning completed
+2026-04-11 10:05:59.427694 - ✅ Transformation completed
+2026-04-11 10:06:05.255242 - ❌ Error: Analysis failed
+
+2026-04-11 10:06:35.267629 - 🚀 Pipeline started
+2026-04-11 10:06:37.097178 - ✅ Ingestion completed
+2026-04-11 10:06:38.536810 - ✅ Cleaning completed
+2026-04-11 10:06:40.211737 - ✅ Transformation completed
+2026-04-11 10:06:46.426943 - ❌ Error: Analysis failed
+
+2026-04-11 10:07:16.433128 - 🚀 Pipeline started
+2026-04-11 10:07:17.335365 - ✅ Ingestion completed
+2026-04-11 10:07:18.135243 - ✅ Cleaning completed
+2026-04-11 10:07:18.933899 - ✅ Transformation completed
+2026-04-11 10:07:21.397472 - ❌ Error: Analysis failed
+
+2026-04-11 10:07:51.401010 - 🚀 Pipeline started
+2026-04-11 10:07:52.406529 - ✅ Ingestion completed
+2026-04-11 10:07:53.261987 - ✅ Cleaning completed
+2026-04-11 10:07:54.112063 - ✅ Transformation completed
+2026-04-11 10:07:56.612548 - ❌ Error: Analysis failed
+
+2026-04-11 10:08:26.621786 - 🚀 Pipeline started
+2026-04-11 10:08:27.491605 - ✅ Ingestion completed
+2026-04-11 10:08:28.287942 - ✅ Cleaning completed
+2026-04-11 10:08:29.103343 - ✅ Transformation completed
+2026-04-11 10:08:31.408629 - ❌ Error: Analysis failed
+
+2026-04-11 10:09:01.409656 - 🚀 Pipeline started
+2026-04-11 10:09:02.424373 - ✅ Ingestion completed
+2026-04-11 10:09:03.290132 - ✅ Cleaning completed
+2026-04-11 10:09:04.163888 - ✅ Transformation completed
+2026-04-11 10:09:06.536874 - ❌ Error: Analysis failed
+
+2026-04-11 10:09:36.545341 - 🚀 Pipeline started
+2026-04-11 10:09:37.500431 - ✅ Ingestion completed
+2026-04-11 10:09:38.232750 - ✅ Cleaning completed
+2026-04-11 10:09:39.068267 - ✅ Transformation completed
+2026-04-11 10:09:41.749111 - ❌ Error: Analysis failed
+
+2026-04-11 10:10:11.758185 - 🚀 Pipeline started
+2026-04-11 10:10:12.752182 - ✅ Ingestion completed
+2026-04-11 10:10:13.579000 - ✅ Cleaning completed
+2026-04-11 10:10:14.438613 - ✅ Transformation completed
+2026-04-11 10:10:17.286071 - ❌ Error: Analysis failed
+
+2026-04-11 10:10:47.290666 - 🚀 Pipeline started
+2026-04-11 10:10:48.220229 - ✅ Ingestion completed
+2026-04-11 10:10:49.009286 - ✅ Cleaning completed
+2026-04-11 10:10:49.856822 - ✅ Transformation completed
+2026-04-11 10:10:52.401794 - ❌ Error: Analysis failed
+
+2026-04-11 10:11:22.406947 - 🚀 Pipeline started
+2026-04-11 10:11:23.369995 - ✅ Ingestion completed
+2026-04-11 10:11:24.255112 - ✅ Cleaning completed
+2026-04-11 10:11:24.997626 - ✅ Transformation completed
+2026-04-11 10:11:27.555009 - ❌ Error: Analysis failed
+
+2026-04-11 10:11:57.556497 - 🚀 Pipeline started
+2026-04-11 10:11:58.571500 - ✅ Ingestion completed
+2026-04-11 10:11:59.449079 - ✅ Cleaning completed
+2026-04-11 10:12:00.340157 - ✅ Transformation completed
+2026-04-11 10:12:02.965072 - ❌ Error: Analysis failed
+
+2026-04-11 10:12:32.967628 - 🚀 Pipeline started
+2026-04-11 10:12:33.858343 - ✅ Ingestion completed
+2026-04-11 10:12:34.630492 - ✅ Cleaning completed
+2026-04-11 10:12:35.408206 - ✅ Transformation completed
+2026-04-11 10:12:37.872257 - ❌ Error: Analysis failed
+
+2026-04-11 10:13:07.879901 - 🚀 Pipeline started
+2026-04-11 10:13:08.791146 - ✅ Ingestion completed
+2026-04-11 10:13:09.590541 - ✅ Cleaning completed
+2026-04-11 10:13:10.378566 - ✅ Transformation completed
+2026-04-11 10:13:12.867907 - ❌ Error: Analysis failed
+
+2026-04-11 10:13:42.870109 - 🚀 Pipeline started
+2026-04-11 10:13:43.851653 - ✅ Ingestion completed
+2026-04-11 10:13:44.699603 - ✅ Cleaning completed
+2026-04-11 10:13:45.533333 - ✅ Transformation completed
+2026-04-11 10:13:48.086847 - ❌ Error: Analysis failed
+
+2026-04-11 10:14:18.089972 - 🚀 Pipeline started
+2026-04-11 10:14:19.017128 - ✅ Ingestion completed
+2026-04-11 10:14:19.816714 - ✅ Cleaning completed
+2026-04-11 10:14:20.652715 - ✅ Transformation completed
+2026-04-11 10:14:23.249524 - ❌ Error: Analysis failed
+
+2026-04-11 10:14:53.253154 - 🚀 Pipeline started
+2026-04-11 10:14:54.306909 - ✅ Ingestion completed
+2026-04-11 10:14:55.145331 - ✅ Cleaning completed
+2026-04-11 10:14:56.022724 - ✅ Transformation completed
+2026-04-11 10:14:58.835553 - ❌ Error: Analysis failed
+
+2026-04-11 10:15:28.838665 - 🚀 Pipeline started
+2026-04-11 10:15:29.767718 - ✅ Ingestion completed
+2026-04-11 10:15:30.591295 - ✅ Cleaning completed
+2026-04-11 10:15:31.399693 - ✅ Transformation completed
+2026-04-11 10:15:33.776110 - ❌ Error: Analysis failed
+
+2026-04-11 10:16:03.784302 - 🚀 Pipeline started
+2026-04-11 10:16:04.788276 - ✅ Ingestion completed
+2026-04-11 10:16:05.591698 - ✅ Cleaning completed
+2026-04-11 10:16:06.441741 - ✅ Transformation completed
+2026-04-11 10:16:08.696255 - ❌ Error: Analysis failed
+
+2026-04-11 10:16:38.700358 - 🚀 Pipeline started
+2026-04-11 10:16:39.624648 - ✅ Ingestion completed
+2026-04-11 10:16:40.413794 - ✅ Cleaning completed
+2026-04-11 10:16:41.231981 - ✅ Transformation completed
+2026-04-11 10:16:43.734280 - ❌ Error: Analysis failed
+
+2026-04-11 10:17:13.740868 - 🚀 Pipeline started
+2026-04-11 10:17:15.433425 - ✅ Ingestion completed
+2026-04-11 10:17:16.975556 - ✅ Cleaning completed
+2026-04-11 10:17:18.389338 - ✅ Transformation completed
+2026-04-11 10:17:21.635034 - ❌ Error: Analysis failed
+
+2026-04-11 10:17:51.641559 - 🚀 Pipeline started
+2026-04-11 10:17:52.594290 - ✅ Ingestion completed
+2026-04-11 10:17:53.342392 - ✅ Cleaning completed
+2026-04-11 10:17:54.136184 - ✅ Transformation completed
+2026-04-11 10:17:56.819326 - ❌ Error: Analysis failed
+
+2026-04-11 10:18:26.826726 - 🚀 Pipeline started
+2026-04-11 10:18:27.849943 - ✅ Ingestion completed
+2026-04-11 10:18:28.789106 - ✅ Cleaning completed
+2026-04-11 10:18:29.734278 - ✅ Transformation completed
+2026-04-11 10:18:32.639790 - ❌ Error: Analysis failed
+
+2026-04-11 10:19:02.643213 - 🚀 Pipeline started
+2026-04-11 10:19:03.758727 - ✅ Ingestion completed
+2026-04-11 10:19:04.771414 - ✅ Cleaning completed
+2026-04-11 10:19:05.828777 - ✅ Transformation completed
+2026-04-11 10:19:09.227829 - ❌ Error: Analysis failed
+
+2026-04-11 10:19:39.231741 - 🚀 Pipeline started
+2026-04-11 10:19:40.506153 - ✅ Ingestion completed
+2026-04-11 10:19:41.619959 - ✅ Cleaning completed
+2026-04-11 10:19:42.719788 - ✅ Transformation completed
+2026-04-11 10:19:45.720284 - ❌ Error: Analysis failed
+
+2026-04-11 10:20:15.724079 - 🚀 Pipeline started
+2026-04-11 10:20:16.787795 - ✅ Ingestion completed
+2026-04-11 10:20:17.694014 - ✅ Cleaning completed
+2026-04-11 10:20:18.714421 - ✅ Transformation completed
+2026-04-11 10:20:21.474750 - ❌ Error: Analysis failed
+
+2026-04-11 10:20:51.485785 - 🚀 Pipeline started
+2026-04-11 10:20:53.064365 - ✅ Ingestion completed
+2026-04-11 10:20:54.488475 - ✅ Cleaning completed
+2026-04-11 10:20:55.470109 - ✅ Transformation completed
+2026-04-11 10:20:58.743625 - ❌ Error: Analysis failed
+
+2026-04-11 10:21:28.750352 - 🚀 Pipeline started
+2026-04-11 10:21:29.782934 - ✅ Ingestion completed
+2026-04-11 10:21:30.676269 - ✅ Cleaning completed
+2026-04-11 10:21:31.602888 - ✅ Transformation completed
+2026-04-11 10:21:34.314756 - ❌ Error: Analysis failed
+
+2026-04-11 10:22:04.324764 - 🚀 Pipeline started
+2026-04-11 10:22:05.389340 - ✅ Ingestion completed
+2026-04-11 10:22:06.198229 - ✅ Cleaning completed
+2026-04-11 10:22:07.102764 - ✅ Transformation completed
+2026-04-11 10:22:09.655867 - ❌ Error: Analysis failed
+
+2026-04-11 10:22:39.661490 - 🚀 Pipeline started
+2026-04-11 10:22:40.654084 - ✅ Ingestion completed
+2026-04-11 10:22:41.504988 - ✅ Cleaning completed
+2026-04-11 10:22:42.321996 - ✅ Transformation completed
+2026-04-11 10:22:44.906571 - ❌ Error: Analysis failed
+
+2026-04-11 10:23:14.922516 - 🚀 Pipeline started
+2026-04-11 10:23:15.891709 - ✅ Ingestion completed
+2026-04-11 10:23:16.769592 - ✅ Cleaning completed
+2026-04-11 10:23:17.634592 - ✅ Transformation completed
+2026-04-11 10:23:20.207020 - ❌ Error: Analysis failed
+
+2026-04-11 10:23:50.220587 - 🚀 Pipeline started
+2026-04-11 10:23:51.194904 - ✅ Ingestion completed
+2026-04-11 10:23:52.037845 - ✅ Cleaning completed
+2026-04-11 10:23:52.902263 - ✅ Transformation completed
+2026-04-11 10:23:55.462130 - ❌ Error: Analysis failed
+
+2026-04-11 10:24:25.464385 - 🚀 Pipeline started
+2026-04-11 10:24:26.432357 - ✅ Ingestion completed
+2026-04-11 10:24:27.329511 - ✅ Cleaning completed
+2026-04-11 10:24:28.182166 - ✅ Transformation completed
+2026-04-11 10:24:30.825367 - ❌ Error: Analysis failed
+
+2026-04-11 10:25:00.830625 - 🚀 Pipeline started
+2026-04-11 10:25:01.868794 - ✅ Ingestion completed
+2026-04-11 10:25:02.817431 - ✅ Cleaning completed
+2026-04-11 10:25:03.674289 - ✅ Transformation completed
+2026-04-11 10:25:06.328804 - ❌ Error: Analysis failed
+
+2026-04-11 10:25:36.340170 - 🚀 Pipeline started
+2026-04-11 10:25:37.395766 - ✅ Ingestion completed
+2026-04-11 10:25:38.270402 - ✅ Cleaning completed
+2026-04-11 10:25:39.103374 - ✅ Transformation completed
+2026-04-11 10:25:41.858140 - ❌ Error: Analysis failed
+
+2026-04-11 10:26:11.867409 - 🚀 Pipeline started
+2026-04-11 10:26:12.867297 - ✅ Ingestion completed
+2026-04-11 10:26:13.780173 - ✅ Cleaning completed
+2026-04-11 10:26:14.654439 - ✅ Transformation completed
+2026-04-11 10:26:17.339285 - ❌ Error: Analysis failed
+
+2026-04-11 10:26:47.346648 - 🚀 Pipeline started
+2026-04-11 10:26:48.403589 - ✅ Ingestion completed
+2026-04-11 10:26:49.366800 - ✅ Cleaning completed
+2026-04-11 10:26:50.238818 - ✅ Transformation completed
+2026-04-11 10:26:53.026949 - ❌ Error: Analysis failed
+
+2026-04-11 10:27:23.029471 - 🚀 Pipeline started
+2026-04-11 10:27:24.018507 - ✅ Ingestion completed
+2026-04-11 10:27:24.887364 - ✅ Cleaning completed
+2026-04-11 10:27:25.738694 - ✅ Transformation completed
+2026-04-11 10:27:28.510084 - ❌ Error: Analysis failed
+
+2026-04-11 10:27:58.512117 - 🚀 Pipeline started
+2026-04-11 10:27:59.580612 - ✅ Ingestion completed
+2026-04-11 10:28:00.486093 - ✅ Cleaning completed
+2026-04-11 10:28:01.393998 - ✅ Transformation completed
+2026-04-11 10:28:04.324326 - ❌ Error: Analysis failed
+
+2026-04-11 10:28:34.333882 - 🚀 Pipeline started
+2026-04-11 10:28:35.335823 - ✅ Ingestion completed
+2026-04-11 10:28:36.257896 - ✅ Cleaning completed
+2026-04-11 10:28:37.116459 - ✅ Transformation completed
+2026-04-11 10:28:39.658481 - ❌ Error: Analysis failed
+
+2026-04-11 10:29:09.711590 - 🚀 Pipeline started
+2026-04-11 10:29:10.733451 - ✅ Ingestion completed
+2026-04-11 10:29:11.662812 - ✅ Cleaning completed
+2026-04-11 10:29:12.563792 - ✅ Transformation completed
+2026-04-11 10:29:15.449656 - ❌ Error: Analysis failed
+
+2026-04-11 10:29:45.463097 - 🚀 Pipeline started
+2026-04-11 10:29:46.526946 - ✅ Ingestion completed
+2026-04-11 10:29:47.433173 - ✅ Cleaning completed
+2026-04-11 10:29:48.425192 - ✅ Transformation completed
+2026-04-11 10:29:51.159890 - ❌ Error: Analysis failed
+
+2026-04-11 10:30:21.163802 - 🚀 Pipeline started
+2026-04-11 10:30:22.163377 - ✅ Ingestion completed
+2026-04-11 10:30:23.056999 - ✅ Cleaning completed
+2026-04-11 10:30:23.859529 - ✅ Transformation completed
+2026-04-11 10:30:26.542583 - ❌ Error: Analysis failed
+
+2026-04-11 10:30:56.546837 - 🚀 Pipeline started
+2026-04-11 10:30:57.549371 - ✅ Ingestion completed
+2026-04-11 10:30:58.346880 - ✅ Cleaning completed
+2026-04-11 10:30:59.188636 - ✅ Transformation completed
+2026-04-11 10:31:01.641353 - ❌ Error: Analysis failed
+
+2026-04-11 10:31:31.643922 - 🚀 Pipeline started
+2026-04-11 10:31:32.603917 - ✅ Ingestion completed
+2026-04-11 10:31:33.443841 - ✅ Cleaning completed
+2026-04-11 10:31:34.282202 - ✅ Transformation completed
+2026-04-11 10:31:36.973866 - ❌ Error: Analysis failed
+
+2026-04-11 10:32:06.975824 - 🚀 Pipeline started
+2026-04-11 10:32:07.954080 - ✅ Ingestion completed
+2026-04-11 10:32:08.794050 - ✅ Cleaning completed
+2026-04-11 10:32:09.678903 - ✅ Transformation completed
+2026-04-11 10:32:12.306232 - ❌ Error: Analysis failed
+
+2026-04-11 10:32:42.311026 - 🚀 Pipeline started
+2026-04-11 10:32:43.271120 - ✅ Ingestion completed
+2026-04-11 10:32:44.160975 - ✅ Cleaning completed
+2026-04-11 10:32:45.077123 - ✅ Transformation completed
+2026-04-11 10:32:47.687753 - ❌ Error: Analysis failed
+
+2026-04-11 10:33:17.700181 - 🚀 Pipeline started
+2026-04-11 10:33:18.681534 - ✅ Ingestion completed
+2026-04-11 10:33:19.592783 - ✅ Cleaning completed
+2026-04-11 10:33:20.491982 - ✅ Transformation completed
+2026-04-11 10:33:23.084193 - ❌ Error: Analysis failed
+
+2026-04-11 10:33:53.091468 - 🚀 Pipeline started
+2026-04-11 10:33:54.096348 - ✅ Ingestion completed
+2026-04-11 10:33:54.961505 - ✅ Cleaning completed
+2026-04-11 10:33:55.810142 - ✅ Transformation completed
+2026-04-11 10:33:58.372157 - ❌ Error: Analysis failed
+
+2026-04-11 10:34:28.374712 - 🚀 Pipeline started
+2026-04-11 10:34:29.348339 - ✅ Ingestion completed
+2026-04-11 10:34:30.213092 - ✅ Cleaning completed
+2026-04-11 10:34:31.089234 - ✅ Transformation completed
+2026-04-11 10:34:33.836593 - ❌ Error: Analysis failed
+
+2026-04-11 10:35:03.840006 - 🚀 Pipeline started
+2026-04-11 10:35:04.861709 - ✅ Ingestion completed
+2026-04-11 10:35:05.680813 - ✅ Cleaning completed
+2026-04-11 10:35:06.570080 - ✅ Transformation completed
+2026-04-11 10:35:10.092068 - ❌ Error: Analysis failed
+
+2026-04-11 10:35:40.096716 - 🚀 Pipeline started
+2026-04-11 10:35:41.127750 - ✅ Ingestion completed
+2026-04-11 10:35:42.008944 - ✅ Cleaning completed
+2026-04-11 10:35:42.849446 - ✅ Transformation completed
+2026-04-11 10:35:45.690603 - ❌ Error: Analysis failed
+
+2026-04-11 10:36:15.697047 - 🚀 Pipeline started
+2026-04-11 10:36:16.649576 - ✅ Ingestion completed
+2026-04-11 10:36:17.481959 - ✅ Cleaning completed
+2026-04-11 10:36:18.321563 - ✅ Transformation completed
+2026-04-11 10:36:20.976068 - ❌ Error: Analysis failed
+
+2026-04-11 10:36:50.978884 - 🚀 Pipeline started
+2026-04-11 10:36:51.980313 - ✅ Ingestion completed
+2026-04-11 10:36:52.902157 - ✅ Cleaning completed
+2026-04-11 10:36:53.788386 - ✅ Transformation completed
+2026-04-11 10:36:56.358429 - ❌ Error: Analysis failed
+
+2026-04-11 10:37:26.363076 - 🚀 Pipeline started
+2026-04-11 10:37:27.319111 - ✅ Ingestion completed
+2026-04-11 10:37:28.149185 - ✅ Cleaning completed
+2026-04-11 10:37:29.012734 - ✅ Transformation completed
+2026-04-11 10:37:31.630770 - ❌ Error: Analysis failed
+
+2026-04-11 10:38:01.639427 - 🚀 Pipeline started
+2026-04-11 10:38:02.733584 - ✅ Ingestion completed
+2026-04-11 10:38:03.649766 - ✅ Cleaning completed
+2026-04-11 10:38:04.589701 - ✅ Transformation completed
+2026-04-11 10:38:07.706841 - ❌ Error: Analysis failed
+
+2026-04-11 10:38:37.710729 - 🚀 Pipeline started
+2026-04-11 10:38:38.808595 - ✅ Ingestion completed
+2026-04-11 10:38:39.740675 - ✅ Cleaning completed
+2026-04-11 10:38:40.658100 - ✅ Transformation completed
+2026-04-11 10:38:43.294096 - ❌ Error: Analysis failed
+
+2026-04-11 10:39:13.297058 - 🚀 Pipeline started
+2026-04-11 10:39:14.308214 - ✅ Ingestion completed
+2026-04-11 10:39:15.285349 - ✅ Cleaning completed
+2026-04-11 10:39:16.145318 - ✅ Transformation completed
+2026-04-11 10:39:18.785625 - ❌ Error: Analysis failed
+
+2026-04-11 10:39:48.788942 - 🚀 Pipeline started
+2026-04-11 10:39:49.827606 - ✅ Ingestion completed
+2026-04-11 10:39:50.711838 - ✅ Cleaning completed
+2026-04-11 10:39:51.564257 - ✅ Transformation completed
+2026-04-11 10:39:54.309324 - ❌ Error: Analysis failed
+
+2026-04-11 10:40:24.314054 - 🚀 Pipeline started
+2026-04-11 10:40:25.244954 - ✅ Ingestion completed
+2026-04-11 10:40:26.089887 - ✅ Cleaning completed
+2026-04-11 10:40:26.968476 - ✅ Transformation completed
+2026-04-11 10:40:29.750705 - ❌ Error: Analysis failed
+
+2026-04-11 10:40:59.760562 - 🚀 Pipeline started
+2026-04-11 10:41:00.729573 - ✅ Ingestion completed
+2026-04-11 10:41:01.613374 - ✅ Cleaning completed
+2026-04-11 10:41:02.471346 - ✅ Transformation completed
+2026-04-11 10:41:05.117735 - ❌ Error: Analysis failed
+
+2026-04-11 10:41:35.120733 - 🚀 Pipeline started
+2026-04-11 10:41:36.120983 - ✅ Ingestion completed
+2026-04-11 10:41:37.031686 - ✅ Cleaning completed
+2026-04-11 10:41:37.886432 - ✅ Transformation completed
+2026-04-11 10:41:40.581283 - ❌ Error: Analysis failed
+
+2026-04-11 10:42:10.587038 - 🚀 Pipeline started
+2026-04-11 10:42:11.601024 - ✅ Ingestion completed
+2026-04-11 10:42:12.509209 - ✅ Cleaning completed
+2026-04-11 10:42:13.365585 - ✅ Transformation completed
+2026-04-11 10:42:16.146029 - ❌ Error: Analysis failed
+
+2026-04-11 10:42:46.158037 - 🚀 Pipeline started
+2026-04-11 10:42:47.192743 - ✅ Ingestion completed
+2026-04-11 10:42:48.130280 - ✅ Cleaning completed
+2026-04-11 10:42:49.014989 - ✅ Transformation completed
+2026-04-11 10:42:51.652562 - ❌ Error: Analysis failed
+
+2026-04-11 10:43:21.659554 - 🚀 Pipeline started
+2026-04-11 10:43:22.625874 - ✅ Ingestion completed
+2026-04-11 10:43:23.512324 - ✅ Cleaning completed
+2026-04-11 10:43:24.401340 - ✅ Transformation completed
+2026-04-11 10:43:27.351791 - ❌ Error: Analysis failed
+
+2026-04-11 10:43:57.355007 - 🚀 Pipeline started
+2026-04-11 10:43:58.431809 - ✅ Ingestion completed
+2026-04-11 10:43:59.287571 - ✅ Cleaning completed
+2026-04-11 10:44:00.313315 - ✅ Transformation completed
+2026-04-11 10:44:02.946494 - ❌ Error: Analysis failed
+
+2026-04-11 10:44:32.961811 - 🚀 Pipeline started
+2026-04-11 10:44:33.974631 - ✅ Ingestion completed
+2026-04-11 10:44:34.830378 - ✅ Cleaning completed
+2026-04-11 10:44:35.677157 - ✅ Transformation completed
+2026-04-11 10:44:38.309105 - ❌ Error: Analysis failed
+
+2026-04-11 10:45:08.318312 - 🚀 Pipeline started
+2026-04-11 10:45:09.293677 - ✅ Ingestion completed
+2026-04-11 10:45:10.141497 - ✅ Cleaning completed
+2026-04-11 10:45:10.986434 - ✅ Transformation completed
+2026-04-11 10:45:13.337676 - ❌ Error: Analysis failed
+
+2026-04-11 10:45:43.341940 - 🚀 Pipeline started
+2026-04-11 10:45:44.322061 - ✅ Ingestion completed
+2026-04-11 10:45:45.138049 - ✅ Cleaning completed
+2026-04-11 10:45:46.025470 - ✅ Transformation completed
+2026-04-11 10:45:48.405318 - ❌ Error: Analysis failed
+
+2026-04-11 10:46:18.407039 - 🚀 Pipeline started
+2026-04-11 10:46:19.369621 - ✅ Ingestion completed
+2026-04-11 10:46:20.248685 - ✅ Cleaning completed
+2026-04-11 10:46:21.174175 - ✅ Transformation completed
+2026-04-11 10:46:23.632245 - ❌ Error: Analysis failed
+
+2026-04-11 10:46:53.640186 - 🚀 Pipeline started
+2026-04-11 10:46:54.640095 - ✅ Ingestion completed
+2026-04-11 10:46:55.496271 - ✅ Cleaning completed
+2026-04-11 10:46:56.305337 - ✅ Transformation completed
+2026-04-11 10:46:58.732975 - ❌ Error: Analysis failed
+
+2026-04-11 10:47:28.736180 - 🚀 Pipeline started
+2026-04-11 10:47:29.874695 - ✅ Ingestion completed
+2026-04-11 10:47:30.756468 - ✅ Cleaning completed
+2026-04-11 10:47:31.711465 - ✅ Transformation completed
+2026-04-11 10:47:34.334992 - ❌ Error: Analysis failed
+
+2026-04-11 10:48:04.346763 - 🚀 Pipeline started
+2026-04-11 10:48:05.980103 - ✅ Ingestion completed
+2026-04-11 10:48:07.061978 - ✅ Cleaning completed
+2026-04-11 10:48:08.152317 - ✅ Transformation completed
+2026-04-11 10:48:11.079326 - ❌ Error: Analysis failed
+
+2026-04-11 10:48:41.086734 - 🚀 Pipeline started
+2026-04-11 10:48:42.135526 - ✅ Ingestion completed
+2026-04-11 10:48:43.005997 - ✅ Cleaning completed
+2026-04-11 10:48:43.689826 - ✅ Transformation completed
+2026-04-11 10:48:45.998049 - ❌ Error: Analysis failed
+
+2026-04-11 10:49:16.002725 - 🚀 Pipeline started
+2026-04-11 10:49:17.021838 - ✅ Ingestion completed
+2026-04-11 10:49:17.943952 - ✅ Cleaning completed
+2026-04-11 10:49:18.777589 - ✅ Transformation completed
+2026-04-11 10:49:21.314371 - ❌ Error: Analysis failed
+
+2026-04-11 10:49:51.317289 - 🚀 Pipeline started
+2026-04-11 10:49:52.221082 - ✅ Ingestion completed
+2026-04-11 10:49:53.092505 - ✅ Cleaning completed
+2026-04-11 10:49:53.900360 - ✅ Transformation completed
+2026-04-11 10:49:56.214839 - ❌ Error: Analysis failed
+
+2026-04-11 10:50:26.222306 - 🚀 Pipeline started
+2026-04-11 10:50:27.202748 - ✅ Ingestion completed
+2026-04-11 10:50:27.972206 - ✅ Cleaning completed
+2026-04-11 10:50:28.782649 - ✅ Transformation completed
+2026-04-11 10:50:31.110677 - ❌ Error: Analysis failed
+
+2026-04-11 10:51:01.117303 - 🚀 Pipeline started
+2026-04-11 10:51:02.019823 - ✅ Ingestion completed
+2026-04-11 10:51:02.808240 - ✅ Cleaning completed
+2026-04-11 10:51:03.568415 - ✅ Transformation completed
+2026-04-11 10:51:05.880557 - ❌ Error: Analysis failed
+
+2026-04-11 10:51:35.885024 - 🚀 Pipeline started
+2026-04-11 10:51:36.767603 - ✅ Ingestion completed
+2026-04-11 10:51:37.596945 - ✅ Cleaning completed
+2026-04-11 10:51:38.389212 - ✅ Transformation completed
+2026-04-11 10:51:40.892992 - ❌ Error: Analysis failed
+
+2026-04-11 10:52:10.896202 - 🚀 Pipeline started
+2026-04-11 10:52:11.869508 - ✅ Ingestion completed
+2026-04-11 10:52:12.673427 - ✅ Cleaning completed
+2026-04-11 10:52:13.464230 - ✅ Transformation completed
+2026-04-11 10:52:15.937105 - ❌ Error: Analysis failed
+
+2026-04-11 10:52:45.942785 - 🚀 Pipeline started
+2026-04-11 10:52:46.873091 - ✅ Ingestion completed
+2026-04-11 10:52:47.697843 - ✅ Cleaning completed
+2026-04-11 10:52:48.585259 - ✅ Transformation completed
+2026-04-11 10:52:51.215638 - ❌ Error: Analysis failed
+
+2026-04-11 10:53:21.220239 - 🚀 Pipeline started
+2026-04-11 10:53:22.160126 - ✅ Ingestion completed
+2026-04-11 10:53:23.008014 - ✅ Cleaning completed
+2026-04-11 10:53:23.833304 - ✅ Transformation completed
+2026-04-11 10:53:26.300371 - ❌ Error: Analysis failed
+
+2026-04-11 10:53:56.302761 - 🚀 Pipeline started
+2026-04-11 10:53:57.333140 - ✅ Ingestion completed
+2026-04-11 10:53:58.216356 - ✅ Cleaning completed
+2026-04-11 10:53:59.015772 - ✅ Transformation completed
+2026-04-11 10:54:01.360087 - ❌ Error: Analysis failed
+
+2026-04-11 10:54:31.365064 - 🚀 Pipeline started
+2026-04-11 10:54:32.296729 - ✅ Ingestion completed
+2026-04-11 10:54:33.185636 - ✅ Cleaning completed
+2026-04-11 10:54:33.982282 - ✅ Transformation completed
+2026-04-11 10:54:36.506372 - ❌ Error: Analysis failed
+
+2026-04-11 10:55:06.510772 - 🚀 Pipeline started
+2026-04-11 10:55:07.445442 - ✅ Ingestion completed
+2026-04-11 10:55:08.260396 - ✅ Cleaning completed
+2026-04-11 10:55:09.034178 - ✅ Transformation completed
+2026-04-11 10:55:11.377844 - ❌ Error: Analysis failed
+
+2026-04-11 10:55:41.383084 - 🚀 Pipeline started
+2026-04-11 10:55:42.329175 - ✅ Ingestion completed
+2026-04-11 10:55:43.169110 - ✅ Cleaning completed
+2026-04-11 10:55:43.949720 - ✅ Transformation completed
+2026-04-11 10:55:46.493926 - ❌ Error: Analysis failed
+
+2026-04-11 10:56:16.499782 - 🚀 Pipeline started
+2026-04-11 10:56:17.785002 - ✅ Ingestion completed
+2026-04-11 10:56:18.766952 - ✅ Cleaning completed
+2026-04-11 10:56:19.660410 - ✅ Transformation completed
+2026-04-11 10:56:22.159499 - ❌ Error: Analysis failed
+
+2026-04-11 10:56:52.163092 - 🚀 Pipeline started
+2026-04-11 10:56:53.084868 - ✅ Ingestion completed
+2026-04-11 10:56:53.899002 - ✅ Cleaning completed
+2026-04-11 10:56:54.696245 - ✅ Transformation completed
+2026-04-11 10:56:57.140553 - ❌ Error: Analysis failed
+
+2026-04-11 10:57:27.150058 - 🚀 Pipeline started
+2026-04-11 10:57:28.062214 - ✅ Ingestion completed
+2026-04-11 10:57:28.891383 - ✅ Cleaning completed
+2026-04-11 10:57:29.775748 - ✅ Transformation completed
+2026-04-11 10:57:32.197634 - ❌ Error: Analysis failed
+
+2026-04-11 10:58:02.200873 - 🚀 Pipeline started
+2026-04-11 10:58:03.105372 - ✅ Ingestion completed
+2026-04-11 10:58:03.844886 - ✅ Cleaning completed
+2026-04-11 10:58:04.593906 - ✅ Transformation completed
+2026-04-11 10:58:06.924507 - ❌ Error: Analysis failed
+
+2026-04-11 10:58:36.934468 - 🚀 Pipeline started
+2026-04-11 10:58:37.852792 - ✅ Ingestion completed
+2026-04-11 10:58:38.675434 - ✅ Cleaning completed
+2026-04-11 10:58:39.481187 - ✅ Transformation completed
+2026-04-11 10:58:41.965832 - ❌ Error: Analysis failed
+
+2026-04-11 10:59:11.971616 - 🚀 Pipeline started
+2026-04-11 10:59:14.997063 - ✅ Ingestion completed
+2026-04-11 10:59:18.072176 - ✅ Cleaning completed
+2026-04-11 10:59:20.871284 - ✅ Transformation completed
+2026-04-11 10:59:31.249749 - ❌ Error: Analysis failed
+
+2026-04-11 11:00:01.255537 - 🚀 Pipeline started
+2026-04-11 11:00:02.380806 - ✅ Ingestion completed
+2026-04-11 11:00:03.235974 - ✅ Cleaning completed
+2026-04-11 11:00:04.100657 - ✅ Transformation completed
+2026-04-11 11:00:06.728156 - ❌ Error: Analysis failed
+
+2026-04-11 11:00:36.737489 - 🚀 Pipeline started
+2026-04-11 11:00:37.658135 - ✅ Ingestion completed
+2026-04-11 11:00:38.492968 - ✅ Cleaning completed
+2026-04-11 11:00:39.200205 - ✅ Transformation completed
+2026-04-11 11:00:41.472014 - ❌ Error: Analysis failed
+
+2026-04-11 11:01:11.478964 - 🚀 Pipeline started
+2026-04-11 11:01:12.511041 - ✅ Ingestion completed
+2026-04-11 11:01:13.330688 - ✅ Cleaning completed
+2026-04-11 11:01:14.138123 - ✅ Transformation completed
+2026-04-11 11:01:16.609971 - ❌ Error: Analysis failed
+
+2026-04-11 11:01:46.612070 - 🚀 Pipeline started
+2026-04-11 11:01:47.583637 - ✅ Ingestion completed
+2026-04-11 11:01:48.377014 - ✅ Cleaning completed
+2026-04-11 11:01:49.156676 - ✅ Transformation completed
+2026-04-11 11:01:51.806017 - ❌ Error: Analysis failed
+
+2026-04-11 11:02:21.807469 - 🚀 Pipeline started
+2026-04-11 11:02:22.795449 - ✅ Ingestion completed
+2026-04-11 11:02:23.623280 - ✅ Cleaning completed
+2026-04-11 11:02:24.437858 - ✅ Transformation completed
+2026-04-11 11:02:26.921237 - ❌ Error: Analysis failed
+
+2026-04-11 11:02:56.924595 - 🚀 Pipeline started
+2026-04-11 11:02:57.892674 - ✅ Ingestion completed
+2026-04-11 11:02:58.703908 - ✅ Cleaning completed
+2026-04-11 11:02:59.516757 - ✅ Transformation completed
+2026-04-11 11:03:02.314863 - ❌ Error: Analysis failed
+
+2026-04-11 11:03:32.317640 - 🚀 Pipeline started
+2026-04-11 11:03:33.291137 - ✅ Ingestion completed
+2026-04-11 11:03:34.080552 - ✅ Cleaning completed
+2026-04-11 11:03:34.901912 - ✅ Transformation completed
+2026-04-11 11:03:37.659653 - ❌ Error: Analysis failed
+
+2026-04-11 11:04:07.665228 - 🚀 Pipeline started
+2026-04-11 11:04:08.638408 - ✅ Ingestion completed
+2026-04-11 11:04:09.523951 - ✅ Cleaning completed
+2026-04-11 11:04:10.401544 - ✅ Transformation completed
+2026-04-11 11:04:13.092259 - ❌ Error: Analysis failed
+
+2026-04-11 11:04:43.100986 - 🚀 Pipeline started
+2026-04-11 11:04:44.046163 - ✅ Ingestion completed
+2026-04-11 11:04:44.920832 - ✅ Cleaning completed
+2026-04-11 11:04:45.756038 - ✅ Transformation completed
+2026-04-11 11:04:48.542670 - ❌ Error: Analysis failed
+
+2026-04-11 11:05:18.566468 - 🚀 Pipeline started
+2026-04-11 11:05:19.535820 - ✅ Ingestion completed
+2026-04-11 11:05:20.383150 - ✅ Cleaning completed
+2026-04-11 11:05:21.235375 - ✅ Transformation completed
+2026-04-11 11:05:23.870174 - ❌ Error: Analysis failed
+
+2026-04-11 11:05:53.871335 - 🚀 Pipeline started
+2026-04-11 11:05:54.844441 - ✅ Ingestion completed
+2026-04-11 11:05:55.690843 - ✅ Cleaning completed
+2026-04-11 11:05:56.561118 - ✅ Transformation completed
+2026-04-11 11:05:59.159160 - ❌ Error: Analysis failed
+
+2026-04-11 11:06:29.162433 - 🚀 Pipeline started
+2026-04-11 11:06:30.193182 - ✅ Ingestion completed
+2026-04-11 11:06:31.051704 - ✅ Cleaning completed
+2026-04-11 11:06:31.889201 - ✅ Transformation completed
+2026-04-11 11:06:34.468159 - ❌ Error: Analysis failed
+
+2026-04-11 11:07:04.472811 - 🚀 Pipeline started
+2026-04-11 11:07:05.412968 - ✅ Ingestion completed
+2026-04-11 11:07:06.274920 - ✅ Cleaning completed
+2026-04-11 11:07:07.140535 - ✅ Transformation completed
+2026-04-11 11:07:09.880822 - ❌ Error: Analysis failed
+
+2026-04-11 11:07:39.883615 - 🚀 Pipeline started
+2026-04-11 11:07:40.892567 - ✅ Ingestion completed
+2026-04-11 11:07:41.684118 - ✅ Cleaning completed
+2026-04-11 11:07:42.617420 - ✅ Transformation completed
+2026-04-11 11:07:45.271936 - ❌ Error: Analysis failed
+
+2026-04-11 11:08:15.275692 - 🚀 Pipeline started
+2026-04-11 11:08:16.196965 - ✅ Ingestion completed
+2026-04-11 11:08:17.057838 - ✅ Cleaning completed
+2026-04-11 11:08:17.916408 - ✅ Transformation completed
+2026-04-11 11:08:20.510451 - ❌ Error: Analysis failed
+
+2026-04-11 11:08:50.513415 - 🚀 Pipeline started
+2026-04-11 11:08:51.427273 - ✅ Ingestion completed
+2026-04-11 11:08:52.272606 - ✅ Cleaning completed
+2026-04-11 11:08:53.134191 - ✅ Transformation completed
+2026-04-11 11:08:55.701553 - ❌ Error: Analysis failed
+
+2026-04-11 11:09:25.703452 - 🚀 Pipeline started
+2026-04-11 11:09:26.707414 - ✅ Ingestion completed
+2026-04-11 11:09:27.617500 - ✅ Cleaning completed
+2026-04-11 11:09:28.518349 - ✅ Transformation completed
+2026-04-11 11:09:31.242616 - ❌ Error: Analysis failed
+
+2026-04-11 11:10:01.243980 - 🚀 Pipeline started
+2026-04-11 11:10:02.372137 - ✅ Ingestion completed
+2026-04-11 11:10:03.274328 - ✅ Cleaning completed
+2026-04-11 11:10:04.189590 - ✅ Transformation completed
+2026-04-11 11:10:06.612341 - ❌ Error: Analysis failed
+
+2026-04-11 11:10:36.614758 - 🚀 Pipeline started
+2026-04-11 11:10:37.579235 - ✅ Ingestion completed
+2026-04-11 11:10:38.476352 - ✅ Cleaning completed
+2026-04-11 11:10:39.353162 - ✅ Transformation completed
+2026-04-11 11:10:41.948806 - ❌ Error: Analysis failed
+
+2026-04-11 11:11:11.957238 - 🚀 Pipeline started
+2026-04-11 11:11:12.933029 - ✅ Ingestion completed
+2026-04-11 11:11:13.819910 - ✅ Cleaning completed
+2026-04-11 11:11:14.674505 - ✅ Transformation completed
+2026-04-11 11:11:17.099080 - ❌ Error: Analysis failed
+
+2026-04-11 11:11:47.104795 - 🚀 Pipeline started
+2026-04-11 11:11:48.109115 - ✅ Ingestion completed
+2026-04-11 11:11:49.013126 - ✅ Cleaning completed
+2026-04-11 11:11:49.888031 - ✅ Transformation completed
+2026-04-11 11:11:52.362412 - ❌ Error: Analysis failed
+
+2026-04-11 11:12:22.365257 - 🚀 Pipeline started
+2026-04-11 11:12:23.388956 - ✅ Ingestion completed
+2026-04-11 11:12:24.289286 - ✅ Cleaning completed
+2026-04-11 11:12:25.147332 - ✅ Transformation completed
+2026-04-11 11:12:27.821760 - ❌ Error: Analysis failed
+
+2026-04-11 11:12:57.830623 - 🚀 Pipeline started
+2026-04-11 11:12:58.815886 - ✅ Ingestion completed
+2026-04-11 11:12:59.673635 - ✅ Cleaning completed
+2026-04-11 11:13:00.493237 - ✅ Transformation completed
+2026-04-11 11:13:03.596653 - ❌ Error: Analysis failed
+
+2026-04-11 11:13:33.602131 - 🚀 Pipeline started
+2026-04-11 11:13:34.545433 - ✅ Ingestion completed
+2026-04-11 11:13:35.394508 - ✅ Cleaning completed
+2026-04-11 11:13:36.233679 - ✅ Transformation completed
+2026-04-11 11:13:38.782379 - ❌ Error: Analysis failed
+
+2026-04-11 11:14:08.786047 - 🚀 Pipeline started
+2026-04-11 11:14:09.771180 - ✅ Ingestion completed
+2026-04-11 11:14:10.654714 - ✅ Cleaning completed
+2026-04-11 11:14:11.537471 - ✅ Transformation completed
+2026-04-11 11:14:14.151268 - ❌ Error: Analysis failed
+
+2026-04-11 11:14:44.154540 - 🚀 Pipeline started
+2026-04-11 11:14:45.057854 - ✅ Ingestion completed
+2026-04-11 11:14:45.935521 - ✅ Cleaning completed
+2026-04-11 11:14:46.814192 - ✅ Transformation completed
+2026-04-11 11:14:49.454570 - ❌ Error: Analysis failed
+
+2026-04-11 11:15:19.462186 - 🚀 Pipeline started
+2026-04-11 11:15:20.441239 - ✅ Ingestion completed
+2026-04-11 11:15:21.281274 - ✅ Cleaning completed
+2026-04-11 11:15:22.092199 - ✅ Transformation completed
+2026-04-11 11:15:24.614944 - ❌ Error: Analysis failed
+
+2026-04-11 11:15:54.623558 - 🚀 Pipeline started
+2026-04-11 11:15:55.581847 - ✅ Ingestion completed
+2026-04-11 11:15:56.425133 - ✅ Cleaning completed
+2026-04-11 11:15:57.323577 - ✅ Transformation completed
+2026-04-11 11:15:59.951597 - ❌ Error: Analysis failed
+
+2026-04-11 11:16:29.955102 - 🚀 Pipeline started
+2026-04-11 11:16:30.866070 - ✅ Ingestion completed
+2026-04-11 11:16:31.739836 - ✅ Cleaning completed
+2026-04-11 11:16:32.591942 - ✅ Transformation completed
+2026-04-11 11:16:35.255200 - ❌ Error: Analysis failed
+
+2026-04-11 11:17:05.269555 - 🚀 Pipeline started
+2026-04-11 11:17:06.217399 - ✅ Ingestion completed
+2026-04-11 11:17:07.077159 - ✅ Cleaning completed
+2026-04-11 11:17:07.920558 - ✅ Transformation completed
+2026-04-11 11:17:10.469996 - ❌ Error: Analysis failed
+
+2026-04-11 11:17:40.472935 - 🚀 Pipeline started
+2026-04-11 11:17:41.426209 - ✅ Ingestion completed
+2026-04-11 11:17:42.286344 - ✅ Cleaning completed
+2026-04-11 11:17:43.130532 - ✅ Transformation completed
+2026-04-11 11:17:45.729937 - ❌ Error: Analysis failed
+
+2026-04-11 11:18:15.733132 - 🚀 Pipeline started
+2026-04-11 11:18:16.914685 - ✅ Ingestion completed
+2026-04-11 11:18:17.904721 - ✅ Cleaning completed
+2026-04-11 11:18:18.961137 - ✅ Transformation completed
+2026-04-11 11:18:21.960263 - ❌ Error: Analysis failed
+
+2026-04-11 11:18:51.964361 - 🚀 Pipeline started
+2026-04-11 11:18:52.944326 - ✅ Ingestion completed
+2026-04-11 11:18:53.749596 - ✅ Cleaning completed
+2026-04-11 11:18:54.643104 - ✅ Transformation completed
+2026-04-11 11:18:57.561798 - ❌ Error: Analysis failed
+
+2026-04-11 11:19:27.565415 - 🚀 Pipeline started
+2026-04-11 11:19:28.528871 - ✅ Ingestion completed
+2026-04-11 11:19:29.350044 - ✅ Cleaning completed
+2026-04-11 11:19:30.138452 - ✅ Transformation completed
+2026-04-11 11:19:32.781348 - ❌ Error: Analysis failed
+
+2026-04-11 11:20:02.786389 - 🚀 Pipeline started
+2026-04-11 11:20:03.697704 - ✅ Ingestion completed
+2026-04-11 11:20:04.513417 - ✅ Cleaning completed
+2026-04-11 11:20:05.337548 - ✅ Transformation completed
+2026-04-11 11:20:07.784025 - ❌ Error: Analysis failed
+
+2026-04-11 11:20:37.786785 - 🚀 Pipeline started
+2026-04-11 11:20:38.751941 - ✅ Ingestion completed
+2026-04-11 11:20:39.572928 - ✅ Cleaning completed
+2026-04-11 11:20:40.374033 - ✅ Transformation completed
+2026-04-11 11:20:42.817520 - ❌ Error: Analysis failed
+
+2026-04-11 11:21:12.819615 - 🚀 Pipeline started
+2026-04-11 11:21:13.787429 - ✅ Ingestion completed
+2026-04-11 11:21:14.605100 - ✅ Cleaning completed
+2026-04-11 11:21:15.406205 - ✅ Transformation completed
+2026-04-11 11:21:17.871663 - ❌ Error: Analysis failed
+
+2026-04-11 11:21:47.876081 - 🚀 Pipeline started
+2026-04-11 11:21:48.794145 - ✅ Ingestion completed
+2026-04-11 11:21:49.625472 - ✅ Cleaning completed
+2026-04-11 11:21:50.443677 - ✅ Transformation completed
+2026-04-11 11:21:52.808803 - ❌ Error: Analysis failed
+
+2026-04-11 11:22:22.809916 - 🚀 Pipeline started
+2026-04-11 11:22:23.746045 - ✅ Ingestion completed
+2026-04-11 11:22:24.539392 - ✅ Cleaning completed
+2026-04-11 11:22:25.242608 - ✅ Transformation completed
+2026-04-11 11:22:27.412484 - ❌ Error: Analysis failed
+
+2026-04-11 11:22:57.416725 - 🚀 Pipeline started
+2026-04-11 11:22:58.314609 - ✅ Ingestion completed
+2026-04-11 11:22:59.102827 - ✅ Cleaning completed
+2026-04-11 11:22:59.966241 - ✅ Transformation completed
+2026-04-11 11:23:02.198705 - ❌ Error: Analysis failed
+
+2026-04-11 11:23:32.259795 - 🚀 Pipeline started
+2026-04-11 11:23:33.184182 - ✅ Ingestion completed
+2026-04-11 11:23:33.995002 - ✅ Cleaning completed
+2026-04-11 11:23:34.833824 - ✅ Transformation completed
+2026-04-11 11:23:37.108152 - ❌ Error: Analysis failed
+
+2026-04-11 11:24:07.111211 - 🚀 Pipeline started
+2026-04-11 11:24:07.991127 - ✅ Ingestion completed
+2026-04-11 11:24:08.743110 - ✅ Cleaning completed
+2026-04-11 11:24:09.564043 - ✅ Transformation completed
+2026-04-11 11:24:11.995163 - ❌ Error: Analysis failed
+
+2026-04-11 11:24:41.999467 - 🚀 Pipeline started
+2026-04-11 11:24:42.898725 - ✅ Ingestion completed
+2026-04-11 11:24:43.653505 - ✅ Cleaning completed
+2026-04-11 11:24:44.457817 - ✅ Transformation completed
+2026-04-11 11:24:46.825613 - ❌ Error: Analysis failed
+
+2026-04-11 11:25:16.838022 - 🚀 Pipeline started
+2026-04-11 11:25:17.795389 - ✅ Ingestion completed
+2026-04-11 11:25:18.591936 - ✅ Cleaning completed
+2026-04-11 11:25:19.413985 - ✅ Transformation completed
+2026-04-11 11:25:21.812720 - ❌ Error: Analysis failed
+
+2026-04-11 11:25:51.825899 - 🚀 Pipeline started
+2026-04-11 11:25:52.738003 - ✅ Ingestion completed
+2026-04-11 11:25:53.487485 - ✅ Cleaning completed
+2026-04-11 11:25:54.279125 - ✅ Transformation completed
+2026-04-11 11:25:56.644187 - ❌ Error: Analysis failed
+
+2026-04-11 11:26:26.646654 - 🚀 Pipeline started
+2026-04-11 11:26:27.555486 - ✅ Ingestion completed
+2026-04-11 11:26:28.340046 - ✅ Cleaning completed
+2026-04-11 11:26:29.180880 - ✅ Transformation completed
+2026-04-11 11:26:31.550776 - ❌ Error: Analysis failed
+
+2026-04-11 11:27:40.694349 - 🚀 Pipeline started
+2026-04-11 11:27:42.273233 - ✅ Ingestion completed
+2026-04-11 11:27:43.115696 - ✅ Cleaning completed
+2026-04-11 11:27:43.872659 - ✅ Transformation completed
+2026-04-11 11:27:46.096949 - ❌ Error: Analysis failed
+
+2026-04-11 11:28:16.103322 - 🚀 Pipeline started
+2026-04-11 11:28:16.994468 - ✅ Ingestion completed
+2026-04-11 11:28:17.768987 - ✅ Cleaning completed
+2026-04-11 11:28:18.553349 - ✅ Transformation completed
+2026-04-11 11:28:20.945833 - ❌ Error: Analysis failed
+
+2026-04-11 11:28:50.947881 - 🚀 Pipeline started
+2026-04-11 11:28:51.843846 - ✅ Ingestion completed
+2026-04-11 11:28:52.638722 - ✅ Cleaning completed
+2026-04-11 11:28:53.459188 - ✅ Transformation completed
+2026-04-11 11:28:55.839203 - ❌ Error: Analysis failed
+
+2026-04-11 11:29:25.844880 - 🚀 Pipeline started
+2026-04-11 11:29:26.779490 - ✅ Ingestion completed
+2026-04-11 11:29:27.584997 - ✅ Cleaning completed
+2026-04-11 11:29:28.397111 - ✅ Transformation completed
+2026-04-11 11:29:30.798592 - ❌ Error: Analysis failed
+
+2026-04-11 11:30:00.802273 - 🚀 Pipeline started
+2026-04-11 11:30:01.658788 - ✅ Ingestion completed
+2026-04-11 11:30:02.422994 - ✅ Cleaning completed
+2026-04-11 11:30:03.187958 - ✅ Transformation completed
+2026-04-11 11:30:05.417575 - ❌ Error: Analysis failed
+
+2026-04-11 11:30:35.423935 - 🚀 Pipeline started
+2026-04-11 11:30:36.329724 - ✅ Ingestion completed
+2026-04-11 11:30:37.193842 - ✅ Cleaning completed
+2026-04-11 11:30:38.004952 - ✅ Transformation completed
+2026-04-11 11:30:40.514977 - ❌ Error: Analysis failed
+
+2026-04-11 11:31:10.516698 - 🚀 Pipeline started
+2026-04-11 11:31:11.450467 - ✅ Ingestion completed
+2026-04-11 11:31:12.315298 - ✅ Cleaning completed
+2026-04-11 11:31:13.137365 - ✅ Transformation completed
+2026-04-11 11:31:15.722899 - ❌ Error: Analysis failed
+
+2026-04-11 11:31:45.725107 - 🚀 Pipeline started
+2026-04-11 11:31:46.728197 - ✅ Ingestion completed
+2026-04-11 11:31:47.593116 - ✅ Cleaning completed
+2026-04-11 11:31:48.501470 - ✅ Transformation completed
+2026-04-11 11:31:51.160478 - ❌ Error: Analysis failed
+
+2026-04-11 11:32:21.167431 - 🚀 Pipeline started
+2026-04-11 11:32:22.135910 - ✅ Ingestion completed
+2026-04-11 11:32:22.879530 - ✅ Cleaning completed
+2026-04-11 11:32:23.658453 - ✅ Transformation completed
+2026-04-11 11:32:26.328328 - ❌ Error: Analysis failed
+
+2026-04-11 11:32:56.340099 - 🚀 Pipeline started
+2026-04-11 11:32:57.285340 - ✅ Ingestion completed
+2026-04-11 11:32:58.053960 - ✅ Cleaning completed
+2026-04-11 11:32:58.829446 - ✅ Transformation completed
+2026-04-11 11:33:01.174909 - ❌ Error: Analysis failed
+
+2026-04-11 11:33:31.177711 - 🚀 Pipeline started
+2026-04-11 11:33:32.191856 - ✅ Ingestion completed
+2026-04-11 11:33:33.078595 - ✅ Cleaning completed
+2026-04-11 11:33:33.898527 - ✅ Transformation completed
+2026-04-11 11:33:36.424228 - ❌ Error: Analysis failed
+
+2026-04-11 11:34:06.427499 - 🚀 Pipeline started
+2026-04-11 11:34:07.415705 - ✅ Ingestion completed
+2026-04-11 11:34:08.231569 - ✅ Cleaning completed
+2026-04-11 11:34:09.120021 - ✅ Transformation completed
+2026-04-11 11:34:11.760070 - ❌ Error: Analysis failed
+
+2026-04-11 11:34:41.762906 - 🚀 Pipeline started
+2026-04-11 11:34:42.779037 - ✅ Ingestion completed
+2026-04-11 11:34:43.668767 - ✅ Cleaning completed
+2026-04-11 11:34:44.668574 - ✅ Transformation completed
+2026-04-11 11:34:47.428119 - ❌ Error: Analysis failed
+
+2026-04-11 11:35:17.431241 - 🚀 Pipeline started
+2026-04-11 11:35:19.251235 - ✅ Ingestion completed
+2026-04-11 11:35:21.039761 - ✅ Cleaning completed
+2026-04-11 11:35:22.684989 - ✅ Transformation completed
+2026-04-11 11:35:27.999123 - ❌ Error: Analysis failed
+
+2026-04-11 11:35:58.002852 - 🚀 Pipeline started
+2026-04-11 11:35:58.764552 - ✅ Ingestion completed
+2026-04-11 11:35:59.504905 - ✅ Cleaning completed
+2026-04-11 11:36:00.211472 - ✅ Transformation completed
+2026-04-11 11:36:02.311551 - ❌ Error: Analysis failed
+
+2026-04-11 11:36:32.314321 - 🚀 Pipeline started
+2026-04-11 11:36:33.165527 - ✅ Ingestion completed
+2026-04-11 11:36:33.850087 - ✅ Cleaning completed
+2026-04-11 11:36:34.562980 - ✅ Transformation completed
+2026-04-11 11:36:36.606423 - ❌ Error: Analysis failed
+
+2026-04-11 11:37:06.611487 - 🚀 Pipeline started
+2026-04-11 11:37:07.492291 - ✅ Ingestion completed
+2026-04-11 11:37:08.303593 - ✅ Cleaning completed
+2026-04-11 11:37:09.059491 - ✅ Transformation completed
+2026-04-11 11:37:11.211464 - ❌ Error: Analysis failed
+
+2026-04-11 11:37:41.215158 - 🚀 Pipeline started
+2026-04-11 11:37:42.090987 - ✅ Ingestion completed
+2026-04-11 11:37:42.822676 - ✅ Cleaning completed
+2026-04-11 11:37:43.505692 - ✅ Transformation completed
+2026-04-11 11:37:45.348288 - ❌ Error: Analysis failed
+
+2026-04-11 11:38:15.350058 - 🚀 Pipeline started
+2026-04-11 11:38:16.114232 - ✅ Ingestion completed
+2026-04-11 11:38:16.756301 - ✅ Cleaning completed
+2026-04-11 11:38:17.446048 - ✅ Transformation completed
+2026-04-11 11:38:19.352928 - ❌ Error: Analysis failed
+
+2026-04-11 11:38:49.361733 - 🚀 Pipeline started
+2026-04-11 11:38:50.169730 - ✅ Ingestion completed
+2026-04-11 11:38:50.803028 - ✅ Cleaning completed
+2026-04-11 11:38:51.451573 - ✅ Transformation completed
+2026-04-11 11:38:53.601067 - ❌ Error: Analysis failed
+
+2026-04-11 11:39:23.602267 - 🚀 Pipeline started
+2026-04-11 11:39:24.426514 - ✅ Ingestion completed
+2026-04-11 11:39:25.147638 - ✅ Cleaning completed
+2026-04-11 11:39:25.809136 - ✅ Transformation completed
+2026-04-11 11:39:27.825583 - ❌ Error: Analysis failed
+
+2026-04-11 11:39:57.831521 - 🚀 Pipeline started
+2026-04-11 11:39:58.695478 - ✅ Ingestion completed
+2026-04-11 11:39:59.365859 - ✅ Cleaning completed
+2026-04-11 11:40:00.017177 - ✅ Transformation completed
+2026-04-11 11:40:01.893324 - ❌ Error: Analysis failed
+
+2026-04-11 11:40:31.895667 - 🚀 Pipeline started
+2026-04-11 11:40:32.687254 - ✅ Ingestion completed
+2026-04-11 11:40:33.345329 - ✅ Cleaning completed
+2026-04-11 11:40:34.019379 - ✅ Transformation completed
+2026-04-11 11:40:35.967040 - ❌ Error: Analysis failed
+
+2026-04-11 11:41:05.974608 - 🚀 Pipeline started
+2026-04-11 11:41:06.774013 - ✅ Ingestion completed
+2026-04-11 11:41:07.508833 - ✅ Cleaning completed
+2026-04-11 11:41:08.242239 - ✅ Transformation completed
+2026-04-11 11:41:10.189168 - ❌ Error: Analysis failed
+
+2026-04-11 11:41:40.194238 - 🚀 Pipeline started
+2026-04-11 11:41:41.020706 - ✅ Ingestion completed
+2026-04-11 11:41:41.712202 - ✅ Cleaning completed
+2026-04-11 11:41:42.387040 - ✅ Transformation completed
+2026-04-11 11:41:44.393450 - ❌ Error: Analysis failed
+
+2026-04-11 11:42:14.394384 - 🚀 Pipeline started
+2026-04-11 11:42:15.319533 - ✅ Ingestion completed
+2026-04-11 11:42:15.996122 - ✅ Cleaning completed
+2026-04-11 11:42:16.766662 - ✅ Transformation completed
+2026-04-11 11:42:18.835052 - ❌ Error: Analysis failed
+
+2026-04-11 11:42:48.837628 - 🚀 Pipeline started
+2026-04-11 11:42:49.708071 - ✅ Ingestion completed
+2026-04-11 11:42:50.379739 - ✅ Cleaning completed
+2026-04-11 11:42:51.045327 - ✅ Transformation completed
+2026-04-11 11:42:53.023308 - ❌ Error: Analysis failed
+
+2026-04-11 11:43:23.024030 - 🚀 Pipeline started
+2026-04-11 11:43:23.818363 - ✅ Ingestion completed
+2026-04-11 11:43:24.452682 - ✅ Cleaning completed
+2026-04-11 11:43:25.134754 - ✅ Transformation completed
+2026-04-11 11:43:27.114223 - ❌ Error: Analysis failed
+
+2026-04-11 11:43:57.115494 - 🚀 Pipeline started
+2026-04-11 11:43:57.989570 - ✅ Ingestion completed
+2026-04-11 11:43:58.740074 - ✅ Cleaning completed
+2026-04-11 11:43:59.431372 - ✅ Transformation completed
+2026-04-11 11:44:01.253373 - ❌ Error: Analysis failed
+
+2026-04-11 11:44:31.257931 - 🚀 Pipeline started
+2026-04-11 11:44:32.038801 - ✅ Ingestion completed
+2026-04-11 11:44:32.706261 - ✅ Cleaning completed
+2026-04-11 11:44:33.378318 - ✅ Transformation completed
+2026-04-11 11:44:35.341608 - ❌ Error: Analysis failed
+
+2026-04-11 11:45:05.353960 - 🚀 Pipeline started
+2026-04-11 11:45:06.169109 - ✅ Ingestion completed
+2026-04-11 11:45:06.925780 - ✅ Cleaning completed
+2026-04-11 11:45:07.595723 - ✅ Transformation completed
+2026-04-11 11:45:09.564566 - ❌ Error: Analysis failed
+
+2026-04-11 11:45:39.579179 - 🚀 Pipeline started
+2026-04-11 11:45:40.345578 - ✅ Ingestion completed
+2026-04-11 11:45:41.017461 - ✅ Cleaning completed
+2026-04-11 11:45:41.747955 - ✅ Transformation completed
+2026-04-11 11:45:43.688091 - ❌ Error: Analysis failed
+
+2026-04-11 11:46:13.689361 - 🚀 Pipeline started
+2026-04-11 11:46:14.480251 - ✅ Ingestion completed
+2026-04-11 11:46:15.159609 - ✅ Cleaning completed
+2026-04-11 11:46:15.826539 - ✅ Transformation completed
+2026-04-11 11:46:17.874065 - ❌ Error: Analysis failed
+
+2026-04-11 11:46:47.882871 - 🚀 Pipeline started
+2026-04-11 11:46:48.732607 - ✅ Ingestion completed
+2026-04-11 11:46:49.412780 - ✅ Cleaning completed
+2026-04-11 11:46:50.075010 - ✅ Transformation completed
+2026-04-11 11:46:51.905587 - ❌ Error: Analysis failed
+
+2026-04-11 11:47:21.907803 - 🚀 Pipeline started
+2026-04-11 11:47:22.675836 - ✅ Ingestion completed
+2026-04-11 11:47:23.503277 - ✅ Cleaning completed
+2026-04-11 11:47:24.205551 - ✅ Transformation completed
+2026-04-11 11:47:26.096343 - ❌ Error: Analysis failed
+
+2026-04-11 11:47:56.097512 - 🚀 Pipeline started
+2026-04-11 11:47:56.981860 - ✅ Ingestion completed
+2026-04-11 11:47:57.646843 - ✅ Cleaning completed
+2026-04-11 11:47:58.367497 - ✅ Transformation completed
+2026-04-11 11:48:00.402129 - ❌ Error: Analysis failed
+
+2026-04-11 11:48:30.404123 - 🚀 Pipeline started
+2026-04-11 11:48:31.311747 - ✅ Ingestion completed
+2026-04-11 11:48:31.972241 - ✅ Cleaning completed
+2026-04-11 11:48:32.695904 - ✅ Transformation completed
+2026-04-11 11:48:35.128373 - ❌ Error: Analysis failed
+
+2026-04-11 11:49:05.142513 - 🚀 Pipeline started
+2026-04-11 11:49:05.908908 - ✅ Ingestion completed
+2026-04-11 11:49:06.548997 - ✅ Cleaning completed
+2026-04-11 11:49:07.237001 - ✅ Transformation completed
+2026-04-11 11:49:09.249620 - ❌ Error: Analysis failed
+
+2026-04-11 11:49:39.250340 - 🚀 Pipeline started
+2026-04-11 11:49:40.062442 - ✅ Ingestion completed
+2026-04-11 11:49:40.743075 - ✅ Cleaning completed
+2026-04-11 11:49:41.367320 - ✅ Transformation completed
+2026-04-11 11:49:43.311162 - ❌ Error: Analysis failed
+
+2026-04-11 11:50:13.312936 - 🚀 Pipeline started
+2026-04-11 11:50:14.132250 - ✅ Ingestion completed
+2026-04-11 11:50:14.837606 - ✅ Cleaning completed
+2026-04-11 11:50:15.566312 - ✅ Transformation completed
+2026-04-11 11:50:17.693160 - ❌ Error: Analysis failed
+
+2026-04-11 11:50:47.697298 - 🚀 Pipeline started
+2026-04-11 11:50:48.523300 - ✅ Ingestion completed
+2026-04-11 11:50:49.238015 - ✅ Cleaning completed
+2026-04-11 11:50:49.873279 - ✅ Transformation completed
+2026-04-11 11:50:51.742012 - ❌ Error: Analysis failed
+
+2026-04-11 11:51:21.748584 - 🚀 Pipeline started
+2026-04-11 11:51:22.498454 - ✅ Ingestion completed
+2026-04-11 11:51:23.125141 - ✅ Cleaning completed
+2026-04-11 11:51:23.785838 - ✅ Transformation completed
+2026-04-11 11:51:25.667587 - ❌ Error: Analysis failed
+
+2026-04-11 11:51:55.668572 - 🚀 Pipeline started
+2026-04-11 11:51:56.504913 - ✅ Ingestion completed
+2026-04-11 11:51:57.153743 - ✅ Cleaning completed
+2026-04-11 11:51:57.803910 - ✅ Transformation completed
+2026-04-11 11:51:59.802338 - ❌ Error: Analysis failed
+
+2026-04-11 11:52:29.804266 - 🚀 Pipeline started
+2026-04-11 11:52:30.608273 - ✅ Ingestion completed
+2026-04-11 11:52:31.246777 - ✅ Cleaning completed
+2026-04-11 11:52:31.871366 - ✅ Transformation completed
+2026-04-11 11:52:33.818213 - ❌ Error: Analysis failed
+
+2026-04-11 11:53:03.819378 - 🚀 Pipeline started
+2026-04-11 11:53:04.659331 - ✅ Ingestion completed
+2026-04-11 11:53:05.313452 - ✅ Cleaning completed
+2026-04-11 11:53:05.961061 - ✅ Transformation completed
+2026-04-11 11:53:07.861630 - ❌ Error: Analysis failed
+
+2026-04-11 11:53:37.863478 - 🚀 Pipeline started
+2026-04-11 11:53:38.719055 - ✅ Ingestion completed
+2026-04-11 11:53:39.412265 - ✅ Cleaning completed
+2026-04-11 11:53:40.195857 - ✅ Transformation completed
+2026-04-11 11:53:42.135912 - ❌ Error: Analysis failed
+
+2026-04-11 11:54:12.137329 - 🚀 Pipeline started
+2026-04-11 11:54:12.951522 - ✅ Ingestion completed
+2026-04-11 11:54:13.628940 - ✅ Cleaning completed
+2026-04-11 11:54:14.273752 - ✅ Transformation completed
+2026-04-11 11:54:16.162579 - ❌ Error: Analysis failed
+
+2026-04-11 11:54:46.168573 - 🚀 Pipeline started
+2026-04-11 11:54:46.986386 - ✅ Ingestion completed
+2026-04-11 11:54:47.662909 - ✅ Cleaning completed
+2026-04-11 11:54:48.348497 - ✅ Transformation completed
+2026-04-11 11:54:50.282898 - ❌ Error: Analysis failed
+
+2026-04-11 11:55:20.284346 - 🚀 Pipeline started
+2026-04-11 11:55:21.097019 - ✅ Ingestion completed
+2026-04-11 11:55:21.756420 - ✅ Cleaning completed
+2026-04-11 11:55:22.365387 - ✅ Transformation completed
+2026-04-11 11:55:24.331545 - ❌ Error: Analysis failed
+
+2026-04-11 11:55:54.338732 - 🚀 Pipeline started
+2026-04-11 11:55:55.207678 - ✅ Ingestion completed
+2026-04-11 11:55:55.871991 - ✅ Cleaning completed
+2026-04-11 11:55:56.513211 - ✅ Transformation completed
+2026-04-11 11:55:58.452599 - ❌ Error: Analysis failed
+
+2026-04-11 11:56:28.460908 - 🚀 Pipeline started
+2026-04-11 11:56:29.327271 - ✅ Ingestion completed
+2026-04-11 11:56:30.022317 - ✅ Cleaning completed
+2026-04-11 11:56:30.660498 - ✅ Transformation completed
+2026-04-11 11:56:32.511265 - ❌ Error: Analysis failed
+
+2026-04-11 11:57:02.512357 - 🚀 Pipeline started
+2026-04-11 11:57:03.344440 - ✅ Ingestion completed
+2026-04-11 11:57:04.019020 - ✅ Cleaning completed
+2026-04-11 11:57:04.761489 - ✅ Transformation completed
+2026-04-11 11:57:06.731827 - ❌ Error: Analysis failed
+
+2026-04-11 11:57:36.745685 - 🚀 Pipeline started
+2026-04-11 11:57:37.600464 - ✅ Ingestion completed
+2026-04-11 11:57:38.250873 - ✅ Cleaning completed
+2026-04-11 11:57:38.909948 - ✅ Transformation completed
+2026-04-11 11:57:40.838464 - ❌ Error: Analysis failed
+
+2026-04-11 11:58:10.840975 - 🚀 Pipeline started
+2026-04-11 11:58:11.639378 - ✅ Ingestion completed
+2026-04-11 11:58:12.301266 - ✅ Cleaning completed
+2026-04-11 11:58:12.990791 - ✅ Transformation completed
+2026-04-11 11:58:15.001688 - ❌ Error: Analysis failed
+
+2026-04-11 11:58:45.003776 - 🚀 Pipeline started
+2026-04-11 11:58:45.951774 - ✅ Ingestion completed
+2026-04-11 11:58:46.780568 - ✅ Cleaning completed
+2026-04-11 11:58:47.540382 - ✅ Transformation completed
+2026-04-11 11:58:49.707454 - ❌ Error: Analysis failed
+
+2026-04-11 11:59:19.716955 - 🚀 Pipeline started
+2026-04-11 11:59:20.545897 - ✅ Ingestion completed
+2026-04-11 11:59:21.261506 - ✅ Cleaning completed
+2026-04-11 11:59:22.023923 - ✅ Transformation completed
+2026-04-11 11:59:23.992452 - ❌ Error: Analysis failed
+
+2026-04-11 11:59:54.009909 - 🚀 Pipeline started
+2026-04-11 11:59:54.838957 - ✅ Ingestion completed
+2026-04-11 11:59:55.543228 - ✅ Cleaning completed
+2026-04-11 11:59:56.220100 - ✅ Transformation completed
+2026-04-11 11:59:58.163025 - ❌ Error: Analysis failed
+
+2026-04-11 12:00:28.167292 - 🚀 Pipeline started
+2026-04-11 12:00:29.045120 - ✅ Ingestion completed
+2026-04-11 12:00:29.803737 - ✅ Cleaning completed
+2026-04-11 12:00:30.573537 - ✅ Transformation completed
+2026-04-11 12:00:32.660875 - ❌ Error: Analysis failed
+
+2026-04-11 12:01:02.662472 - 🚀 Pipeline started
+2026-04-11 12:01:03.726057 - ✅ Ingestion completed
+2026-04-11 12:01:04.431546 - ✅ Cleaning completed
+2026-04-11 12:01:05.127975 - ✅ Transformation completed
+2026-04-11 12:01:07.098290 - ❌ Error: Analysis failed
+
+2026-04-11 12:01:37.100170 - 🚀 Pipeline started
+2026-04-11 12:01:37.888988 - ✅ Ingestion completed
+2026-04-11 12:01:38.605950 - ✅ Cleaning completed
+2026-04-11 12:01:39.259726 - ✅ Transformation completed
+2026-04-11 12:01:41.238735 - ❌ Error: Analysis failed
+
+2026-04-11 12:02:11.241741 - 🚀 Pipeline started
+2026-04-11 12:02:12.041333 - ✅ Ingestion completed
+2026-04-11 12:02:12.739450 - ✅ Cleaning completed
+2026-04-11 12:02:13.355856 - ✅ Transformation completed
+2026-04-11 12:02:15.241495 - ❌ Error: Analysis failed
+
+2026-04-11 12:02:45.243335 - 🚀 Pipeline started
+2026-04-11 12:02:46.087322 - ✅ Ingestion completed
+2026-04-11 12:02:46.769695 - ✅ Cleaning completed
+2026-04-11 12:02:47.407943 - ✅ Transformation completed
+2026-04-11 12:02:49.486357 - ❌ Error: Analysis failed
+
+2026-04-11 12:03:19.489112 - 🚀 Pipeline started
+2026-04-11 12:03:20.333409 - ✅ Ingestion completed
+2026-04-11 12:03:21.022165 - ✅ Cleaning completed
+2026-04-11 12:03:21.677676 - ✅ Transformation completed
+2026-04-11 12:03:23.607382 - ❌ Error: Analysis failed
+
+2026-04-11 12:03:53.614280 - 🚀 Pipeline started
+2026-04-11 12:03:54.404708 - ✅ Ingestion completed
+2026-04-11 12:03:55.110768 - ✅ Cleaning completed
+2026-04-11 12:03:55.812618 - ✅ Transformation completed
+2026-04-11 12:03:57.702869 - ❌ Error: Analysis failed
+
+2026-04-11 12:04:27.705194 - 🚀 Pipeline started
+2026-04-11 12:04:28.486688 - ✅ Ingestion completed
+2026-04-11 12:04:29.210289 - ✅ Cleaning completed
+2026-04-11 12:04:29.872907 - ✅ Transformation completed
+2026-04-11 12:04:31.775241 - ❌ Error: Analysis failed
+
+2026-04-11 12:05:01.777148 - 🚀 Pipeline started
+2026-04-11 12:05:02.572358 - ✅ Ingestion completed
+2026-04-11 12:05:03.235411 - ✅ Cleaning completed
+2026-04-11 12:05:03.897853 - ✅ Transformation completed
+2026-04-11 12:05:05.879073 - ❌ Error: Analysis failed
+
+2026-04-11 12:05:35.881019 - 🚀 Pipeline started
+2026-04-11 12:05:36.694524 - ✅ Ingestion completed
+2026-04-11 12:05:37.388300 - ✅ Cleaning completed
+2026-04-11 12:05:38.084272 - ✅ Transformation completed
+2026-04-11 12:05:40.254011 - ❌ Error: Analysis failed
+
+2026-04-11 12:06:10.267042 - 🚀 Pipeline started
+2026-04-11 12:06:11.228535 - ✅ Ingestion completed
+2026-04-11 12:06:11.901329 - ✅ Cleaning completed
+2026-04-11 12:06:12.560401 - ✅ Transformation completed
+2026-04-11 12:06:14.511005 - ❌ Error: Analysis failed
+
+2026-04-11 12:06:44.518211 - 🚀 Pipeline started
+2026-04-11 12:06:45.303314 - ✅ Ingestion completed
+2026-04-11 12:06:45.986856 - ✅ Cleaning completed
+2026-04-11 12:06:46.605032 - ✅ Transformation completed
+2026-04-11 12:06:48.482170 - ❌ Error: Analysis failed
+
+2026-04-11 12:07:18.484610 - 🚀 Pipeline started
+2026-04-11 12:07:19.301131 - ✅ Ingestion completed
+2026-04-11 12:07:19.981910 - ✅ Cleaning completed
+2026-04-11 12:07:20.698569 - ✅ Transformation completed
+2026-04-11 12:07:22.627782 - ❌ Error: Analysis failed
+
+2026-04-11 12:07:52.630243 - 🚀 Pipeline started
+2026-04-11 12:07:53.377239 - ✅ Ingestion completed
+2026-04-11 12:07:54.079965 - ✅ Cleaning completed
+2026-04-11 12:07:54.773413 - ✅ Transformation completed
+2026-04-11 12:07:56.759153 - ❌ Error: Analysis failed
+
+2026-04-11 12:08:26.762887 - 🚀 Pipeline started
+2026-04-11 12:08:27.577855 - ✅ Ingestion completed
+2026-04-11 12:08:28.290253 - ✅ Cleaning completed
+2026-04-11 12:08:28.967958 - ✅ Transformation completed
+2026-04-11 12:08:30.957226 - ❌ Error: Analysis failed
+
+2026-04-11 12:09:00.969071 - 🚀 Pipeline started
+2026-04-11 12:09:01.803347 - ✅ Ingestion completed
+2026-04-11 12:09:02.443828 - ✅ Cleaning completed
+2026-04-11 12:09:03.175847 - ✅ Transformation completed
+2026-04-11 12:09:05.094013 - ❌ Error: Analysis failed
+
+2026-04-11 12:09:35.096067 - 🚀 Pipeline started
+2026-04-11 12:09:35.864695 - ✅ Ingestion completed
+2026-04-11 12:09:36.623133 - ✅ Cleaning completed
+2026-04-11 12:09:37.272534 - ✅ Transformation completed
+2026-04-11 12:09:39.158149 - ❌ Error: Analysis failed
+
+2026-04-11 12:10:09.160586 - 🚀 Pipeline started
+2026-04-11 12:10:09.929475 - ✅ Ingestion completed
+2026-04-11 12:10:10.556602 - ✅ Cleaning completed
+2026-04-11 12:10:11.228112 - ✅ Transformation completed
+2026-04-11 12:10:13.084047 - ❌ Error: Analysis failed
+
+2026-04-11 12:10:43.085378 - 🚀 Pipeline started
+2026-04-11 12:10:43.831171 - ✅ Ingestion completed
+2026-04-11 12:10:44.463128 - ✅ Cleaning completed
+2026-04-11 12:10:45.180157 - ✅ Transformation completed
+2026-04-11 12:10:47.182150 - ❌ Error: Analysis failed
+
+2026-04-11 12:11:17.194955 - 🚀 Pipeline started
+2026-04-11 12:11:17.969411 - ✅ Ingestion completed
+2026-04-11 12:11:18.557098 - ✅ Cleaning completed
+2026-04-11 12:11:19.168855 - ✅ Transformation completed
+2026-04-11 12:11:21.114670 - ❌ Error: Analysis failed
+
+2026-04-11 12:11:51.117807 - 🚀 Pipeline started
+2026-04-11 12:11:51.970867 - ✅ Ingestion completed
+2026-04-11 12:11:52.581724 - ✅ Cleaning completed
+2026-04-11 12:11:53.173094 - ✅ Transformation completed
+2026-04-11 12:11:55.065757 - ❌ Error: Analysis failed
+
+2026-04-11 12:12:25.066956 - 🚀 Pipeline started
+2026-04-11 12:12:25.878414 - ✅ Ingestion completed
+2026-04-11 12:12:26.540122 - ✅ Cleaning completed
+2026-04-11 12:12:27.131324 - ✅ Transformation completed
+2026-04-11 12:12:29.023995 - ❌ Error: Analysis failed
+
+2026-04-11 12:12:59.025070 - 🚀 Pipeline started
+2026-04-11 12:12:59.847785 - ✅ Ingestion completed
+2026-04-11 12:13:00.510835 - ✅ Cleaning completed
+2026-04-11 12:13:01.170221 - ✅ Transformation completed
+2026-04-11 12:13:03.247980 - ❌ Error: Analysis failed
+
+2026-04-11 12:13:33.256001 - 🚀 Pipeline started
+2026-04-11 12:13:34.050022 - ✅ Ingestion completed
+2026-04-11 12:13:34.821119 - ✅ Cleaning completed
+2026-04-11 12:13:35.535462 - ✅ Transformation completed
+2026-04-11 12:13:37.620987 - ❌ Error: Analysis failed
+
+2026-04-11 12:14:07.625044 - 🚀 Pipeline started
+2026-04-11 12:14:08.458576 - ✅ Ingestion completed
+2026-04-11 12:14:09.129536 - ✅ Cleaning completed
+2026-04-11 12:14:09.785164 - ✅ Transformation completed
+2026-04-11 12:14:11.755987 - ❌ Error: Analysis failed
+
+2026-04-11 12:14:41.760095 - 🚀 Pipeline started
+2026-04-11 12:14:42.509352 - ✅ Ingestion completed
+2026-04-11 12:14:43.120381 - ✅ Cleaning completed
+2026-04-11 12:14:43.756643 - ✅ Transformation completed
+2026-04-11 12:14:45.606257 - ❌ Error: Analysis failed
+
+2026-04-11 12:15:15.608667 - 🚀 Pipeline started
+2026-04-11 12:15:16.417724 - ✅ Ingestion completed
+2026-04-11 12:15:17.109527 - ✅ Cleaning completed
+2026-04-11 12:15:17.729453 - ✅ Transformation completed
+2026-04-11 12:15:19.618296 - ❌ Error: Analysis failed
+
+2026-04-11 12:15:49.621273 - 🚀 Pipeline started
+2026-04-11 12:15:50.412442 - ✅ Ingestion completed
+2026-04-11 12:15:51.110696 - ✅ Cleaning completed
+2026-04-11 12:15:51.841444 - ✅ Transformation completed
+2026-04-11 12:15:53.734737 - ❌ Error: Analysis failed
+
+2026-04-11 12:16:23.736935 - 🚀 Pipeline started
+2026-04-11 12:16:24.523519 - ✅ Ingestion completed
+2026-04-11 12:16:25.199684 - ✅ Cleaning completed
+2026-04-11 12:16:25.823335 - ✅ Transformation completed
+2026-04-11 12:16:27.723801 - ❌ Error: Analysis failed
+
+2026-04-11 12:16:57.724636 - 🚀 Pipeline started
+2026-04-11 12:16:58.590113 - ✅ Ingestion completed
+2026-04-11 12:16:59.264359 - ✅ Cleaning completed
+2026-04-11 12:16:59.896989 - ✅ Transformation completed
+2026-04-11 12:17:01.861940 - ❌ Error: Analysis failed
+
+2026-04-11 12:17:31.863642 - 🚀 Pipeline started
+2026-04-11 12:17:32.708661 - ✅ Ingestion completed
+2026-04-11 12:17:33.456118 - ✅ Cleaning completed
+2026-04-11 12:17:34.121380 - ✅ Transformation completed
+2026-04-11 12:17:36.043099 - ❌ Error: Analysis failed
+
+2026-04-11 12:18:06.043965 - 🚀 Pipeline started
+2026-04-11 12:18:06.921556 - ✅ Ingestion completed
+2026-04-11 12:18:07.680976 - ✅ Cleaning completed
+2026-04-11 12:18:08.417913 - ✅ Transformation completed
+2026-04-11 12:18:10.379773 - ❌ Error: Analysis failed
+
+2026-04-11 12:18:40.381578 - 🚀 Pipeline started
+2026-04-11 12:18:41.191269 - ✅ Ingestion completed
+2026-04-11 12:18:41.865120 - ✅ Cleaning completed
+2026-04-11 12:18:42.525990 - ✅ Transformation completed
+2026-04-11 12:18:44.479166 - ❌ Error: Analysis failed
+
+2026-04-11 12:19:14.480063 - 🚀 Pipeline started
+2026-04-11 12:19:15.272894 - ✅ Ingestion completed
+2026-04-11 12:19:16.012196 - ✅ Cleaning completed
+2026-04-11 12:19:16.682989 - ✅ Transformation completed
+2026-04-11 12:19:18.658333 - ❌ Error: Analysis failed
+
+2026-04-11 12:19:48.666313 - 🚀 Pipeline started
+2026-04-11 12:19:49.515038 - ✅ Ingestion completed
+2026-04-11 12:19:50.252175 - ✅ Cleaning completed
+2026-04-11 12:19:50.934250 - ✅ Transformation completed
+2026-04-11 12:19:52.850398 - ❌ Error: Analysis failed
+
+2026-04-11 12:20:22.852787 - 🚀 Pipeline started
+2026-04-11 12:20:23.667177 - ✅ Ingestion completed
+2026-04-11 12:20:24.333079 - ✅ Cleaning completed
+2026-04-11 12:20:24.975807 - ✅ Transformation completed
+2026-04-11 12:20:26.931162 - ❌ Error: Analysis failed
+
+2026-04-11 12:20:56.940756 - 🚀 Pipeline started
+2026-04-11 12:20:57.800688 - ✅ Ingestion completed
+2026-04-11 12:20:58.523623 - ✅ Cleaning completed
+2026-04-11 12:20:59.183157 - ✅ Transformation completed
+2026-04-11 12:21:01.348744 - ❌ Error: Analysis failed
+
+2026-04-11 12:21:31.351150 - 🚀 Pipeline started
+2026-04-11 12:21:32.146034 - ✅ Ingestion completed
+2026-04-11 12:21:32.777426 - ✅ Cleaning completed
+2026-04-11 12:21:33.465939 - ✅ Transformation completed
+2026-04-11 12:21:35.330235 - ❌ Error: Analysis failed
+
+2026-04-11 12:22:05.336150 - 🚀 Pipeline started
+2026-04-11 12:22:06.184905 - ✅ Ingestion completed
+2026-04-11 12:22:06.916014 - ✅ Cleaning completed
+2026-04-11 12:22:07.631992 - ✅ Transformation completed
+2026-04-11 12:22:09.596733 - ❌ Error: Analysis failed
+
+2026-04-11 12:22:39.602180 - 🚀 Pipeline started
+2026-04-11 12:22:40.455037 - ✅ Ingestion completed
+2026-04-11 12:22:41.110873 - ✅ Cleaning completed
+2026-04-11 12:22:41.808713 - ✅ Transformation completed
+2026-04-11 12:22:43.778086 - ❌ Error: Analysis failed
+
+2026-04-11 12:23:13.785922 - 🚀 Pipeline started
+2026-04-11 12:23:14.631442 - ✅ Ingestion completed
+2026-04-11 12:23:15.295331 - ✅ Cleaning completed
+2026-04-11 12:23:15.913420 - ✅ Transformation completed
+2026-04-11 12:23:17.921994 - ❌ Error: Analysis failed
+
+2026-04-11 12:23:47.924257 - 🚀 Pipeline started
+2026-04-11 12:23:48.677967 - ✅ Ingestion completed
+2026-04-11 12:23:49.303362 - ✅ Cleaning completed
+2026-04-11 12:23:50.015042 - ✅ Transformation completed
+2026-04-11 12:23:51.955942 - ❌ Error: Analysis failed
+
+2026-04-11 12:24:21.967301 - 🚀 Pipeline started
+2026-04-11 12:24:22.758565 - ✅ Ingestion completed
+2026-04-11 12:24:23.442698 - ✅ Cleaning completed
+2026-04-11 12:24:24.137024 - ✅ Transformation completed
+2026-04-11 12:24:26.077681 - ❌ Error: Analysis failed
+
+2026-04-11 12:24:56.078978 - 🚀 Pipeline started
+2026-04-11 12:24:56.870117 - ✅ Ingestion completed
+2026-04-11 12:24:57.561611 - ✅ Cleaning completed
+2026-04-11 12:24:58.266247 - ✅ Transformation completed
+2026-04-11 12:25:00.251974 - ❌ Error: Analysis failed
+
+2026-04-11 12:25:30.253814 - 🚀 Pipeline started
+2026-04-11 12:25:31.067428 - ✅ Ingestion completed
+2026-04-11 12:25:31.750390 - ✅ Cleaning completed
+2026-04-11 12:25:32.449213 - ✅ Transformation completed
+2026-04-11 12:25:34.392887 - ❌ Error: Analysis failed
+
+2026-04-11 12:26:04.394533 - 🚀 Pipeline started
+2026-04-11 12:26:05.171642 - ✅ Ingestion completed
+2026-04-11 12:26:05.836787 - ✅ Cleaning completed
+2026-04-11 12:26:06.439849 - ✅ Transformation completed
+2026-04-11 12:26:08.413036 - ❌ Error: Analysis failed
+
+2026-04-11 12:26:38.414197 - 🚀 Pipeline started
+2026-04-11 12:26:39.229397 - ✅ Ingestion completed
+2026-04-11 12:26:39.841846 - ✅ Cleaning completed
+2026-04-11 12:26:40.476259 - ✅ Transformation completed
+2026-04-11 12:26:42.370511 - ❌ Error: Analysis failed
+
+2026-04-11 12:27:12.372619 - 🚀 Pipeline started
+2026-04-11 12:27:13.239147 - ✅ Ingestion completed
+2026-04-11 12:27:13.944019 - ✅ Cleaning completed
+2026-04-11 12:27:14.581583 - ✅ Transformation completed
+2026-04-11 12:27:16.521498 - ❌ Error: Analysis failed
+
+2026-04-11 12:27:46.522292 - 🚀 Pipeline started
+2026-04-11 12:27:47.322099 - ✅ Ingestion completed
+2026-04-11 12:27:47.975331 - ✅ Cleaning completed
+2026-04-11 12:27:48.608359 - ✅ Transformation completed
+2026-04-11 12:27:50.477927 - ❌ Error: Analysis failed
+
+2026-04-11 12:28:20.478843 - 🚀 Pipeline started
+2026-04-11 12:28:21.311330 - ✅ Ingestion completed
+2026-04-11 12:28:21.998814 - ✅ Cleaning completed
+2026-04-11 12:28:22.630162 - ✅ Transformation completed
+2026-04-11 12:28:24.603550 - ❌ Error: Analysis failed
+
+2026-04-11 12:28:54.606012 - 🚀 Pipeline started
+2026-04-11 12:28:55.470220 - ✅ Ingestion completed
+2026-04-11 12:28:56.148178 - ✅ Cleaning completed
+2026-04-11 12:28:56.819386 - ✅ Transformation completed
+2026-04-11 12:28:58.742611 - ❌ Error: Analysis failed
+
+2026-04-11 12:29:28.746557 - 🚀 Pipeline started
+2026-04-11 12:29:29.649212 - ✅ Ingestion completed
+2026-04-11 12:29:30.363793 - ✅ Cleaning completed
+2026-04-11 12:29:31.060600 - ✅ Transformation completed
+2026-04-11 12:29:33.192027 - ❌ Error: Analysis failed
+
+2026-04-11 12:30:03.196388 - 🚀 Pipeline started
+2026-04-11 12:30:04.004843 - ✅ Ingestion completed
+2026-04-11 12:30:04.689468 - ✅ Cleaning completed
+2026-04-11 12:30:05.415270 - ✅ Transformation completed
+2026-04-11 12:30:07.467979 - ❌ Error: Analysis failed
+
+2026-04-11 12:30:37.485094 - 🚀 Pipeline started
+2026-04-11 12:30:38.269806 - ✅ Ingestion completed
+2026-04-11 12:30:38.910493 - ✅ Cleaning completed
+2026-04-11 12:30:39.553843 - ✅ Transformation completed
+2026-04-11 12:30:41.640259 - ❌ Error: Analysis failed
+
+2026-04-11 12:31:11.643168 - 🚀 Pipeline started
+2026-04-11 12:31:12.598690 - ✅ Ingestion completed
+2026-04-11 12:31:13.359737 - ✅ Cleaning completed
+2026-04-11 12:31:14.093991 - ✅ Transformation completed
+2026-04-11 12:31:16.262283 - ❌ Error: Analysis failed
+
+2026-04-11 12:31:46.263841 - 🚀 Pipeline started
+2026-04-11 12:31:47.096503 - ✅ Ingestion completed
+2026-04-11 12:31:47.885730 - ✅ Cleaning completed
+2026-04-11 12:31:48.650650 - ✅ Transformation completed
+2026-04-11 12:31:50.671537 - ❌ Error: Analysis failed
+
+2026-04-11 12:32:20.699350 - 🚀 Pipeline started
+2026-04-11 12:32:21.592889 - ✅ Ingestion completed
+2026-04-11 12:32:22.305242 - ✅ Cleaning completed
+2026-04-11 12:32:22.933220 - ✅ Transformation completed
+2026-04-11 12:32:24.819846 - ❌ Error: Analysis failed
+
+2026-04-11 12:32:54.820570 - 🚀 Pipeline started
+2026-04-11 12:32:55.585797 - ✅ Ingestion completed
+2026-04-11 12:32:56.226372 - ✅ Cleaning completed
+2026-04-11 12:32:56.830095 - ✅ Transformation completed
+2026-04-11 12:32:58.823359 - ❌ Error: Analysis failed
+
+2026-04-11 12:33:28.824756 - 🚀 Pipeline started
+2026-04-11 12:33:29.626018 - ✅ Ingestion completed
+2026-04-11 12:33:30.310353 - ✅ Cleaning completed
+2026-04-11 12:33:30.929246 - ✅ Transformation completed
+2026-04-11 12:33:32.816175 - ❌ Error: Analysis failed
+
+2026-04-11 12:34:02.817133 - 🚀 Pipeline started
+2026-04-11 12:34:03.652082 - ✅ Ingestion completed
+2026-04-11 12:34:04.288011 - ✅ Cleaning completed
+2026-04-11 12:34:04.913131 - ✅ Transformation completed
+2026-04-11 12:34:06.909907 - ❌ Error: Analysis failed
+
+2026-04-11 12:34:36.910919 - 🚀 Pipeline started
+2026-04-11 12:34:37.754350 - ✅ Ingestion completed
+2026-04-11 12:34:38.436247 - ✅ Cleaning completed
+2026-04-11 12:34:39.112943 - ✅ Transformation completed
+2026-04-11 12:34:40.972766 - ❌ Error: Analysis failed
+
+2026-04-11 12:35:10.973755 - 🚀 Pipeline started
+2026-04-11 12:35:11.736906 - ✅ Ingestion completed
+2026-04-11 12:35:12.420805 - ✅ Cleaning completed
+2026-04-11 12:35:13.135915 - ✅ Transformation completed
+2026-04-11 12:35:15.030350 - ❌ Error: Analysis failed
+
+2026-04-11 12:35:45.031420 - 🚀 Pipeline started
+2026-04-11 12:35:45.810171 - ✅ Ingestion completed
+2026-04-11 12:35:46.646087 - ✅ Cleaning completed
+2026-04-11 12:35:47.471673 - ✅ Transformation completed
+2026-04-11 12:35:49.495694 - ❌ Error: Analysis failed
+
+2026-04-11 12:36:19.497435 - 🚀 Pipeline started
+2026-04-11 12:36:20.364596 - ✅ Ingestion completed
+2026-04-11 12:36:21.051935 - ✅ Cleaning completed
+2026-04-11 12:36:21.745225 - ✅ Transformation completed
+2026-04-11 12:36:23.989189 - ❌ Error: Analysis failed
+
+2026-04-11 12:36:53.994169 - 🚀 Pipeline started
+2026-04-11 12:36:54.898031 - ✅ Ingestion completed
+2026-04-11 12:36:55.606747 - ✅ Cleaning completed
+2026-04-11 12:36:56.282568 - ✅ Transformation completed
+2026-04-11 12:36:58.361421 - ❌ Error: Analysis failed
+
+2026-04-11 12:37:28.367020 - 🚀 Pipeline started
+2026-04-11 12:37:29.861710 - ✅ Ingestion completed
+2026-04-11 12:37:31.504582 - ✅ Cleaning completed
+2026-04-11 12:37:33.046830 - ✅ Transformation completed
+2026-04-11 12:37:38.807526 - ❌ Error: Analysis failed
+
+2026-04-11 12:38:08.822107 - 🚀 Pipeline started
+2026-04-11 12:38:09.602321 - ✅ Ingestion completed
+2026-04-11 12:38:10.297965 - ✅ Cleaning completed
+2026-04-11 12:38:10.947575 - ✅ Transformation completed
+2026-04-11 12:38:13.241435 - ❌ Error: Analysis failed
+
+2026-04-11 12:38:43.242917 - 🚀 Pipeline started
+2026-04-11 12:38:44.081826 - ✅ Ingestion completed
+2026-04-11 12:38:44.772007 - ✅ Cleaning completed
+2026-04-11 12:38:45.444625 - ✅ Transformation completed
+2026-04-11 12:38:48.418272 - ❌ Error: Analysis failed
+
+2026-04-11 12:39:18.423628 - 🚀 Pipeline started
+2026-04-11 12:39:19.205736 - ✅ Ingestion completed
+2026-04-11 12:39:19.862299 - ✅ Cleaning completed
+2026-04-11 12:39:20.527266 - ✅ Transformation completed
+2026-04-11 12:39:22.452035 - ❌ Error: Analysis failed
+
+2026-04-11 12:39:52.453428 - 🚀 Pipeline started
+2026-04-11 12:39:53.249547 - ✅ Ingestion completed
+2026-04-11 12:39:53.939907 - ✅ Cleaning completed
+2026-04-11 12:39:54.626174 - ✅ Transformation completed
+2026-04-11 12:39:56.524317 - ❌ Error: Analysis failed
+
+2026-04-11 12:40:26.525542 - 🚀 Pipeline started
+2026-04-11 12:40:27.300325 - ✅ Ingestion completed
+2026-04-11 12:40:27.934225 - ✅ Cleaning completed
+2026-04-11 12:40:28.675123 - ✅ Transformation completed
+2026-04-11 12:40:30.608763 - ❌ Error: Analysis failed
+
+2026-04-11 12:41:00.612099 - 🚀 Pipeline started
+2026-04-11 12:41:01.434904 - ✅ Ingestion completed
+2026-04-11 12:41:02.088304 - ✅ Cleaning completed
+2026-04-11 12:41:02.755475 - ✅ Transformation completed
+2026-04-11 12:41:04.979945 - ❌ Error: Analysis failed
+
+2026-04-11 12:41:34.981350 - 🚀 Pipeline started
+2026-04-11 12:41:35.840902 - ✅ Ingestion completed
+2026-04-11 12:41:36.497621 - ✅ Cleaning completed
+2026-04-11 12:41:37.142439 - ✅ Transformation completed
+2026-04-11 12:41:39.066873 - ❌ Error: Analysis failed
+
+2026-04-11 12:42:09.073888 - 🚀 Pipeline started
+2026-04-11 12:42:09.929229 - ✅ Ingestion completed
+2026-04-11 12:42:10.576883 - ✅ Cleaning completed
+2026-04-11 12:42:11.222485 - ✅ Transformation completed
+2026-04-11 12:42:13.177518 - ❌ Error: Analysis failed
+
+2026-04-11 12:42:43.179374 - 🚀 Pipeline started
+2026-04-11 12:42:43.966591 - ✅ Ingestion completed
+2026-04-11 12:42:44.620310 - ✅ Cleaning completed
+2026-04-11 12:42:45.312714 - ✅ Transformation completed
+2026-04-11 12:42:47.260399 - ❌ Error: Analysis failed
+
+2026-04-11 12:43:17.262621 - 🚀 Pipeline started
+2026-04-11 12:43:18.017241 - ✅ Ingestion completed
+2026-04-11 12:43:18.615892 - ✅ Cleaning completed
+2026-04-11 12:43:19.281156 - ✅ Transformation completed
+2026-04-11 12:43:21.255225 - ❌ Error: Analysis failed
+
+2026-04-11 12:43:51.257520 - 🚀 Pipeline started
+2026-04-11 12:43:52.029636 - ✅ Ingestion completed
+2026-04-11 12:43:52.703641 - ✅ Cleaning completed
+2026-04-11 12:43:53.426750 - ✅ Transformation completed
+2026-04-11 12:43:55.641978 - ❌ Error: Analysis failed
+
+2026-04-11 12:44:25.643575 - 🚀 Pipeline started
+2026-04-11 12:44:26.409829 - ✅ Ingestion completed
+2026-04-11 12:44:27.047883 - ✅ Cleaning completed
+2026-04-11 12:44:27.656458 - ✅ Transformation completed
+2026-04-11 12:44:29.606840 - ❌ Error: Analysis failed
+
+2026-04-11 12:44:59.609420 - 🚀 Pipeline started
+2026-04-11 12:45:00.414969 - ✅ Ingestion completed
+2026-04-11 12:45:01.131895 - ✅ Cleaning completed
+2026-04-11 12:45:01.819438 - ✅ Transformation completed
+2026-04-11 12:45:03.857924 - ❌ Error: Analysis failed
+
+2026-04-11 12:45:33.866261 - 🚀 Pipeline started
+2026-04-11 12:45:34.680565 - ✅ Ingestion completed
+2026-04-11 12:45:35.350037 - ✅ Cleaning completed
+2026-04-11 12:45:35.994291 - ✅ Transformation completed
+2026-04-11 12:45:37.942861 - ❌ Error: Analysis failed
+
+2026-04-11 12:46:07.944295 - 🚀 Pipeline started
+2026-04-11 12:46:08.791694 - ✅ Ingestion completed
+2026-04-11 12:46:09.440645 - ✅ Cleaning completed
+2026-04-11 12:46:10.124574 - ✅ Transformation completed
+2026-04-11 12:46:12.045207 - ❌ Error: Analysis failed
+
+2026-04-11 12:46:42.050903 - 🚀 Pipeline started
+2026-04-11 12:46:42.879033 - ✅ Ingestion completed
+2026-04-11 12:46:43.546338 - ✅ Cleaning completed
+2026-04-11 12:46:44.213698 - ✅ Transformation completed
+2026-04-11 12:46:46.191565 - ❌ Error: Analysis failed
+
+2026-04-11 12:47:16.192440 - 🚀 Pipeline started
+2026-04-11 12:47:16.961636 - ✅ Ingestion completed
+2026-04-11 12:47:17.575413 - ✅ Cleaning completed
+2026-04-11 12:47:18.210112 - ✅ Transformation completed
+2026-04-11 12:47:20.095419 - ❌ Error: Analysis failed
+
+2026-04-11 12:47:50.098911 - 🚀 Pipeline started
+2026-04-11 12:47:50.948640 - ✅ Ingestion completed
+2026-04-11 12:47:51.658490 - ✅ Cleaning completed
+2026-04-11 12:47:52.324344 - ✅ Transformation completed
+2026-04-11 12:47:54.270450 - ❌ Error: Analysis failed
+
+2026-04-11 12:48:24.272385 - 🚀 Pipeline started
+2026-04-11 12:48:25.064679 - ✅ Ingestion completed
+2026-04-11 12:48:25.766773 - ✅ Cleaning completed
+2026-04-11 12:48:26.456996 - ✅ Transformation completed
+2026-04-11 12:48:28.509177 - ❌ Error: Analysis failed
+
+2026-04-11 12:48:58.511467 - 🚀 Pipeline started
+2026-04-11 12:48:59.400351 - ✅ Ingestion completed
+2026-04-11 12:49:00.118504 - ✅ Cleaning completed
+2026-04-11 12:49:00.803860 - ✅ Transformation completed
+2026-04-11 12:49:02.780889 - ❌ Error: Analysis failed
+
+2026-04-11 12:49:32.784776 - 🚀 Pipeline started
+2026-04-11 12:49:33.618462 - ✅ Ingestion completed
+2026-04-11 12:49:34.324234 - ✅ Cleaning completed
+2026-04-11 12:49:34.991404 - ✅ Transformation completed
+2026-04-11 12:49:37.005624 - ❌ Error: Analysis failed
+
+2026-04-11 12:50:07.013355 - 🚀 Pipeline started
+2026-04-11 12:50:07.839816 - ✅ Ingestion completed
+2026-04-11 12:50:08.527944 - ✅ Cleaning completed
+2026-04-11 12:50:09.185667 - ✅ Transformation completed
+2026-04-11 12:50:11.125095 - ❌ Error: Analysis failed
+
+2026-04-11 12:50:41.137786 - 🚀 Pipeline started
+2026-04-11 12:50:41.984972 - ✅ Ingestion completed
+2026-04-11 12:50:42.661430 - ✅ Cleaning completed
+2026-04-11 12:50:43.331996 - ✅ Transformation completed
+2026-04-11 12:50:45.329012 - ❌ Error: Analysis failed
+
+2026-04-11 12:51:15.331065 - 🚀 Pipeline started
+2026-04-11 12:51:16.142854 - ✅ Ingestion completed
+2026-04-11 12:51:16.854878 - ✅ Cleaning completed
+2026-04-11 12:51:17.557982 - ✅ Transformation completed
+2026-04-11 12:51:19.641214 - ❌ Error: Analysis failed
+
+2026-04-11 12:51:49.643253 - 🚀 Pipeline started
+2026-04-11 12:51:50.570008 - ✅ Ingestion completed
+2026-04-11 12:51:51.289041 - ✅ Cleaning completed
+2026-04-11 12:51:52.000386 - ✅ Transformation completed
+2026-04-11 12:51:53.988117 - ❌ Error: Analysis failed
+
+2026-04-11 12:52:23.990920 - 🚀 Pipeline started
+2026-04-11 12:52:24.932868 - ✅ Ingestion completed
+2026-04-11 12:52:25.798427 - ✅ Cleaning completed
+2026-04-11 12:52:26.506038 - ✅ Transformation completed
+2026-04-11 12:52:28.768525 - ❌ Error: Analysis failed
+
+2026-04-11 12:52:58.770226 - 🚀 Pipeline started
+2026-04-11 12:52:59.677907 - ✅ Ingestion completed
+2026-04-11 12:53:00.435257 - ✅ Cleaning completed
+2026-04-11 12:53:01.137988 - ✅ Transformation completed
+2026-04-11 12:53:03.254883 - ❌ Error: Analysis failed
+
+2026-04-11 12:53:33.259420 - 🚀 Pipeline started
+2026-04-11 12:53:34.009238 - ✅ Ingestion completed
+2026-04-11 12:53:34.679247 - ✅ Cleaning completed
+2026-04-11 12:53:35.445058 - ✅ Transformation completed
+2026-04-11 12:53:37.654230 - ❌ Error: Analysis failed
+
+2026-04-11 12:54:07.656840 - 🚀 Pipeline started
+2026-04-11 12:54:08.498726 - ✅ Ingestion completed
+2026-04-11 12:54:09.218587 - ✅ Cleaning completed
+2026-04-11 12:54:09.891069 - ✅ Transformation completed
+2026-04-11 12:54:11.944457 - ❌ Error: Analysis failed
+
+2026-04-11 12:54:41.948963 - 🚀 Pipeline started
+2026-04-11 12:54:42.700590 - ✅ Ingestion completed
+2026-04-11 12:54:43.461957 - ✅ Cleaning completed
+2026-04-11 12:54:44.185753 - ✅ Transformation completed
+2026-04-11 12:54:46.216719 - ❌ Error: Analysis failed
+
+2026-04-11 12:55:16.218361 - 🚀 Pipeline started
+2026-04-11 12:55:17.007880 - ✅ Ingestion completed
+2026-04-11 12:55:17.606028 - ✅ Cleaning completed
+2026-04-11 12:55:18.238996 - ✅ Transformation completed
+2026-04-11 12:55:20.185698 - ❌ Error: Analysis failed
+
+2026-04-11 12:55:50.195286 - 🚀 Pipeline started
+2026-04-11 12:55:51.111376 - ✅ Ingestion completed
+2026-04-11 12:55:51.772079 - ✅ Cleaning completed
+2026-04-11 12:55:52.389963 - ✅ Transformation completed
+2026-04-11 12:55:54.292651 - ❌ Error: Analysis failed
+
+2026-04-11 12:56:24.296888 - 🚀 Pipeline started
+2026-04-11 12:56:25.130495 - ✅ Ingestion completed
+2026-04-11 12:56:25.814775 - ✅ Cleaning completed
+2026-04-11 12:56:26.505644 - ✅ Transformation completed
+2026-04-11 12:56:28.362674 - ❌ Error: Analysis failed
+
+2026-04-11 12:56:58.378792 - 🚀 Pipeline started
+2026-04-11 12:56:59.187715 - ✅ Ingestion completed
+2026-04-11 12:57:00.023886 - ✅ Cleaning completed
+2026-04-11 12:57:00.699392 - ✅ Transformation completed
+2026-04-11 12:57:02.582921 - ❌ Error: Analysis failed
+
+2026-04-11 12:57:32.595822 - 🚀 Pipeline started
+2026-04-11 12:57:33.381223 - ✅ Ingestion completed
+2026-04-11 12:57:34.031117 - ✅ Cleaning completed
+2026-04-11 12:57:34.685221 - ✅ Transformation completed
+2026-04-11 12:57:36.564040 - ❌ Error: Analysis failed
+
+2026-04-11 12:58:06.566537 - 🚀 Pipeline started
+2026-04-11 12:58:07.335186 - ✅ Ingestion completed
+2026-04-11 12:58:07.950897 - ✅ Cleaning completed
+2026-04-11 12:58:08.563393 - ✅ Transformation completed
+2026-04-11 12:58:10.448376 - ❌ Error: Analysis failed
+
+2026-04-11 12:58:40.457044 - 🚀 Pipeline started
+2026-04-11 12:58:41.337518 - ✅ Ingestion completed
+2026-04-11 12:58:42.034351 - ✅ Cleaning completed
+2026-04-11 12:58:42.651842 - ✅ Transformation completed
+2026-04-11 12:58:44.530723 - ❌ Error: Analysis failed
+
+2026-04-11 12:59:14.532042 - 🚀 Pipeline started
+2026-04-11 12:59:15.451376 - ✅ Ingestion completed
+2026-04-11 12:59:16.177655 - ✅ Cleaning completed
+2026-04-11 12:59:16.846264 - ✅ Transformation completed
+2026-04-11 12:59:18.653533 - ❌ Error: Analysis failed
+
+2026-04-11 12:59:48.664191 - 🚀 Pipeline started
+2026-04-11 12:59:49.583081 - ✅ Ingestion completed
+2026-04-11 12:59:50.280406 - ✅ Cleaning completed
+2026-04-11 12:59:50.962468 - ✅ Transformation completed
+2026-04-11 12:59:52.959272 - ❌ Error: Analysis failed
+
+2026-04-11 13:00:22.960733 - 🚀 Pipeline started
+2026-04-11 13:00:23.762195 - ✅ Ingestion completed
+2026-04-11 13:00:24.402532 - ✅ Cleaning completed
+2026-04-11 13:00:25.044531 - ✅ Transformation completed
+2026-04-11 13:00:26.948905 - ❌ Error: Analysis failed
+
+2026-04-11 13:00:56.950252 - 🚀 Pipeline started
+2026-04-11 13:00:57.712293 - ✅ Ingestion completed
+2026-04-11 13:00:58.374494 - ✅ Cleaning completed
+2026-04-11 13:00:59.052794 - ✅ Transformation completed
+2026-04-11 13:01:00.971086 - ❌ Error: Analysis failed
+
+2026-04-11 13:01:30.972927 - 🚀 Pipeline started
+2026-04-11 13:01:31.796475 - ✅ Ingestion completed
+2026-04-11 13:01:32.445625 - ✅ Cleaning completed
+2026-04-11 13:01:33.080788 - ✅ Transformation completed
+2026-04-11 13:01:34.958417 - ❌ Error: Analysis failed
+
+2026-04-11 13:02:04.971548 - 🚀 Pipeline started
+2026-04-11 13:02:05.751749 - ✅ Ingestion completed
+2026-04-11 13:02:06.426881 - ✅ Cleaning completed
+2026-04-11 13:02:07.072907 - ✅ Transformation completed
+2026-04-11 13:02:08.942355 - ❌ Error: Analysis failed
+
+2026-04-11 13:02:38.944204 - 🚀 Pipeline started
+2026-04-11 13:02:39.690433 - ✅ Ingestion completed
+2026-04-11 13:02:40.340188 - ✅ Cleaning completed
+2026-04-11 13:02:40.979003 - ✅ Transformation completed
+2026-04-11 13:02:42.968319 - ❌ Error: Analysis failed
+
+2026-04-11 13:03:12.985855 - 🚀 Pipeline started
+2026-04-11 13:03:13.781402 - ✅ Ingestion completed
+2026-04-11 13:03:14.559147 - ✅ Cleaning completed
+2026-04-11 13:03:15.244292 - ✅ Transformation completed
+2026-04-11 13:03:17.123425 - ❌ Error: Analysis failed
+
+2026-04-11 13:03:47.128203 - 🚀 Pipeline started
+2026-04-11 13:03:47.965779 - ✅ Ingestion completed
+2026-04-11 13:03:48.587846 - ✅ Cleaning completed
+2026-04-11 13:03:49.241519 - ✅ Transformation completed
+2026-04-11 13:03:51.163641 - ❌ Error: Analysis failed
+
+2026-04-11 13:04:21.182811 - 🚀 Pipeline started
+2026-04-11 13:04:21.983504 - ✅ Ingestion completed
+2026-04-11 13:04:22.615556 - ✅ Cleaning completed
+2026-04-11 13:04:23.215020 - ✅ Transformation completed
+2026-04-11 13:04:25.040969 - ❌ Error: Analysis failed
+
+2026-04-11 15:55:10.522411 - 🚀 Pipeline started
+2026-04-11 15:55:13.756706 - ✅ Ingestion completed
+2026-04-11 15:55:16.095033 - ✅ Cleaning completed
+2026-04-11 15:55:17.138148 - ✅ Transformation completed
+2026-04-11 15:55:20.716594 - ❌ Error: Analysis failed
+
+2026-04-11 15:55:50.728590 - 🚀 Pipeline started
+2026-04-11 15:55:51.556809 - ✅ Ingestion completed
+2026-04-11 15:55:52.305438 - ✅ Cleaning completed
+2026-04-11 15:55:52.926545 - ✅ Transformation completed
+2026-04-11 15:55:54.809184 - ❌ Error: Analysis failed
+
+2026-04-11 15:56:24.810614 - 🚀 Pipeline started
+2026-04-11 15:56:25.597457 - ✅ Ingestion completed
+2026-04-11 15:56:26.252397 - ✅ Cleaning completed
+2026-04-11 15:56:26.893224 - ✅ Transformation completed
+2026-04-11 15:56:28.822809 - ❌ Error: Analysis failed
+
+2026-04-11 15:56:58.832280 - 🚀 Pipeline started
+2026-04-11 15:56:59.603476 - ✅ Ingestion completed
+2026-04-11 15:57:00.255658 - ✅ Cleaning completed
+2026-04-11 15:57:00.917003 - ✅ Transformation completed
+2026-04-11 15:57:02.895510 - ❌ Error: Analysis failed
+
+2026-04-11 15:57:32.909834 - 🚀 Pipeline started
+2026-04-11 15:57:33.712464 - ✅ Ingestion completed
+2026-04-11 15:57:34.386154 - ✅ Cleaning completed
+2026-04-11 15:57:35.033159 - ✅ Transformation completed
+2026-04-11 15:57:36.950851 - ❌ Error: Analysis failed
+
+2026-04-11 15:58:06.959651 - 🚀 Pipeline started
+2026-04-11 15:58:07.775491 - ✅ Ingestion completed
+2026-04-11 15:58:08.439647 - ✅ Cleaning completed
+2026-04-11 15:58:09.091192 - ✅ Transformation completed
+2026-04-11 15:58:11.006284 - ❌ Error: Analysis failed
+
+2026-04-11 15:58:41.020333 - 🚀 Pipeline started
+2026-04-11 15:58:41.831484 - ✅ Ingestion completed
+2026-04-11 15:58:42.549042 - ✅ Cleaning completed
+2026-04-11 15:58:43.234350 - ✅ Transformation completed
+2026-04-11 15:58:45.198326 - ❌ Error: Analysis failed
+
+2026-04-11 15:59:15.209034 - 🚀 Pipeline started
+2026-04-11 15:59:16.003276 - ✅ Ingestion completed
+2026-04-11 15:59:16.650054 - ✅ Cleaning completed
+2026-04-11 15:59:17.299217 - ✅ Transformation completed
+2026-04-11 15:59:19.131242 - ❌ Error: Analysis failed
+
+2026-04-11 15:59:49.132371 - 🚀 Pipeline started
+2026-04-11 15:59:49.896673 - ✅ Ingestion completed
+2026-04-11 15:59:50.510740 - ✅ Cleaning completed
+2026-04-11 15:59:51.122873 - ✅ Transformation completed
+2026-04-11 15:59:52.967618 - ❌ Error: Analysis failed
+
+2026-04-11 16:00:22.968621 - 🚀 Pipeline started
+2026-04-11 16:00:23.926324 - ✅ Ingestion completed
+2026-04-11 16:00:24.577347 - ✅ Cleaning completed
+2026-04-11 16:00:25.241375 - ✅ Transformation completed
+2026-04-11 16:00:27.156631 - ❌ Error: Analysis failed
+
+2026-04-11 16:00:57.159339 - 🚀 Pipeline started
+2026-04-11 16:00:58.044919 - ✅ Ingestion completed
+2026-04-11 16:00:58.653411 - ✅ Cleaning completed
+2026-04-11 16:00:59.306055 - ✅ Transformation completed
+2026-04-11 16:01:01.178342 - ❌ Error: Analysis failed
+
+2026-04-11 16:01:31.180390 - 🚀 Pipeline started
+2026-04-11 16:01:32.012328 - ✅ Ingestion completed
+2026-04-11 16:01:32.669064 - ✅ Cleaning completed
+2026-04-11 16:01:33.362158 - ✅ Transformation completed
+2026-04-11 16:01:35.270034 - ❌ Error: Analysis failed
+
+2026-04-11 16:02:05.272892 - 🚀 Pipeline started
+2026-04-11 16:02:06.070666 - ✅ Ingestion completed
+2026-04-11 16:02:06.793163 - ✅ Cleaning completed
+2026-04-11 16:02:07.435703 - ✅ Transformation completed
+2026-04-11 16:02:09.306166 - ❌ Error: Analysis failed
+
+2026-04-11 16:02:39.315047 - 🚀 Pipeline started
+2026-04-11 16:02:40.096590 - ✅ Ingestion completed
+2026-04-11 16:02:40.723814 - ✅ Cleaning completed
+2026-04-11 16:02:41.361512 - ✅ Transformation completed
+2026-04-11 16:02:43.241759 - ❌ Error: Analysis failed
+
+2026-04-11 16:03:13.247230 - 🚀 Pipeline started
+2026-04-11 16:03:14.026331 - ✅ Ingestion completed
+2026-04-11 16:03:14.630187 - ✅ Cleaning completed
+2026-04-11 16:03:15.215206 - ✅ Transformation completed
+2026-04-11 16:03:17.034582 - ❌ Error: Analysis failed
+
+2026-04-11 16:03:47.036016 - 🚀 Pipeline started
+2026-04-11 16:03:47.922575 - ✅ Ingestion completed
+2026-04-11 16:03:48.634737 - ✅ Cleaning completed
+2026-04-11 16:03:49.261990 - ✅ Transformation completed
+2026-04-11 16:03:51.036691 - ❌ Error: Analysis failed
+
+2026-04-11 16:04:21.037488 - 🚀 Pipeline started
+2026-04-11 16:04:21.780463 - ✅ Ingestion completed
+2026-04-11 16:04:22.413468 - ✅ Cleaning completed
+2026-04-11 16:04:23.111857 - ✅ Transformation completed
+2026-04-11 16:04:24.954025 - ❌ Error: Analysis failed
+
+2026-04-11 16:04:54.956847 - 🚀 Pipeline started
+2026-04-11 16:04:55.765472 - ✅ Ingestion completed
+2026-04-11 16:04:56.465995 - ✅ Cleaning completed
+2026-04-11 16:04:57.105555 - ✅ Transformation completed
+2026-04-11 16:04:59.052939 - ❌ Error: Analysis failed
+
+2026-04-11 16:05:29.056224 - 🚀 Pipeline started
+2026-04-11 16:05:29.912985 - ✅ Ingestion completed
+2026-04-11 16:05:30.583388 - ✅ Cleaning completed
+2026-04-11 16:05:31.244799 - ✅ Transformation completed
+2026-04-11 16:05:33.120173 - ❌ Error: Analysis failed
+
+2026-04-11 16:06:03.121385 - 🚀 Pipeline started
+2026-04-11 16:06:03.961421 - ✅ Ingestion completed
+2026-04-11 16:06:04.593331 - ✅ Cleaning completed
+2026-04-11 16:06:05.228581 - ✅ Transformation completed
+2026-04-11 16:06:07.090858 - ❌ Error: Analysis failed
+
+2026-04-11 16:06:37.094035 - 🚀 Pipeline started
+2026-04-11 16:06:37.954390 - ✅ Ingestion completed
+2026-04-11 16:06:38.742974 - ✅ Cleaning completed
+2026-04-11 16:06:39.452859 - ✅ Transformation completed
+2026-04-11 16:06:41.400175 - ❌ Error: Analysis failed
+
+2026-04-11 16:07:11.401805 - 🚀 Pipeline started
+2026-04-11 16:07:12.221502 - ✅ Ingestion completed
+2026-04-11 16:07:12.885739 - ✅ Cleaning completed
+2026-04-11 16:07:13.613023 - ✅ Transformation completed
+2026-04-11 16:07:15.488016 - ❌ Error: Analysis failed
+
+2026-04-11 16:07:45.497635 - 🚀 Pipeline started
+2026-04-11 16:07:46.407949 - ✅ Ingestion completed
+2026-04-11 16:07:47.098917 - ✅ Cleaning completed
+2026-04-11 16:07:47.764036 - ✅ Transformation completed
+2026-04-11 16:07:49.707118 - ❌ Error: Analysis failed
+
+2026-04-11 16:08:19.709105 - 🚀 Pipeline started
+2026-04-11 16:08:20.574618 - ✅ Ingestion completed
+2026-04-11 16:08:21.254178 - ✅ Cleaning completed
+2026-04-11 16:08:21.946504 - ✅ Transformation completed
+2026-04-11 16:08:23.876739 - ❌ Error: Analysis failed
+
+2026-04-11 16:08:53.879700 - 🚀 Pipeline started
+2026-04-11 16:08:54.762753 - ✅ Ingestion completed
+2026-04-11 16:08:55.449724 - ✅ Cleaning completed
+2026-04-11 16:08:56.240422 - ✅ Transformation completed
+2026-04-11 16:08:58.272448 - ❌ Error: Analysis failed
+
+2026-04-11 16:09:28.274451 - 🚀 Pipeline started
+2026-04-11 16:09:29.101179 - ✅ Ingestion completed
+2026-04-11 16:09:29.764773 - ✅ Cleaning completed
+2026-04-11 16:09:30.405850 - ✅ Transformation completed
+2026-04-11 16:09:32.307029 - ❌ Error: Analysis failed
+
+2026-04-11 16:10:02.308729 - 🚀 Pipeline started
+2026-04-11 16:10:03.172045 - ✅ Ingestion completed
+2026-04-11 16:10:03.811779 - ✅ Cleaning completed
+2026-04-11 16:10:04.453605 - ✅ Transformation completed
+2026-04-11 16:10:06.276451 - ❌ Error: Analysis failed
+
+2026-04-11 16:10:36.277302 - 🚀 Pipeline started
+2026-04-11 16:10:36.994196 - ✅ Ingestion completed
+2026-04-11 16:10:37.617119 - ✅ Cleaning completed
+2026-04-11 16:10:38.265564 - ✅ Transformation completed
+2026-04-11 16:10:40.129114 - ❌ Error: Analysis failed
+
+2026-04-11 16:11:10.129962 - 🚀 Pipeline started
+2026-04-11 16:11:10.914771 - ✅ Ingestion completed
+2026-04-11 16:11:11.535425 - ✅ Cleaning completed
+2026-04-11 16:11:12.151431 - ✅ Transformation completed
+2026-04-11 16:11:14.074700 - ❌ Error: Analysis failed
+
+2026-04-11 16:11:44.082588 - 🚀 Pipeline started
+2026-04-11 16:11:44.883948 - ✅ Ingestion completed
+2026-04-11 16:11:45.499938 - ✅ Cleaning completed
+2026-04-11 16:11:46.124386 - ✅ Transformation completed
+2026-04-11 16:11:48.092841 - ❌ Error: Analysis failed
+
+2026-04-11 16:12:18.107727 - 🚀 Pipeline started
+2026-04-11 16:12:18.878983 - ✅ Ingestion completed
+2026-04-11 16:12:19.595837 - ✅ Cleaning completed
+2026-04-11 16:12:20.337918 - ✅ Transformation completed
+2026-04-11 16:12:22.586290 - ❌ Error: Analysis failed
+
+2026-04-11 16:12:52.598511 - 🚀 Pipeline started
+2026-04-11 16:12:53.386176 - ✅ Ingestion completed
+2026-04-11 16:12:54.065891 - ✅ Cleaning completed
+2026-04-11 16:12:54.748574 - ✅ Transformation completed
+2026-04-11 16:12:56.709925 - ❌ Error: Analysis failed
+
+2026-04-11 16:13:26.712037 - 🚀 Pipeline started
+2026-04-11 16:13:27.669422 - ✅ Ingestion completed
+2026-04-11 16:13:28.480748 - ✅ Cleaning completed
+2026-04-11 16:13:29.330889 - ✅ Transformation completed
+2026-04-11 16:13:31.648111 - ❌ Error: Analysis failed
+
+2026-04-11 16:14:01.649648 - 🚀 Pipeline started
+2026-04-11 16:14:02.597280 - ✅ Ingestion completed
+2026-04-11 16:14:03.381045 - ✅ Cleaning completed
+2026-04-11 16:14:04.207953 - ✅ Transformation completed
+2026-04-11 16:14:06.508406 - ❌ Error: Analysis failed
+
+2026-04-11 16:14:36.511073 - 🚀 Pipeline started
+2026-04-11 16:14:37.446467 - ✅ Ingestion completed
+2026-04-11 16:14:38.288395 - ✅ Cleaning completed
+2026-04-11 16:14:39.061172 - ✅ Transformation completed
+2026-04-11 16:14:41.317560 - ❌ Error: Analysis failed
+
+2026-04-11 16:15:11.319065 - 🚀 Pipeline started
+2026-04-11 16:15:12.311882 - ✅ Ingestion completed
+2026-04-11 16:15:13.180483 - ✅ Cleaning completed
+2026-04-11 16:15:14.014152 - ✅ Transformation completed
+2026-04-11 16:15:16.327154 - ❌ Error: Analysis failed
+
+2026-04-11 16:15:46.331000 - 🚀 Pipeline started
+2026-04-11 16:15:47.354972 - ✅ Ingestion completed
+2026-04-11 16:15:48.243695 - ✅ Cleaning completed
+2026-04-11 16:15:49.060876 - ✅ Transformation completed
+2026-04-11 16:15:51.445748 - ❌ Error: Analysis failed
+
+2026-04-11 16:16:21.448753 - 🚀 Pipeline started
+2026-04-11 16:16:22.416359 - ✅ Ingestion completed
+2026-04-11 16:16:23.219568 - ✅ Cleaning completed
+2026-04-11 16:16:24.098800 - ✅ Transformation completed
+2026-04-11 16:16:26.567215 - ❌ Error: Analysis failed
+
+2026-04-11 16:16:56.574465 - 🚀 Pipeline started
+2026-04-11 16:16:57.598408 - ✅ Ingestion completed
+2026-04-11 16:16:58.376959 - ✅ Cleaning completed
+2026-04-11 16:16:59.239733 - ✅ Transformation completed
+2026-04-11 16:17:01.645145 - ❌ Error: Analysis failed
+
+2026-04-11 16:17:31.648540 - 🚀 Pipeline started
+2026-04-11 16:17:32.588961 - ✅ Ingestion completed
+2026-04-11 16:17:33.368459 - ✅ Cleaning completed
+2026-04-11 16:17:34.202079 - ✅ Transformation completed
+2026-04-11 16:17:36.686474 - ❌ Error: Analysis failed
+
+2026-04-11 16:18:06.689914 - 🚀 Pipeline started
+2026-04-11 16:18:07.657172 - ✅ Ingestion completed
+2026-04-11 16:18:08.521062 - ✅ Cleaning completed
+2026-04-11 16:18:09.361471 - ✅ Transformation completed
+2026-04-11 16:18:11.785431 - ❌ Error: Analysis failed
+
+2026-04-11 16:18:41.791815 - 🚀 Pipeline started
+2026-04-11 16:18:42.720538 - ✅ Ingestion completed
+2026-04-11 16:18:43.537724 - ✅ Cleaning completed
+2026-04-11 16:18:44.377783 - ✅ Transformation completed
+2026-04-11 16:18:46.789738 - ❌ Error: Analysis failed
+
+2026-04-11 16:19:16.818051 - 🚀 Pipeline started
+2026-04-11 16:19:17.792324 - ✅ Ingestion completed
+2026-04-11 16:19:18.646403 - ✅ Cleaning completed
+2026-04-11 16:19:19.491106 - ✅ Transformation completed
+2026-04-11 16:19:22.447814 - ❌ Error: Analysis failed
+
+2026-04-11 16:19:52.453890 - 🚀 Pipeline started
+2026-04-11 16:19:53.519575 - ✅ Ingestion completed
+2026-04-11 16:19:54.281253 - ✅ Cleaning completed
+2026-04-11 16:19:55.113374 - ✅ Transformation completed
+2026-04-11 16:19:57.595544 - ❌ Error: Analysis failed
+
+2026-04-11 16:20:27.602193 - 🚀 Pipeline started
+2026-04-11 16:20:28.593189 - ✅ Ingestion completed
+2026-04-11 16:20:29.411291 - ✅ Cleaning completed
+2026-04-11 16:20:30.282716 - ✅ Transformation completed
+2026-04-11 16:20:32.664703 - ❌ Error: Analysis failed
+
+2026-04-11 16:21:02.668459 - 🚀 Pipeline started
+2026-04-11 16:21:03.618151 - ✅ Ingestion completed
+2026-04-11 16:21:04.402138 - ✅ Cleaning completed
+2026-04-11 16:21:05.160102 - ✅ Transformation completed
+2026-04-11 16:21:07.608380 - ❌ Error: Analysis failed
+
+2026-04-11 16:21:37.610081 - 🚀 Pipeline started
+2026-04-11 16:21:38.476529 - ✅ Ingestion completed
+2026-04-11 16:21:39.367175 - ✅ Cleaning completed
+2026-04-11 16:21:40.214794 - ✅ Transformation completed
+2026-04-11 16:21:42.544343 - ❌ Error: Analysis failed
+
+2026-04-11 16:22:12.548647 - 🚀 Pipeline started
+2026-04-11 16:22:13.491512 - ✅ Ingestion completed
+2026-04-11 16:22:14.307521 - ✅ Cleaning completed
+2026-04-11 16:22:15.190246 - ✅ Transformation completed
+2026-04-11 16:22:17.547738 - ❌ Error: Analysis failed
+
+2026-04-11 16:22:47.554290 - 🚀 Pipeline started
+2026-04-11 16:22:48.534872 - ✅ Ingestion completed
+2026-04-11 16:22:49.377863 - ✅ Cleaning completed
+2026-04-11 16:22:50.224570 - ✅ Transformation completed
+2026-04-11 16:22:52.661004 - ❌ Error: Analysis failed
+
+2026-04-11 16:23:22.663592 - 🚀 Pipeline started
+2026-04-11 16:23:23.659778 - ✅ Ingestion completed
+2026-04-11 16:23:24.582456 - ✅ Cleaning completed
+2026-04-11 16:23:25.467161 - ✅ Transformation completed
+2026-04-11 16:23:28.021048 - ❌ Error: Analysis failed
+
+2026-04-11 16:23:58.031550 - 🚀 Pipeline started
+2026-04-11 16:23:59.020044 - ✅ Ingestion completed
+2026-04-11 16:23:59.814317 - ✅ Cleaning completed
+2026-04-11 16:24:00.640558 - ✅ Transformation completed
+2026-04-11 16:24:03.148376 - ❌ Error: Analysis failed
+
+2026-04-11 16:24:33.153311 - 🚀 Pipeline started
+2026-04-11 16:24:34.066965 - ✅ Ingestion completed
+2026-04-11 16:24:34.926579 - ✅ Cleaning completed
+2026-04-11 16:24:35.725674 - ✅ Transformation completed
+2026-04-11 16:24:38.016335 - ❌ Error: Analysis failed
+
+2026-04-11 16:25:08.022806 - 🚀 Pipeline started
+2026-04-11 16:25:08.967393 - ✅ Ingestion completed
+2026-04-11 16:25:09.801149 - ✅ Cleaning completed
+2026-04-11 16:25:10.561167 - ✅ Transformation completed
+2026-04-11 16:25:12.863499 - ❌ Error: Analysis failed
+
+2026-04-11 16:25:42.865951 - 🚀 Pipeline started
+2026-04-11 16:25:43.814443 - ✅ Ingestion completed
+2026-04-11 16:25:44.653508 - ✅ Cleaning completed
+2026-04-11 16:25:45.509655 - ✅ Transformation completed
+2026-04-11 16:25:47.943080 - ❌ Error: Analysis failed
+
+2026-04-11 16:26:17.945364 - 🚀 Pipeline started
+2026-04-11 16:26:18.884585 - ✅ Ingestion completed
+2026-04-11 16:26:19.748014 - ✅ Cleaning completed
+2026-04-11 16:26:20.588382 - ✅ Transformation completed
+2026-04-11 16:26:23.127149 - ❌ Error: Analysis failed
+
+2026-04-11 16:26:53.129627 - 🚀 Pipeline started
+2026-04-11 16:26:53.992561 - ✅ Ingestion completed
+2026-04-11 16:26:54.738490 - ✅ Cleaning completed
+2026-04-11 16:26:55.597398 - ✅ Transformation completed
+2026-04-11 16:26:57.892518 - ❌ Error: Analysis failed
+
+2026-04-11 16:27:27.894789 - 🚀 Pipeline started
+2026-04-11 16:27:28.788461 - ✅ Ingestion completed
+2026-04-11 16:27:29.615972 - ✅ Cleaning completed
+2026-04-11 16:27:30.423676 - ✅ Transformation completed
+2026-04-11 16:27:32.780544 - ❌ Error: Analysis failed
+
+2026-04-11 16:28:02.781792 - 🚀 Pipeline started
+2026-04-11 16:28:03.693869 - ✅ Ingestion completed
+2026-04-11 16:28:04.507660 - ✅ Cleaning completed
+2026-04-11 16:28:05.316078 - ✅ Transformation completed
+2026-04-11 16:28:07.681296 - ❌ Error: Analysis failed
+
+2026-04-11 16:28:37.690713 - 🚀 Pipeline started
+2026-04-11 16:28:38.629704 - ✅ Ingestion completed
+2026-04-11 16:28:39.453263 - ✅ Cleaning completed
+2026-04-11 16:28:40.266959 - ✅ Transformation completed
+2026-04-11 16:28:42.617620 - ❌ Error: Analysis failed
+
+2026-04-11 16:29:12.620724 - 🚀 Pipeline started
+2026-04-11 16:29:13.577590 - ✅ Ingestion completed
+2026-04-11 16:29:14.391806 - ✅ Cleaning completed
+2026-04-11 16:29:15.194991 - ✅ Transformation completed
+2026-04-11 16:29:17.605668 - ❌ Error: Analysis failed
+
+2026-04-11 16:29:47.607350 - 🚀 Pipeline started
+2026-04-11 16:29:48.533408 - ✅ Ingestion completed
+2026-04-11 16:29:49.340255 - ✅ Cleaning completed
+2026-04-11 16:29:50.099030 - ✅ Transformation completed
+2026-04-11 16:29:52.506166 - ❌ Error: Analysis failed
+
+2026-04-11 16:30:22.508375 - 🚀 Pipeline started
+2026-04-11 16:30:23.458919 - ✅ Ingestion completed
+2026-04-11 16:30:24.266309 - ✅ Cleaning completed
+2026-04-11 16:30:25.018936 - ✅ Transformation completed
+2026-04-11 16:30:27.273844 - ❌ Error: Analysis failed
+
+2026-04-11 16:30:57.275296 - 🚀 Pipeline started
+2026-04-11 16:30:58.154212 - ✅ Ingestion completed
+2026-04-11 16:30:58.913422 - ✅ Cleaning completed
+2026-04-11 16:30:59.666696 - ✅ Transformation completed
+2026-04-11 16:31:01.949622 - ❌ Error: Analysis failed
+
+2026-04-11 16:31:31.958948 - 🚀 Pipeline started
+2026-04-11 16:31:32.915404 - ✅ Ingestion completed
+2026-04-11 16:31:33.756592 - ✅ Cleaning completed
+2026-04-11 16:31:34.563211 - ✅ Transformation completed
+2026-04-11 16:31:36.993886 - ❌ Error: Analysis failed
+
+2026-04-11 16:32:06.996549 - 🚀 Pipeline started
+2026-04-11 16:32:07.976401 - ✅ Ingestion completed
+2026-04-11 16:32:08.792485 - ✅ Cleaning completed
+2026-04-11 16:32:09.625296 - ✅ Transformation completed
+2026-04-11 16:32:11.875427 - ❌ Error: Analysis failed
+
+2026-04-11 16:32:41.882110 - 🚀 Pipeline started
+2026-04-11 16:32:42.771261 - ✅ Ingestion completed
+2026-04-11 16:32:43.555019 - ✅ Cleaning completed
+2026-04-11 16:32:44.364484 - ✅ Transformation completed
+2026-04-11 16:32:46.672443 - ❌ Error: Analysis failed
+
+2026-04-11 16:33:16.675052 - 🚀 Pipeline started
+2026-04-11 16:33:17.656320 - ✅ Ingestion completed
+2026-04-11 16:33:18.472610 - ✅ Cleaning completed
+2026-04-11 16:33:19.290997 - ✅ Transformation completed
+2026-04-11 16:33:21.613063 - ❌ Error: Analysis failed
+
+2026-04-11 16:33:51.616352 - 🚀 Pipeline started
+2026-04-11 16:33:52.522498 - ✅ Ingestion completed
+2026-04-11 16:33:53.278474 - ✅ Cleaning completed
+2026-04-11 16:33:54.154465 - ✅ Transformation completed
+2026-04-11 16:33:56.427895 - ❌ Error: Analysis failed
+
+2026-04-11 16:34:26.430945 - 🚀 Pipeline started
+2026-04-11 16:34:27.342059 - ✅ Ingestion completed
+2026-04-11 16:34:28.118324 - ✅ Cleaning completed
+2026-04-11 16:34:28.876518 - ✅ Transformation completed
+2026-04-11 16:34:31.269126 - ❌ Error: Analysis failed
+
+2026-04-11 16:35:01.275223 - 🚀 Pipeline started
+2026-04-11 16:35:02.158693 - ✅ Ingestion completed
+2026-04-11 16:35:02.970650 - ✅ Cleaning completed
+2026-04-11 16:35:03.739360 - ✅ Transformation completed
+2026-04-11 16:35:06.058721 - ❌ Error: Analysis failed
+
+2026-04-11 16:35:36.063654 - 🚀 Pipeline started
+2026-04-11 16:35:37.014304 - ✅ Ingestion completed
+2026-04-11 16:35:37.991228 - ✅ Cleaning completed
+2026-04-11 16:35:38.805607 - ✅ Transformation completed
+2026-04-11 16:35:41.222435 - ❌ Error: Analysis failed
+
+2026-04-11 16:36:11.239555 - 🚀 Pipeline started
+2026-04-11 16:36:12.147938 - ✅ Ingestion completed
+2026-04-11 16:36:12.953735 - ✅ Cleaning completed
+2026-04-11 16:36:13.738558 - ✅ Transformation completed
+2026-04-11 16:36:16.282556 - ❌ Error: Analysis failed
+
+2026-04-11 16:36:46.286433 - 🚀 Pipeline started
+2026-04-11 16:36:47.183192 - ✅ Ingestion completed
+2026-04-11 16:36:48.032418 - ✅ Cleaning completed
+2026-04-11 16:36:48.849031 - ✅ Transformation completed
+2026-04-11 16:36:51.375745 - ❌ Error: Analysis failed
+
+2026-04-11 16:37:21.378520 - 🚀 Pipeline started
+2026-04-11 16:37:22.270703 - ✅ Ingestion completed
+2026-04-11 16:37:23.045942 - ✅ Cleaning completed
+2026-04-11 16:37:23.838040 - ✅ Transformation completed
+2026-04-11 16:37:26.305630 - ❌ Error: Analysis failed
+
+2026-04-11 16:37:56.314203 - 🚀 Pipeline started
+2026-04-11 16:37:57.265289 - ✅ Ingestion completed
+2026-04-11 16:37:58.080459 - ✅ Cleaning completed
+2026-04-11 16:37:58.824767 - ✅ Transformation completed
+2026-04-11 16:38:01.256088 - ❌ Error: Analysis failed
+
+2026-04-11 16:38:31.263059 - 🚀 Pipeline started
+2026-04-11 16:38:32.321614 - ✅ Ingestion completed
+2026-04-11 16:38:33.161918 - ✅ Cleaning completed
+2026-04-11 16:38:34.090408 - ✅ Transformation completed
+2026-04-11 16:38:36.689703 - ❌ Error: Analysis failed
+
+2026-04-11 16:39:06.691663 - 🚀 Pipeline started
+2026-04-11 16:39:07.620164 - ✅ Ingestion completed
+2026-04-11 16:39:08.415397 - ✅ Cleaning completed
+2026-04-11 16:39:09.270659 - ✅ Transformation completed
+2026-04-11 16:39:11.928541 - ❌ Error: Analysis failed
+
+2026-04-11 16:39:41.929939 - 🚀 Pipeline started
+2026-04-11 16:39:42.813520 - ✅ Ingestion completed
+2026-04-11 16:39:43.705426 - ✅ Cleaning completed
+2026-04-11 16:39:44.532905 - ✅ Transformation completed
+2026-04-11 16:39:47.018867 - ❌ Error: Analysis failed
+
+2026-04-11 16:40:17.028029 - 🚀 Pipeline started
+2026-04-11 16:40:17.962045 - ✅ Ingestion completed
+2026-04-11 16:40:18.781722 - ✅ Cleaning completed
+2026-04-11 16:40:19.615988 - ✅ Transformation completed
+2026-04-11 16:40:22.031318 - ❌ Error: Analysis failed
+
+2026-04-11 16:40:52.035768 - 🚀 Pipeline started
+2026-04-11 16:40:52.991937 - ✅ Ingestion completed
+2026-04-11 16:40:53.810795 - ✅ Cleaning completed
+2026-04-11 16:40:54.656551 - ✅ Transformation completed
+2026-04-11 16:40:57.038299 - ❌ Error: Analysis failed
+
+2026-04-11 16:41:27.047013 - 🚀 Pipeline started
+2026-04-11 16:41:28.017732 - ✅ Ingestion completed
+2026-04-11 16:41:28.835335 - ✅ Cleaning completed
+2026-04-11 16:41:29.646506 - ✅ Transformation completed
+2026-04-11 16:41:32.087594 - ❌ Error: Analysis failed
+
+2026-04-11 16:42:02.089510 - 🚀 Pipeline started
+2026-04-11 16:42:03.028688 - ✅ Ingestion completed
+2026-04-11 16:42:03.837705 - ✅ Cleaning completed
+2026-04-11 16:42:04.648253 - ✅ Transformation completed
+2026-04-11 16:42:07.003324 - ❌ Error: Analysis failed
+
+2026-04-11 16:42:37.010480 - 🚀 Pipeline started
+2026-04-11 16:42:37.957744 - ✅ Ingestion completed
+2026-04-11 16:42:38.752619 - ✅ Cleaning completed
+2026-04-11 16:42:39.567632 - ✅ Transformation completed
+2026-04-11 16:42:41.927965 - ❌ Error: Analysis failed
+
+2026-04-11 16:43:11.931438 - 🚀 Pipeline started
+2026-04-11 16:43:12.824823 - ✅ Ingestion completed
+2026-04-11 16:43:13.561440 - ✅ Cleaning completed
+2026-04-11 16:43:14.350594 - ✅ Transformation completed
+2026-04-11 16:43:16.821282 - ❌ Error: Analysis failed
+
+2026-04-11 16:43:46.823706 - 🚀 Pipeline started
+2026-04-11 16:43:47.751023 - ✅ Ingestion completed
+2026-04-11 16:43:48.571198 - ✅ Cleaning completed
+2026-04-11 16:43:49.378942 - ✅ Transformation completed
+2026-04-11 16:43:51.676901 - ❌ Error: Analysis failed
+
+2026-04-11 16:44:21.685441 - 🚀 Pipeline started
+2026-04-11 16:44:22.589298 - ✅ Ingestion completed
+2026-04-11 16:44:23.390751 - ✅ Cleaning completed
+2026-04-11 16:44:24.221353 - ✅ Transformation completed
+2026-04-11 16:44:26.739067 - ❌ Error: Analysis failed
+
+2026-04-11 16:44:56.744709 - 🚀 Pipeline started
+2026-04-11 16:44:57.695566 - ✅ Ingestion completed
+2026-04-11 16:44:58.509695 - ✅ Cleaning completed
+2026-04-11 16:44:59.352015 - ✅ Transformation completed
+2026-04-11 16:45:01.767701 - ❌ Error: Analysis failed
+
+2026-04-11 16:45:31.775620 - 🚀 Pipeline started
+2026-04-11 16:45:32.855177 - ✅ Ingestion completed
+2026-04-11 16:45:33.755983 - ✅ Cleaning completed
+2026-04-11 16:45:34.614232 - ✅ Transformation completed
+2026-04-11 16:45:37.160507 - ❌ Error: Analysis failed
+
+2026-04-11 16:46:07.164709 - 🚀 Pipeline started
+2026-04-11 16:46:08.064548 - ✅ Ingestion completed
+2026-04-11 16:46:08.790555 - ✅ Cleaning completed
+2026-04-11 16:46:09.558875 - ✅ Transformation completed
+2026-04-11 16:46:11.957664 - ❌ Error: Analysis failed
+
+2026-04-11 16:46:41.960978 - 🚀 Pipeline started
+2026-04-11 16:46:42.911685 - ✅ Ingestion completed
+2026-04-11 16:46:43.720408 - ✅ Cleaning completed
+2026-04-11 16:46:44.528490 - ✅ Transformation completed
+2026-04-11 16:46:46.779964 - ❌ Error: Analysis failed
+
+2026-04-11 16:47:16.784894 - 🚀 Pipeline started
+2026-04-11 16:47:17.738978 - ✅ Ingestion completed
+2026-04-11 16:47:18.535726 - ✅ Cleaning completed
+2026-04-11 16:47:19.295762 - ✅ Transformation completed
+2026-04-11 16:47:21.816511 - ❌ Error: Analysis failed
+
+2026-04-11 16:47:51.819773 - 🚀 Pipeline started
+2026-04-11 16:47:52.788141 - ✅ Ingestion completed
+2026-04-11 16:47:53.631943 - ✅ Cleaning completed
+2026-04-11 16:47:54.521367 - ✅ Transformation completed
+2026-04-11 16:47:56.909399 - ❌ Error: Analysis failed
+
+2026-04-11 16:48:26.911921 - 🚀 Pipeline started
+2026-04-11 16:48:27.798850 - ✅ Ingestion completed
+2026-04-11 16:48:28.603510 - ✅ Cleaning completed
+2026-04-11 16:48:29.353420 - ✅ Transformation completed
+2026-04-11 16:48:31.820211 - ❌ Error: Analysis failed
+
+2026-04-11 16:49:01.826768 - 🚀 Pipeline started
+2026-04-11 16:49:02.769827 - ✅ Ingestion completed
+2026-04-11 16:49:03.560180 - ✅ Cleaning completed
+2026-04-11 16:49:04.359204 - ✅ Transformation completed
+2026-04-11 16:49:07.000397 - ❌ Error: Analysis failed
+
+2026-04-11 16:49:37.003431 - 🚀 Pipeline started
+2026-04-11 16:49:37.938050 - ✅ Ingestion completed
+2026-04-11 16:49:38.761699 - ✅ Cleaning completed
+2026-04-11 16:49:39.572015 - ✅ Transformation completed
+2026-04-11 16:49:42.086721 - ❌ Error: Analysis failed
+
+2026-04-11 16:50:12.088455 - 🚀 Pipeline started
+2026-04-11 16:50:13.028461 - ✅ Ingestion completed
+2026-04-11 16:50:14.052863 - ✅ Cleaning completed
+2026-04-11 16:50:14.951300 - ✅ Transformation completed
+2026-04-11 16:50:19.157402 - ❌ Error: Analysis failed
+
+2026-04-11 16:50:49.166298 - 🚀 Pipeline started
+2026-04-11 16:50:50.151408 - ✅ Ingestion completed
+2026-04-11 16:50:50.993802 - ✅ Cleaning completed
+2026-04-11 16:50:51.926048 - ✅ Transformation completed
+2026-04-11 16:50:54.330759 - ❌ Error: Analysis failed
+
+2026-04-11 16:56:04.624872 - 🚀 Pipeline started
+2026-04-11 16:56:05.529787 - ✅ Ingestion completed
+2026-04-11 16:56:06.417737 - ✅ Cleaning completed
+2026-04-11 16:56:07.281913 - ✅ Transformation completed
+2026-04-11 17:05:32.153743 - 🚀 Pipeline started
+2026-04-11 17:05:33.066586 - ✅ Ingestion completed
+2026-04-11 17:05:33.923457 - ✅ Cleaning completed
+2026-04-11 17:05:34.747787 - ✅ Transformation completed

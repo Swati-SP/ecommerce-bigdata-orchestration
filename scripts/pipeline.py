@@ -2,7 +2,6 @@ import os
 import time
 from datetime import datetime
 
-# Create log file if not exists
 LOG_FILE = "pipeline_log.txt"
 
 def log(message):
@@ -33,6 +32,16 @@ while True:
             raise Exception("Transformation failed")
         log("✅ Transformation completed")
 
+        # ================= PYSPARK (NEW 🔥) =================
+        print("⚡ Running PySpark Processing...")
+        spark_status = os.system("python scripts/spark_processing.py")
+
+        if spark_status == 0:
+            log("✅ PySpark processing completed")
+        else:
+            log("⚠️ PySpark skipped or failed (optional step)")
+            print("⚠️ PySpark step skipped")
+
         # ================= ANALYSIS =================
         print("📊 Running Analysis...")
         if os.system("python scripts/analysis.py") != 0:
@@ -46,6 +55,6 @@ while True:
         log(f"❌ Error: {str(e)}\n")
         print("❌ Error occurred:", e)
 
-    # ⏰ Run every 30 seconds (faster for demo)
+    # ⏰ Run every 30 seconds
     print("⏳ Waiting for next run...\n")
     time.sleep(30)

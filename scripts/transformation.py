@@ -69,3 +69,27 @@ df["churn_risk"] = df["days_since_last_purchase"].apply(churn_risk)
 df.to_csv("data/processed/transformed_data.csv", index=False)
 
 print("✅ Feature Engineering Completed & Advanced Features Added!")
+
+
+
+# ================= SAVE TRANSFORMED DATA =================
+import os
+import sqlite3
+
+# Ensure folder exists
+os.makedirs("data/processed", exist_ok=True)
+
+# Save CSV (already doing probably)
+df.to_csv("data/processed/transformed_data.csv", index=False)
+
+print("💾 Transformed data saved to CSV!")
+
+# ================= SAVE TO SQLITE DATABASE =================
+conn = sqlite3.connect("data/ecommerce.db")
+
+# Save data into table 'customers'
+df.to_sql("customers", conn, if_exists="replace", index=False)
+
+conn.close()
+
+print("💾 Data saved to SQLite database!")

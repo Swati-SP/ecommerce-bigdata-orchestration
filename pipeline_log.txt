@@ -2923,3 +2923,2570 @@
 2026-04-11 17:05:33.066586 - ✅ Ingestion completed
 2026-04-11 17:05:33.923457 - ✅ Cleaning completed
 2026-04-11 17:05:34.747787 - ✅ Transformation completed
+2026-04-11 22:11:41.049620 - 🚀 Pipeline started
+2026-04-11 22:11:41.110976 - ❌ Error: Ingestion failed
+
+2026-04-11 22:12:11.113141 - 🚀 Pipeline started
+2026-04-11 22:12:11.231636 - ❌ Error: Ingestion failed
+
+2026-04-11 22:12:41.240588 - 🚀 Pipeline started
+2026-04-11 22:12:41.317134 - ❌ Error: Ingestion failed
+
+2026-04-11 22:13:11.324182 - 🚀 Pipeline started
+2026-04-11 22:13:11.434347 - ❌ Error: Ingestion failed
+
+2026-04-11 22:13:41.450642 - 🚀 Pipeline started
+2026-04-11 22:13:41.522964 - ❌ Error: Ingestion failed
+
+2026-04-11 22:14:11.529426 - 🚀 Pipeline started
+2026-04-11 22:14:11.625607 - ❌ Error: Ingestion failed
+
+2026-04-11 22:14:41.629754 - 🚀 Pipeline started
+2026-04-11 22:14:41.701033 - ❌ Error: Ingestion failed
+
+2026-04-11 22:15:11.702648 - 🚀 Pipeline started
+2026-04-11 22:15:11.777240 - ❌ Error: Ingestion failed
+
+2026-04-11 22:15:41.786668 - 🚀 Pipeline started
+2026-04-11 22:15:41.858253 - ❌ Error: Ingestion failed
+
+2026-04-11 22:16:11.861552 - 🚀 Pipeline started
+2026-04-11 22:16:11.924327 - ❌ Error: Ingestion failed
+
+2026-04-11 22:16:41.933283 - 🚀 Pipeline started
+2026-04-11 22:16:42.052302 - ❌ Error: Ingestion failed
+
+2026-04-19 10:48:47.054954 - 🚀 Pipeline started
+2026-04-19 10:48:47.138561 - ❌ Error: Ingestion failed
+
+2026-04-19 10:49:17.147542 - 🚀 Pipeline started
+2026-04-19 10:49:17.288009 - ❌ Error: Ingestion failed
+
+2026-04-19 10:49:47.302692 - 🚀 Pipeline started
+2026-04-19 10:49:47.519353 - ❌ Error: Ingestion failed
+
+2026-04-19 10:50:17.535049 - 🚀 Pipeline started
+2026-04-19 10:50:17.675214 - ❌ Error: Ingestion failed
+
+2026-04-19 10:50:47.686507 - 🚀 Pipeline started
+2026-04-19 10:50:47.748768 - ❌ Error: Ingestion failed
+
+2026-04-19 10:51:17.750206 - 🚀 Pipeline started
+2026-04-19 10:51:17.880277 - ❌ Error: Ingestion failed
+
+2026-04-19 10:51:47.888558 - 🚀 Pipeline started
+2026-04-19 10:51:47.957487 - ❌ Error: Ingestion failed
+
+2026-04-19 10:52:17.966529 - 🚀 Pipeline started
+2026-04-19 10:52:18.031404 - ❌ Error: Ingestion failed
+
+2026-04-19 10:52:48.036300 - 🚀 Pipeline started
+2026-04-19 10:52:48.128334 - ❌ Error: Ingestion failed
+
+2026-04-19 10:53:18.130795 - 🚀 Pipeline started
+2026-04-19 10:53:18.196480 - ❌ Error: Ingestion failed
+
+2026-04-19 10:53:48.204693 - 🚀 Pipeline started
+2026-04-19 10:53:48.336777 - ❌ Error: Ingestion failed
+
+2026-04-19 10:54:18.338585 - 🚀 Pipeline started
+2026-04-19 10:54:18.417690 - ❌ Error: Ingestion failed
+
+2026-04-19 10:54:48.420871 - 🚀 Pipeline started
+2026-04-19 10:54:48.490033 - ❌ Error: Ingestion failed
+
+2026-04-19 10:55:18.495055 - 🚀 Pipeline started
+2026-04-19 10:55:18.589942 - ❌ Error: Ingestion failed
+
+2026-04-19 10:55:48.595503 - 🚀 Pipeline started
+2026-04-19 10:55:48.669680 - ❌ Error: Ingestion failed
+
+2026-04-19 10:56:18.672730 - 🚀 Pipeline started
+2026-04-19 10:56:18.743054 - ❌ Error: Ingestion failed
+
+2026-04-19 10:56:48.751172 - 🚀 Pipeline started
+2026-04-19 10:56:48.890300 - ❌ Error: Ingestion failed
+
+2026-04-19 10:57:18.893567 - 🚀 Pipeline started
+2026-04-19 10:57:18.956682 - ❌ Error: Ingestion failed
+
+2026-04-19 10:57:48.967203 - 🚀 Pipeline started
+2026-04-19 10:57:49.044486 - ❌ Error: Ingestion failed
+
+2026-04-19 10:58:19.045389 - 🚀 Pipeline started
+2026-04-19 10:58:19.115937 - ❌ Error: Ingestion failed
+
+2026-04-19 10:58:49.118696 - 🚀 Pipeline started
+2026-04-19 10:58:49.203154 - ❌ Error: Ingestion failed
+
+2026-04-19 10:59:19.205228 - 🚀 Pipeline started
+2026-04-19 10:59:19.302564 - ❌ Error: Ingestion failed
+
+2026-04-19 10:59:49.305917 - 🚀 Pipeline started
+2026-04-19 10:59:49.374974 - ❌ Error: Ingestion failed
+
+2026-04-19 11:00:19.378193 - 🚀 Pipeline started
+2026-04-19 11:00:19.433806 - ❌ Error: Ingestion failed
+
+2026-04-19 11:00:49.442953 - 🚀 Pipeline started
+2026-04-19 11:00:49.515841 - ❌ Error: Ingestion failed
+
+2026-04-19 11:01:19.517410 - 🚀 Pipeline started
+2026-04-19 11:01:19.584055 - ❌ Error: Ingestion failed
+
+2026-04-19 11:01:49.593866 - 🚀 Pipeline started
+2026-04-19 11:01:49.681657 - ❌ Error: Ingestion failed
+
+2026-04-19 11:02:19.683884 - 🚀 Pipeline started
+2026-04-19 11:02:19.747234 - ❌ Error: Ingestion failed
+
+2026-04-19 11:02:49.749040 - 🚀 Pipeline started
+2026-04-19 11:02:49.829222 - ❌ Error: Ingestion failed
+
+2026-04-19 11:03:19.835828 - 🚀 Pipeline started
+2026-04-19 11:03:19.903940 - ❌ Error: Ingestion failed
+
+2026-04-19 11:03:49.905236 - 🚀 Pipeline started
+2026-04-19 11:03:49.978941 - ❌ Error: Ingestion failed
+
+2026-04-19 11:04:19.982637 - 🚀 Pipeline started
+2026-04-19 11:04:20.070571 - ❌ Error: Ingestion failed
+
+2026-04-19 11:04:50.076638 - 🚀 Pipeline started
+2026-04-19 11:04:50.156220 - ❌ Error: Ingestion failed
+
+2026-04-19 11:05:20.157757 - 🚀 Pipeline started
+2026-04-19 11:05:20.235577 - ❌ Error: Ingestion failed
+
+2026-04-19 11:05:50.242936 - 🚀 Pipeline started
+2026-04-19 11:05:50.312633 - ❌ Error: Ingestion failed
+
+2026-04-19 11:06:20.314050 - 🚀 Pipeline started
+2026-04-19 11:06:20.431135 - ❌ Error: Ingestion failed
+
+2026-04-19 11:06:50.436105 - 🚀 Pipeline started
+2026-04-19 11:06:50.507298 - ❌ Error: Ingestion failed
+
+2026-04-19 11:07:20.509499 - 🚀 Pipeline started
+2026-04-19 11:07:20.569883 - ❌ Error: Ingestion failed
+
+2026-04-19 17:34:51.805098 - 🚀 Pipeline started
+2026-04-19 17:34:51.901500 - ❌ Error: Ingestion failed
+
+2026-04-19 17:35:21.902786 - 🚀 Pipeline started
+2026-04-19 17:35:21.994892 - ❌ Error: Ingestion failed
+
+2026-04-19 17:35:51.996830 - 🚀 Pipeline started
+2026-04-19 17:35:52.056850 - ❌ Error: Ingestion failed
+
+2026-04-19 17:36:03.864228 - 🚀 Pipeline started
+2026-04-19 17:36:03.934054 - ❌ Error: Ingestion failed
+
+2026-04-19 17:36:22.060330 - 🚀 Pipeline started
+2026-04-19 17:36:22.163923 - ❌ Error: Ingestion failed
+
+2026-04-19 17:36:33.941060 - 🚀 Pipeline started
+2026-04-19 17:36:34.061876 - ❌ Error: Ingestion failed
+
+2026-04-19 17:36:52.183162 - 🚀 Pipeline started
+2026-04-19 17:36:52.288616 - ❌ Error: Ingestion failed
+
+2026-04-19 17:37:04.063859 - 🚀 Pipeline started
+2026-04-19 17:37:04.146922 - ❌ Error: Ingestion failed
+
+2026-04-19 17:37:22.291557 - 🚀 Pipeline started
+2026-04-19 17:37:22.397778 - ❌ Error: Ingestion failed
+
+2026-04-19 17:37:34.148697 - 🚀 Pipeline started
+2026-04-19 17:37:34.222355 - ❌ Error: Ingestion failed
+
+2026-04-19 17:37:52.400530 - 🚀 Pipeline started
+2026-04-19 17:37:52.461103 - ❌ Error: Ingestion failed
+
+2026-04-19 17:38:04.223416 - 🚀 Pipeline started
+2026-04-19 17:38:04.281432 - ❌ Error: Ingestion failed
+
+2026-04-19 17:38:22.462241 - 🚀 Pipeline started
+2026-04-19 17:38:22.551069 - ❌ Error: Ingestion failed
+
+2026-04-19 17:38:34.296707 - 🚀 Pipeline started
+2026-04-19 17:38:34.410729 - ❌ Error: Ingestion failed
+
+2026-04-19 17:38:52.552324 - 🚀 Pipeline started
+2026-04-19 17:38:52.640647 - ❌ Error: Ingestion failed
+
+2026-04-19 17:39:04.412752 - 🚀 Pipeline started
+2026-04-19 17:39:04.518284 - ❌ Error: Ingestion failed
+
+2026-04-19 17:39:22.649175 - 🚀 Pipeline started
+2026-04-19 17:39:22.714495 - ❌ Error: Ingestion failed
+
+2026-04-19 17:39:34.520452 - 🚀 Pipeline started
+2026-04-19 17:39:34.606857 - ❌ Error: Ingestion failed
+
+2026-04-19 17:39:52.729653 - 🚀 Pipeline started
+2026-04-19 17:39:52.817473 - ❌ Error: Ingestion failed
+
+2026-04-19 17:40:04.610712 - 🚀 Pipeline started
+2026-04-19 17:40:04.727369 - ❌ Error: Ingestion failed
+
+2026-04-19 17:40:22.821629 - 🚀 Pipeline started
+2026-04-19 17:40:22.917328 - ❌ Error: Ingestion failed
+
+2026-04-19 17:40:34.732013 - 🚀 Pipeline started
+2026-04-19 17:40:34.803146 - ❌ Error: Ingestion failed
+
+2026-04-19 17:40:52.921132 - 🚀 Pipeline started
+2026-04-19 17:40:53.016207 - ❌ Error: Ingestion failed
+
+2026-04-19 17:41:04.806401 - 🚀 Pipeline started
+2026-04-19 17:41:04.922218 - ❌ Error: Ingestion failed
+
+2026-04-19 17:41:23.019815 - 🚀 Pipeline started
+2026-04-19 17:41:23.119697 - ❌ Error: Ingestion failed
+
+2026-04-19 17:41:34.923415 - 🚀 Pipeline started
+2026-04-19 17:41:35.015089 - ❌ Error: Ingestion failed
+
+2026-04-19 17:41:53.125537 - 🚀 Pipeline started
+2026-04-19 17:41:53.208688 - ❌ Error: Ingestion failed
+
+2026-04-19 17:42:05.017301 - 🚀 Pipeline started
+2026-04-19 17:42:05.139760 - ❌ Error: Ingestion failed
+
+2026-04-19 17:42:23.210696 - 🚀 Pipeline started
+2026-04-19 17:42:23.283262 - ❌ Error: Ingestion failed
+
+2026-04-19 17:42:35.141325 - 🚀 Pipeline started
+2026-04-19 17:42:35.189660 - ❌ Error: Ingestion failed
+
+2026-04-19 17:42:53.286650 - 🚀 Pipeline started
+2026-04-19 17:42:53.388926 - ❌ Error: Ingestion failed
+
+2026-04-19 17:43:05.209516 - 🚀 Pipeline started
+2026-04-19 17:43:05.300665 - ❌ Error: Ingestion failed
+
+2026-04-19 17:43:23.393316 - 🚀 Pipeline started
+2026-04-19 17:43:23.488012 - ❌ Error: Ingestion failed
+
+2026-04-19 17:43:35.311123 - 🚀 Pipeline started
+2026-04-19 17:43:35.416093 - ❌ Error: Ingestion failed
+
+2026-04-19 17:43:53.496574 - 🚀 Pipeline started
+2026-04-19 17:43:53.591587 - ❌ Error: Ingestion failed
+
+2026-04-19 17:44:05.424845 - 🚀 Pipeline started
+2026-04-19 17:44:05.532857 - ❌ Error: Ingestion failed
+
+2026-04-19 17:44:23.601397 - 🚀 Pipeline started
+2026-04-19 17:44:23.689593 - ❌ Error: Ingestion failed
+
+2026-04-19 17:44:35.542652 - 🚀 Pipeline started
+2026-04-19 17:44:35.658160 - ❌ Error: Ingestion failed
+
+2026-04-19 17:44:53.693797 - 🚀 Pipeline started
+2026-04-19 17:44:53.811076 - ❌ Error: Ingestion failed
+
+2026-04-19 17:45:05.670118 - 🚀 Pipeline started
+2026-04-19 17:45:05.785293 - ❌ Error: Ingestion failed
+
+2026-04-19 17:45:23.819013 - 🚀 Pipeline started
+2026-04-19 17:45:23.918394 - ❌ Error: Ingestion failed
+
+2026-04-19 17:45:35.790472 - 🚀 Pipeline started
+2026-04-19 17:45:35.910267 - ❌ Error: Ingestion failed
+
+2026-04-19 17:45:53.929777 - 🚀 Pipeline started
+2026-04-19 17:45:54.045727 - ❌ Error: Ingestion failed
+
+2026-04-19 17:46:05.915965 - 🚀 Pipeline started
+2026-04-19 17:46:05.983466 - ❌ Error: Ingestion failed
+
+2026-04-19 17:46:24.046946 - 🚀 Pipeline started
+2026-04-19 17:46:24.130304 - ❌ Error: Ingestion failed
+
+2026-04-19 17:46:35.997751 - 🚀 Pipeline started
+2026-04-19 17:46:36.108276 - ❌ Error: Ingestion failed
+
+2026-04-19 17:46:54.132661 - 🚀 Pipeline started
+2026-04-19 17:46:54.210206 - ❌ Error: Ingestion failed
+
+2026-04-19 17:47:06.114067 - 🚀 Pipeline started
+2026-04-19 17:47:06.229633 - ❌ Error: Ingestion failed
+
+2026-04-19 17:47:24.216237 - 🚀 Pipeline started
+2026-04-19 17:47:24.316034 - ❌ Error: Ingestion failed
+
+2026-04-19 17:47:36.232699 - 🚀 Pipeline started
+2026-04-19 17:47:36.326866 - ❌ Error: Ingestion failed
+
+2026-04-19 17:47:54.320737 - 🚀 Pipeline started
+2026-04-19 17:47:54.415341 - ❌ Error: Ingestion failed
+
+2026-04-19 17:48:06.331774 - 🚀 Pipeline started
+2026-04-19 17:48:06.440589 - ❌ Error: Ingestion failed
+
+2026-04-19 17:48:24.424238 - 🚀 Pipeline started
+2026-04-19 17:48:24.507669 - ❌ Error: Ingestion failed
+
+2026-04-19 17:48:36.444922 - 🚀 Pipeline started
+2026-04-19 17:48:36.562993 - ❌ Error: Ingestion failed
+
+2026-04-19 17:48:54.514710 - 🚀 Pipeline started
+2026-04-19 17:48:54.616887 - ❌ Error: Ingestion failed
+
+2026-04-19 17:49:06.564116 - 🚀 Pipeline started
+2026-04-19 17:49:06.693333 - ❌ Error: Ingestion failed
+
+2026-04-19 17:49:24.618595 - 🚀 Pipeline started
+2026-04-19 17:49:24.711903 - ❌ Error: Ingestion failed
+
+2026-04-19 17:49:36.700010 - 🚀 Pipeline started
+2026-04-19 17:49:36.831622 - ❌ Error: Ingestion failed
+
+2026-04-19 17:49:54.724253 - 🚀 Pipeline started
+2026-04-19 17:49:54.821402 - ❌ Error: Ingestion failed
+
+2026-04-19 17:50:06.835555 - 🚀 Pipeline started
+2026-04-19 17:50:06.951289 - ❌ Error: Ingestion failed
+
+2026-04-19 17:50:24.824110 - 🚀 Pipeline started
+2026-04-19 17:50:24.923748 - ❌ Error: Ingestion failed
+
+2026-04-19 17:50:36.954711 - 🚀 Pipeline started
+2026-04-19 17:50:37.058593 - ❌ Error: Ingestion failed
+
+2026-04-19 17:50:54.924448 - 🚀 Pipeline started
+2026-04-19 17:50:55.001451 - ❌ Error: Ingestion failed
+
+2026-04-19 17:51:07.066343 - 🚀 Pipeline started
+2026-04-19 17:51:07.168098 - ❌ Error: Ingestion failed
+
+2026-04-19 17:51:25.011380 - 🚀 Pipeline started
+2026-04-19 17:51:25.069755 - ❌ Error: Ingestion failed
+
+2026-04-19 17:51:37.185014 - 🚀 Pipeline started
+2026-04-19 17:51:37.242728 - ❌ Error: Ingestion failed
+
+2026-04-19 17:51:55.083664 - 🚀 Pipeline started
+2026-04-19 17:51:55.159206 - ❌ Error: Ingestion failed
+
+2026-04-19 17:52:07.261760 - 🚀 Pipeline started
+2026-04-19 17:52:07.368069 - ❌ Error: Ingestion failed
+
+2026-04-19 17:52:25.174728 - 🚀 Pipeline started
+2026-04-19 17:52:25.265066 - ❌ Error: Ingestion failed
+
+2026-04-19 17:52:37.375884 - 🚀 Pipeline started
+2026-04-19 17:52:37.477825 - ❌ Error: Ingestion failed
+
+2026-04-19 17:52:55.268258 - 🚀 Pipeline started
+2026-04-19 17:52:55.372721 - ❌ Error: Ingestion failed
+
+2026-04-19 17:53:07.479413 - 🚀 Pipeline started
+2026-04-19 17:53:07.551632 - ❌ Error: Ingestion failed
+
+2026-04-19 17:53:25.377593 - 🚀 Pipeline started
+2026-04-19 17:53:25.478610 - ❌ Error: Ingestion failed
+
+2026-04-19 17:53:37.552883 - 🚀 Pipeline started
+2026-04-19 17:53:37.648875 - ❌ Error: Ingestion failed
+
+2026-04-19 17:53:55.480111 - 🚀 Pipeline started
+2026-04-19 17:53:55.552700 - ❌ Error: Ingestion failed
+
+2026-04-19 17:54:07.651486 - 🚀 Pipeline started
+2026-04-19 17:54:07.763046 - ❌ Error: Ingestion failed
+
+2026-04-19 17:54:25.563561 - 🚀 Pipeline started
+2026-04-19 17:54:25.645601 - ❌ Error: Ingestion failed
+
+2026-04-19 17:54:37.771317 - 🚀 Pipeline started
+2026-04-19 17:54:37.901745 - ❌ Error: Ingestion failed
+
+2026-04-19 17:54:55.653363 - 🚀 Pipeline started
+2026-04-19 17:54:55.751850 - ❌ Error: Ingestion failed
+
+2026-04-19 17:55:07.902832 - 🚀 Pipeline started
+2026-04-19 17:55:07.997032 - ❌ Error: Ingestion failed
+
+2026-04-19 17:55:25.755678 - 🚀 Pipeline started
+2026-04-19 17:55:25.837959 - ❌ Error: Ingestion failed
+
+2026-04-19 17:55:37.998678 - 🚀 Pipeline started
+2026-04-19 17:55:38.076207 - ❌ Error: Ingestion failed
+
+2026-04-19 17:55:55.843167 - 🚀 Pipeline started
+2026-04-19 17:55:55.931187 - ❌ Error: Ingestion failed
+
+2026-04-19 17:56:08.081500 - 🚀 Pipeline started
+2026-04-19 17:56:08.205236 - ❌ Error: Ingestion failed
+
+2026-04-19 17:56:25.944209 - 🚀 Pipeline started
+2026-04-19 17:56:26.038792 - ❌ Error: Ingestion failed
+
+2026-04-19 17:56:38.212474 - 🚀 Pipeline started
+2026-04-19 17:56:38.345236 - ❌ Error: Ingestion failed
+
+2026-04-19 17:56:56.041984 - 🚀 Pipeline started
+2026-04-19 17:56:56.118945 - ❌ Error: Ingestion failed
+
+2026-04-19 17:57:08.351291 - 🚀 Pipeline started
+2026-04-19 17:57:08.485616 - ❌ Error: Ingestion failed
+
+2026-04-19 17:57:26.137834 - 🚀 Pipeline started
+2026-04-19 17:57:26.208646 - ❌ Error: Ingestion failed
+
+2026-04-19 17:57:38.487644 - 🚀 Pipeline started
+2026-04-19 17:57:38.597749 - ❌ Error: Ingestion failed
+
+2026-04-19 17:57:56.221616 - 🚀 Pipeline started
+2026-04-19 17:57:56.298409 - ❌ Error: Ingestion failed
+
+2026-04-19 17:58:08.600995 - 🚀 Pipeline started
+2026-04-19 17:58:08.716977 - ❌ Error: Ingestion failed
+
+2026-04-19 17:58:26.302251 - 🚀 Pipeline started
+2026-04-19 17:58:26.377565 - ❌ Error: Ingestion failed
+
+2026-04-19 17:58:38.719530 - 🚀 Pipeline started
+2026-04-19 17:58:38.794173 - ❌ Error: Ingestion failed
+
+2026-04-19 17:58:56.385716 - 🚀 Pipeline started
+2026-04-19 17:58:56.479624 - ❌ Error: Ingestion failed
+
+2026-04-19 17:59:08.806757 - 🚀 Pipeline started
+2026-04-19 17:59:08.912665 - ❌ Error: Ingestion failed
+
+2026-04-19 17:59:26.481768 - 🚀 Pipeline started
+2026-04-19 17:59:26.559357 - ❌ Error: Ingestion failed
+
+2026-04-19 17:59:38.916664 - 🚀 Pipeline started
+2026-04-19 17:59:38.999282 - ❌ Error: Ingestion failed
+
+2026-04-19 17:59:56.574115 - 🚀 Pipeline started
+2026-04-19 17:59:56.676661 - ❌ Error: Ingestion failed
+
+2026-04-19 18:00:09.002885 - 🚀 Pipeline started
+2026-04-19 18:00:09.073875 - ❌ Error: Ingestion failed
+
+2026-04-19 18:00:26.686835 - 🚀 Pipeline started
+2026-04-19 18:00:26.778414 - ❌ Error: Ingestion failed
+
+2026-04-19 18:00:39.076781 - 🚀 Pipeline started
+2026-04-19 18:00:39.178455 - ❌ Error: Ingestion failed
+
+2026-04-19 18:00:56.789234 - 🚀 Pipeline started
+2026-04-19 18:00:56.876998 - ❌ Error: Ingestion failed
+
+2026-04-19 18:01:09.195189 - 🚀 Pipeline started
+2026-04-19 18:01:09.286383 - ❌ Error: Ingestion failed
+
+2026-04-19 18:01:26.881407 - 🚀 Pipeline started
+2026-04-19 18:01:26.976277 - ❌ Error: Ingestion failed
+
+2026-04-19 18:01:39.291861 - 🚀 Pipeline started
+2026-04-19 18:01:39.409696 - ❌ Error: Ingestion failed
+
+2026-04-19 18:01:56.983766 - 🚀 Pipeline started
+2026-04-19 18:01:57.078093 - ❌ Error: Ingestion failed
+
+2026-04-19 18:02:09.425684 - 🚀 Pipeline started
+2026-04-19 18:02:09.508003 - ❌ Error: Ingestion failed
+
+2026-04-19 18:02:27.084130 - 🚀 Pipeline started
+2026-04-19 18:02:27.184309 - ❌ Error: Ingestion failed
+
+2026-04-19 18:02:39.508908 - 🚀 Pipeline started
+2026-04-19 18:02:39.611506 - ❌ Error: Ingestion failed
+
+2026-04-19 18:02:57.191231 - 🚀 Pipeline started
+2026-04-19 18:02:57.294773 - ❌ Error: Ingestion failed
+
+2026-04-19 18:03:09.612913 - 🚀 Pipeline started
+2026-04-19 18:03:09.718322 - ❌ Error: Ingestion failed
+
+2026-04-19 18:03:27.298581 - 🚀 Pipeline started
+2026-04-19 18:03:27.411584 - ❌ Error: Ingestion failed
+
+2026-04-19 18:03:39.722439 - 🚀 Pipeline started
+2026-04-19 18:03:39.822671 - ❌ Error: Ingestion failed
+
+2026-04-19 18:03:57.417522 - 🚀 Pipeline started
+2026-04-19 18:03:57.509206 - ❌ Error: Ingestion failed
+
+2026-04-19 18:04:09.829884 - 🚀 Pipeline started
+2026-04-19 18:04:09.941443 - ❌ Error: Ingestion failed
+
+2026-04-19 18:04:27.510772 - 🚀 Pipeline started
+2026-04-19 18:04:27.587019 - ❌ Error: Ingestion failed
+
+2026-04-19 18:04:39.944425 - 🚀 Pipeline started
+2026-04-19 18:04:40.048320 - ❌ Error: Ingestion failed
+
+2026-04-19 18:04:57.588231 - 🚀 Pipeline started
+2026-04-19 18:04:57.680143 - ❌ Error: Ingestion failed
+
+2026-04-19 18:05:10.055692 - 🚀 Pipeline started
+2026-04-19 18:05:10.163347 - ❌ Error: Ingestion failed
+
+2026-04-19 18:05:27.683162 - 🚀 Pipeline started
+2026-04-19 18:05:27.779584 - ❌ Error: Ingestion failed
+
+2026-04-19 18:05:40.165326 - 🚀 Pipeline started
+2026-04-19 18:05:40.279100 - ❌ Error: Ingestion failed
+
+2026-04-19 18:05:57.787272 - 🚀 Pipeline started
+2026-04-19 18:05:57.874253 - ❌ Error: Ingestion failed
+
+2026-04-19 18:06:10.280931 - 🚀 Pipeline started
+2026-04-19 18:06:10.392959 - ❌ Error: Ingestion failed
+
+2026-04-19 18:06:27.875496 - 🚀 Pipeline started
+2026-04-19 18:06:27.977473 - ❌ Error: Ingestion failed
+
+2026-04-19 18:06:40.396853 - 🚀 Pipeline started
+2026-04-19 18:06:40.505239 - ❌ Error: Ingestion failed
+
+2026-04-19 18:06:57.982768 - 🚀 Pipeline started
+2026-04-19 18:06:58.056555 - ❌ Error: Ingestion failed
+
+2026-04-19 18:07:10.505998 - 🚀 Pipeline started
+2026-04-19 18:07:10.565844 - ❌ Error: Ingestion failed
+
+2026-04-19 18:07:28.060053 - 🚀 Pipeline started
+2026-04-19 18:07:28.122822 - ❌ Error: Ingestion failed
+
+2026-04-19 18:07:40.572631 - 🚀 Pipeline started
+2026-04-19 18:07:40.646877 - ❌ Error: Ingestion failed
+
+2026-04-19 18:07:58.135304 - 🚀 Pipeline started
+2026-04-19 18:07:58.206070 - ❌ Error: Ingestion failed
+
+2026-04-19 18:08:10.651246 - 🚀 Pipeline started
+2026-04-19 18:08:10.720531 - ❌ Error: Ingestion failed
+
+2026-04-19 18:08:28.215876 - 🚀 Pipeline started
+2026-04-19 18:08:28.302994 - ❌ Error: Ingestion failed
+
+2026-04-19 18:08:40.726813 - 🚀 Pipeline started
+2026-04-19 18:08:40.798985 - ❌ Error: Ingestion failed
+
+2026-04-19 18:08:58.304809 - 🚀 Pipeline started
+2026-04-19 18:08:58.378663 - ❌ Error: Ingestion failed
+
+2026-04-19 18:09:10.802394 - 🚀 Pipeline started
+2026-04-19 18:09:10.878553 - ❌ Error: Ingestion failed
+
+2026-04-19 18:09:28.380193 - 🚀 Pipeline started
+2026-04-19 18:09:28.453544 - ❌ Error: Ingestion failed
+
+2026-04-19 18:09:40.887301 - 🚀 Pipeline started
+2026-04-19 18:09:40.959801 - ❌ Error: Ingestion failed
+
+2026-04-19 18:09:58.460822 - 🚀 Pipeline started
+2026-04-19 18:09:58.521474 - ❌ Error: Ingestion failed
+
+2026-04-19 18:10:10.961547 - 🚀 Pipeline started
+2026-04-19 18:10:11.039596 - ❌ Error: Ingestion failed
+
+2026-04-19 18:10:28.536903 - 🚀 Pipeline started
+2026-04-19 18:10:28.607167 - ❌ Error: Ingestion failed
+
+2026-04-19 18:10:41.042687 - 🚀 Pipeline started
+2026-04-19 18:10:41.120720 - ❌ Error: Ingestion failed
+
+2026-04-19 18:10:58.612424 - 🚀 Pipeline started
+2026-04-19 18:10:58.669533 - ❌ Error: Ingestion failed
+
+2026-04-19 18:11:11.126471 - 🚀 Pipeline started
+2026-04-19 18:11:11.206106 - ❌ Error: Ingestion failed
+
+2026-04-19 18:11:28.683751 - 🚀 Pipeline started
+2026-04-19 18:11:28.765138 - ❌ Error: Ingestion failed
+
+2026-04-19 18:11:41.207915 - 🚀 Pipeline started
+2026-04-19 18:11:41.285603 - ❌ Error: Ingestion failed
+
+2026-04-19 18:11:58.767616 - 🚀 Pipeline started
+2026-04-19 18:11:58.843528 - ❌ Error: Ingestion failed
+
+2026-04-19 18:12:11.288585 - 🚀 Pipeline started
+2026-04-19 18:12:11.361384 - ❌ Error: Ingestion failed
+
+2026-04-19 18:12:28.850827 - 🚀 Pipeline started
+2026-04-19 18:12:28.919152 - ❌ Error: Ingestion failed
+
+2026-04-19 18:12:41.367327 - 🚀 Pipeline started
+2026-04-19 18:12:41.437048 - ❌ Error: Ingestion failed
+
+2026-04-19 18:12:58.926245 - 🚀 Pipeline started
+2026-04-19 18:12:58.999529 - ❌ Error: Ingestion failed
+
+2026-04-19 18:13:11.444402 - 🚀 Pipeline started
+2026-04-19 18:13:11.521878 - ❌ Error: Ingestion failed
+
+2026-04-19 18:13:29.002563 - 🚀 Pipeline started
+2026-04-19 18:13:29.083855 - ❌ Error: Ingestion failed
+
+2026-04-19 18:13:41.526169 - 🚀 Pipeline started
+2026-04-19 18:13:41.593804 - ❌ Error: Ingestion failed
+
+2026-04-19 18:13:59.086553 - 🚀 Pipeline started
+2026-04-19 18:13:59.149115 - ❌ Error: Ingestion failed
+
+2026-04-19 18:14:11.602308 - 🚀 Pipeline started
+2026-04-19 18:14:11.657014 - ❌ Error: Ingestion failed
+
+2026-04-19 18:14:29.160577 - 🚀 Pipeline started
+2026-04-19 18:14:29.219425 - ❌ Error: Ingestion failed
+
+2026-04-19 18:14:41.668565 - 🚀 Pipeline started
+2026-04-19 18:14:41.744765 - ❌ Error: Ingestion failed
+
+2026-04-19 18:14:59.234537 - 🚀 Pipeline started
+2026-04-19 18:14:59.428852 - ❌ Error: Ingestion failed
+
+2026-04-19 18:15:11.746719 - 🚀 Pipeline started
+2026-04-19 18:15:11.821863 - ❌ Error: Ingestion failed
+
+2026-04-19 18:15:29.431310 - 🚀 Pipeline started
+2026-04-19 18:15:29.496032 - ❌ Error: Ingestion failed
+
+2026-04-19 18:15:41.824584 - 🚀 Pipeline started
+2026-04-19 18:15:41.901922 - ❌ Error: Ingestion failed
+
+2026-04-19 18:15:59.502604 - 🚀 Pipeline started
+2026-04-19 18:15:59.569838 - ❌ Error: Ingestion failed
+
+2026-04-19 18:16:11.904110 - 🚀 Pipeline started
+2026-04-19 18:16:11.981541 - ❌ Error: Ingestion failed
+
+2026-04-19 18:16:29.580628 - 🚀 Pipeline started
+2026-04-19 18:16:29.657584 - ❌ Error: Ingestion failed
+
+2026-04-19 18:16:41.987417 - 🚀 Pipeline started
+2026-04-19 18:16:42.054912 - ❌ Error: Ingestion failed
+
+2026-04-19 18:16:59.664103 - 🚀 Pipeline started
+2026-04-19 18:16:59.740159 - ❌ Error: Ingestion failed
+
+2026-04-19 18:17:12.062130 - 🚀 Pipeline started
+2026-04-19 18:17:12.142442 - ❌ Error: Ingestion failed
+
+2026-04-19 18:17:29.742079 - 🚀 Pipeline started
+2026-04-19 18:17:29.819671 - ❌ Error: Ingestion failed
+
+2026-04-19 18:17:42.145877 - 🚀 Pipeline started
+2026-04-19 18:17:42.210477 - ❌ Error: Ingestion failed
+
+2026-04-19 18:17:59.822222 - 🚀 Pipeline started
+2026-04-19 18:17:59.885075 - ❌ Error: Ingestion failed
+
+2026-04-19 18:18:12.215904 - 🚀 Pipeline started
+2026-04-19 18:18:12.291395 - ❌ Error: Ingestion failed
+
+2026-04-19 18:18:29.888298 - 🚀 Pipeline started
+2026-04-19 18:18:29.970093 - ❌ Error: Ingestion failed
+
+2026-04-19 18:18:42.295353 - 🚀 Pipeline started
+2026-04-19 18:18:42.366441 - ❌ Error: Ingestion failed
+
+2026-04-19 18:18:59.977943 - 🚀 Pipeline started
+2026-04-19 18:19:00.036656 - ❌ Error: Ingestion failed
+
+2026-04-19 18:19:12.370699 - 🚀 Pipeline started
+2026-04-19 18:19:12.448716 - ❌ Error: Ingestion failed
+
+2026-04-19 18:19:30.050112 - 🚀 Pipeline started
+2026-04-19 18:19:30.116770 - ❌ Error: Ingestion failed
+
+2026-04-19 18:19:42.451453 - 🚀 Pipeline started
+2026-04-19 18:19:42.524187 - ❌ Error: Ingestion failed
+
+2026-04-19 18:20:00.125486 - 🚀 Pipeline started
+2026-04-19 18:20:00.200194 - ❌ Error: Ingestion failed
+
+2026-04-19 18:20:12.528496 - 🚀 Pipeline started
+2026-04-19 18:20:12.617060 - ❌ Error: Ingestion failed
+
+2026-04-19 18:20:30.211605 - 🚀 Pipeline started
+2026-04-19 18:20:30.337177 - ❌ Error: Ingestion failed
+
+2026-04-19 18:20:42.620349 - 🚀 Pipeline started
+2026-04-19 18:20:42.700978 - ❌ Error: Ingestion failed
+
+2026-04-19 18:21:00.338776 - 🚀 Pipeline started
+2026-04-19 18:21:00.416034 - ❌ Error: Ingestion failed
+
+2026-04-19 18:21:12.705832 - 🚀 Pipeline started
+2026-04-19 18:21:12.775411 - ❌ Error: Ingestion failed
+
+2026-04-19 18:21:30.417777 - 🚀 Pipeline started
+2026-04-19 18:21:30.494730 - ❌ Error: Ingestion failed
+
+2026-04-19 18:21:42.783488 - 🚀 Pipeline started
+2026-04-19 18:21:42.857102 - ❌ Error: Ingestion failed
+
+2026-04-19 18:22:00.497991 - 🚀 Pipeline started
+2026-04-19 18:22:00.574854 - ❌ Error: Ingestion failed
+
+2026-04-19 18:22:12.862465 - 🚀 Pipeline started
+2026-04-19 18:22:12.934734 - ❌ Error: Ingestion failed
+
+2026-04-19 18:22:30.588408 - 🚀 Pipeline started
+2026-04-19 18:22:30.662386 - ❌ Error: Ingestion failed
+
+2026-04-19 18:22:42.941632 - 🚀 Pipeline started
+2026-04-19 18:22:43.027768 - ❌ Error: Ingestion failed
+
+2026-04-19 18:23:00.664449 - 🚀 Pipeline started
+2026-04-19 18:23:01.006450 - ❌ Error: Ingestion failed
+
+2026-04-19 18:23:13.029774 - 🚀 Pipeline started
+2026-04-19 18:23:13.104808 - ❌ Error: Ingestion failed
+
+2026-04-19 18:23:31.045836 - 🚀 Pipeline started
+2026-04-19 18:23:31.118240 - ❌ Error: Ingestion failed
+
+2026-04-19 18:23:43.109586 - 🚀 Pipeline started
+2026-04-19 18:23:43.186382 - ❌ Error: Ingestion failed
+
+2026-04-19 18:24:01.123803 - 🚀 Pipeline started
+2026-04-19 18:24:01.192202 - ❌ Error: Ingestion failed
+
+2026-04-19 18:24:13.189902 - 🚀 Pipeline started
+2026-04-19 18:24:13.265291 - ❌ Error: Ingestion failed
+
+2026-04-19 18:24:31.197228 - 🚀 Pipeline started
+2026-04-19 18:24:31.268946 - ❌ Error: Ingestion failed
+
+2026-04-19 18:24:43.267153 - 🚀 Pipeline started
+2026-04-19 18:24:43.339778 - ❌ Error: Ingestion failed
+
+2026-04-19 18:25:01.271504 - 🚀 Pipeline started
+2026-04-19 18:25:01.344304 - ❌ Error: Ingestion failed
+
+2026-04-19 18:25:13.343654 - 🚀 Pipeline started
+2026-04-19 18:25:13.416651 - ❌ Error: Ingestion failed
+
+2026-04-19 18:25:31.352632 - 🚀 Pipeline started
+2026-04-19 18:25:31.417766 - ❌ Error: Ingestion failed
+
+2026-04-19 18:25:43.425128 - 🚀 Pipeline started
+2026-04-19 18:25:43.496151 - ❌ Error: Ingestion failed
+
+2026-04-19 18:26:01.424221 - 🚀 Pipeline started
+2026-04-19 18:26:01.490149 - ❌ Error: Ingestion failed
+
+2026-04-19 18:26:13.500066 - 🚀 Pipeline started
+2026-04-19 18:26:13.574212 - ❌ Error: Ingestion failed
+
+2026-04-19 18:26:31.496879 - 🚀 Pipeline started
+2026-04-19 18:26:31.569467 - ❌ Error: Ingestion failed
+
+2026-04-19 18:26:43.582936 - 🚀 Pipeline started
+2026-04-19 18:26:43.659271 - ❌ Error: Ingestion failed
+
+2026-04-19 18:27:01.571787 - 🚀 Pipeline started
+2026-04-19 18:27:01.640167 - ❌ Error: Ingestion failed
+
+2026-04-19 18:27:13.660508 - 🚀 Pipeline started
+2026-04-19 18:27:13.731020 - ❌ Error: Ingestion failed
+
+2026-04-19 18:27:31.648973 - 🚀 Pipeline started
+2026-04-19 18:27:31.730810 - ❌ Error: Ingestion failed
+
+2026-04-19 18:27:43.736073 - 🚀 Pipeline started
+2026-04-19 18:27:43.814103 - ❌ Error: Ingestion failed
+
+2026-04-19 18:28:01.733197 - 🚀 Pipeline started
+2026-04-19 18:28:01.794974 - ❌ Error: Ingestion failed
+
+2026-04-19 18:28:13.820621 - 🚀 Pipeline started
+2026-04-19 18:28:13.894231 - ❌ Error: Ingestion failed
+
+2026-04-19 18:28:31.804633 - 🚀 Pipeline started
+2026-04-19 18:28:31.876220 - ❌ Error: Ingestion failed
+
+2026-04-19 18:28:43.901462 - 🚀 Pipeline started
+2026-04-19 18:28:43.986065 - ❌ Error: Ingestion failed
+
+2026-04-19 18:29:01.877855 - 🚀 Pipeline started
+2026-04-19 18:29:01.945489 - ❌ Error: Ingestion failed
+
+2026-04-19 18:29:13.990479 - 🚀 Pipeline started
+2026-04-19 18:29:14.072808 - ❌ Error: Ingestion failed
+
+2026-04-19 18:29:31.950311 - 🚀 Pipeline started
+2026-04-19 18:29:32.018560 - ❌ Error: Ingestion failed
+
+2026-04-19 18:29:44.091466 - 🚀 Pipeline started
+2026-04-19 18:29:44.226792 - ❌ Error: Ingestion failed
+
+2026-04-19 18:30:02.032587 - 🚀 Pipeline started
+2026-04-19 18:30:02.099317 - ❌ Error: Ingestion failed
+
+2026-04-19 18:30:14.228571 - 🚀 Pipeline started
+2026-04-19 18:30:14.300852 - ❌ Error: Ingestion failed
+
+2026-04-19 18:30:32.102884 - 🚀 Pipeline started
+2026-04-19 18:30:32.178567 - ❌ Error: Ingestion failed
+
+2026-04-19 18:30:44.307472 - 🚀 Pipeline started
+2026-04-19 18:30:44.381839 - ❌ Error: Ingestion failed
+
+2026-04-19 18:31:02.181333 - 🚀 Pipeline started
+2026-04-19 18:31:02.256008 - ❌ Error: Ingestion failed
+
+2026-04-19 18:31:14.397198 - 🚀 Pipeline started
+2026-04-19 18:31:14.464757 - ❌ Error: Ingestion failed
+
+2026-04-19 18:31:32.257566 - 🚀 Pipeline started
+2026-04-19 18:31:32.339717 - ❌ Error: Ingestion failed
+
+2026-04-19 18:31:44.468882 - 🚀 Pipeline started
+2026-04-19 18:31:44.552502 - ❌ Error: Ingestion failed
+
+2026-04-19 18:32:02.345318 - 🚀 Pipeline started
+2026-04-19 18:32:02.418522 - ❌ Error: Ingestion failed
+
+2026-04-19 18:32:14.554681 - 🚀 Pipeline started
+2026-04-19 18:32:14.628235 - ❌ Error: Ingestion failed
+
+2026-04-19 18:32:32.421201 - 🚀 Pipeline started
+2026-04-19 18:32:32.491489 - ❌ Error: Ingestion failed
+
+2026-04-19 18:32:44.635195 - 🚀 Pipeline started
+2026-04-19 18:32:44.711060 - ❌ Error: Ingestion failed
+
+2026-04-19 18:33:02.495357 - 🚀 Pipeline started
+2026-04-19 18:33:02.570509 - ❌ Error: Ingestion failed
+
+2026-04-19 18:33:14.716168 - 🚀 Pipeline started
+2026-04-19 18:33:14.802578 - ❌ Error: Ingestion failed
+
+2026-04-19 18:33:32.572428 - 🚀 Pipeline started
+2026-04-19 18:33:32.631869 - ❌ Error: Ingestion failed
+
+2026-04-19 18:33:44.804739 - 🚀 Pipeline started
+2026-04-19 18:33:44.879999 - ❌ Error: Ingestion failed
+
+2026-04-19 18:34:02.646588 - 🚀 Pipeline started
+2026-04-19 18:34:02.703646 - ❌ Error: Ingestion failed
+
+2026-04-19 18:34:14.885157 - 🚀 Pipeline started
+2026-04-19 18:34:14.963025 - ❌ Error: Ingestion failed
+
+2026-04-19 18:34:32.707219 - 🚀 Pipeline started
+2026-04-19 18:34:32.765432 - ❌ Error: Ingestion failed
+
+2026-04-19 18:34:44.966047 - 🚀 Pipeline started
+2026-04-19 18:34:45.047035 - ❌ Error: Ingestion failed
+
+2026-04-19 18:35:02.778695 - 🚀 Pipeline started
+2026-04-19 18:35:02.847344 - ❌ Error: Ingestion failed
+
+2026-04-19 18:35:15.048724 - 🚀 Pipeline started
+2026-04-19 18:35:15.113625 - ❌ Error: Ingestion failed
+
+2026-04-19 18:35:32.856619 - 🚀 Pipeline started
+2026-04-19 18:35:32.935647 - ❌ Error: Ingestion failed
+
+2026-04-19 18:35:45.120011 - 🚀 Pipeline started
+2026-04-19 18:35:45.211195 - ❌ Error: Ingestion failed
+
+2026-04-19 18:36:02.936988 - 🚀 Pipeline started
+2026-04-19 18:36:02.999684 - ❌ Error: Ingestion failed
+
+2026-04-19 18:36:15.221259 - 🚀 Pipeline started
+2026-04-19 18:36:15.296879 - ❌ Error: Ingestion failed
+
+2026-04-19 18:36:33.006961 - 🚀 Pipeline started
+2026-04-19 18:36:33.081819 - ❌ Error: Ingestion failed
+
+2026-04-19 18:36:45.308994 - 🚀 Pipeline started
+2026-04-19 18:36:45.379250 - ❌ Error: Ingestion failed
+
+2026-04-19 18:37:03.090396 - 🚀 Pipeline started
+2026-04-19 18:37:03.157863 - ❌ Error: Ingestion failed
+
+2026-04-19 18:37:15.381438 - 🚀 Pipeline started
+2026-04-19 18:37:15.460622 - ❌ Error: Ingestion failed
+
+2026-04-19 18:37:33.160376 - 🚀 Pipeline started
+2026-04-19 18:37:33.236265 - ❌ Error: Ingestion failed
+
+2026-04-19 18:37:45.462126 - 🚀 Pipeline started
+2026-04-19 18:37:45.528724 - ❌ Error: Ingestion failed
+
+2026-04-19 18:38:03.243997 - 🚀 Pipeline started
+2026-04-19 18:38:03.355931 - ❌ Error: Ingestion failed
+
+2026-04-19 18:38:15.537075 - 🚀 Pipeline started
+2026-04-19 18:38:15.618450 - ❌ Error: Ingestion failed
+
+2026-04-19 18:38:33.360601 - 🚀 Pipeline started
+2026-04-19 18:38:33.437286 - ❌ Error: Ingestion failed
+
+2026-04-19 18:38:45.625792 - 🚀 Pipeline started
+2026-04-19 18:38:45.700749 - ❌ Error: Ingestion failed
+
+2026-04-19 18:39:03.445849 - 🚀 Pipeline started
+2026-04-19 18:39:03.527938 - ❌ Error: Ingestion failed
+
+2026-04-19 18:39:15.706595 - 🚀 Pipeline started
+2026-04-19 18:39:15.775967 - ❌ Error: Ingestion failed
+
+2026-04-19 18:39:33.533040 - 🚀 Pipeline started
+2026-04-19 18:39:33.610348 - ❌ Error: Ingestion failed
+
+2026-04-19 18:39:45.781031 - 🚀 Pipeline started
+2026-04-19 18:39:45.872698 - ❌ Error: Ingestion failed
+
+2026-04-19 18:40:03.621668 - 🚀 Pipeline started
+2026-04-19 18:40:03.707610 - ❌ Error: Ingestion failed
+
+2026-04-19 18:40:15.874491 - 🚀 Pipeline started
+2026-04-19 18:40:15.947577 - ❌ Error: Ingestion failed
+
+2026-04-19 18:40:33.709828 - 🚀 Pipeline started
+2026-04-19 18:40:33.799025 - ❌ Error: Ingestion failed
+
+2026-04-19 18:40:45.948546 - 🚀 Pipeline started
+2026-04-19 18:40:46.036241 - ❌ Error: Ingestion failed
+
+2026-04-19 18:41:03.801668 - 🚀 Pipeline started
+2026-04-19 18:41:03.877019 - ❌ Error: Ingestion failed
+
+2026-04-19 18:41:16.043155 - 🚀 Pipeline started
+2026-04-19 18:41:16.123262 - ❌ Error: Ingestion failed
+
+2026-04-19 18:41:33.878970 - 🚀 Pipeline started
+2026-04-19 18:41:33.956010 - ❌ Error: Ingestion failed
+
+2026-04-19 18:41:46.132187 - 🚀 Pipeline started
+2026-04-19 18:41:46.208901 - ❌ Error: Ingestion failed
+
+2026-04-19 18:42:03.968253 - 🚀 Pipeline started
+2026-04-19 18:42:04.053219 - ❌ Error: Ingestion failed
+
+2026-04-19 18:42:16.213022 - 🚀 Pipeline started
+2026-04-19 18:42:16.298266 - ❌ Error: Ingestion failed
+
+2026-04-19 18:42:34.058664 - 🚀 Pipeline started
+2026-04-19 18:42:34.146318 - ❌ Error: Ingestion failed
+
+2026-04-19 18:42:46.305150 - 🚀 Pipeline started
+2026-04-19 18:42:46.387682 - ❌ Error: Ingestion failed
+
+2026-04-19 18:43:04.148519 - 🚀 Pipeline started
+2026-04-19 18:43:04.212757 - ❌ Error: Ingestion failed
+
+2026-04-19 18:43:16.389021 - 🚀 Pipeline started
+2026-04-19 18:43:16.455833 - ❌ Error: Ingestion failed
+
+2026-04-19 18:43:34.218381 - 🚀 Pipeline started
+2026-04-19 18:43:34.285235 - ❌ Error: Ingestion failed
+
+2026-04-19 18:43:46.463877 - 🚀 Pipeline started
+2026-04-19 18:43:46.540642 - ❌ Error: Ingestion failed
+
+2026-04-19 18:44:04.297805 - 🚀 Pipeline started
+2026-04-19 18:44:04.377478 - ❌ Error: Ingestion failed
+
+2026-04-19 18:44:16.548381 - 🚀 Pipeline started
+2026-04-19 18:44:16.631310 - ❌ Error: Ingestion failed
+
+2026-04-19 18:44:34.387882 - 🚀 Pipeline started
+2026-04-19 18:44:34.473702 - ❌ Error: Ingestion failed
+
+2026-04-19 18:44:46.639767 - 🚀 Pipeline started
+2026-04-19 18:44:46.710961 - ❌ Error: Ingestion failed
+
+2026-04-19 18:45:04.477155 - 🚀 Pipeline started
+2026-04-19 18:45:04.534954 - ❌ Error: Ingestion failed
+
+2026-04-19 18:45:16.712868 - 🚀 Pipeline started
+2026-04-19 18:45:16.788936 - ❌ Error: Ingestion failed
+
+2026-04-19 18:45:34.543519 - 🚀 Pipeline started
+2026-04-19 18:45:34.625278 - ❌ Error: Ingestion failed
+
+2026-04-19 18:45:46.795737 - 🚀 Pipeline started
+2026-04-19 18:45:46.870318 - ❌ Error: Ingestion failed
+
+2026-04-19 18:46:04.628171 - 🚀 Pipeline started
+2026-04-19 18:46:04.713734 - ❌ Error: Ingestion failed
+
+2026-04-19 18:46:16.877578 - 🚀 Pipeline started
+2026-04-19 18:46:16.947318 - ❌ Error: Ingestion failed
+
+2026-04-19 18:46:34.720199 - 🚀 Pipeline started
+2026-04-19 18:46:34.793598 - ❌ Error: Ingestion failed
+
+2026-04-19 18:46:46.950822 - 🚀 Pipeline started
+2026-04-19 18:46:47.024743 - ❌ Error: Ingestion failed
+
+2026-04-19 18:47:04.795937 - 🚀 Pipeline started
+2026-04-19 18:47:04.880905 - ❌ Error: Ingestion failed
+
+2026-04-19 18:47:17.026959 - 🚀 Pipeline started
+2026-04-19 18:47:17.106252 - ❌ Error: Ingestion failed
+
+2026-04-19 18:47:34.886971 - 🚀 Pipeline started
+2026-04-19 18:47:34.946263 - ❌ Error: Ingestion failed
+
+2026-04-19 18:47:47.113794 - 🚀 Pipeline started
+2026-04-19 18:47:47.174366 - ❌ Error: Ingestion failed
+
+2026-04-19 18:48:04.955197 - 🚀 Pipeline started
+2026-04-19 18:48:05.029676 - ❌ Error: Ingestion failed
+
+2026-04-19 18:48:17.182467 - 🚀 Pipeline started
+2026-04-19 18:48:17.260068 - ❌ Error: Ingestion failed
+
+2026-04-19 18:48:35.032874 - 🚀 Pipeline started
+2026-04-19 18:48:35.112271 - ❌ Error: Ingestion failed
+
+2026-04-19 18:48:47.261942 - 🚀 Pipeline started
+2026-04-19 18:48:47.338085 - ❌ Error: Ingestion failed
+
+2026-04-19 18:49:05.120607 - 🚀 Pipeline started
+2026-04-19 18:49:05.206709 - ❌ Error: Ingestion failed
+
+2026-04-19 18:49:17.341443 - 🚀 Pipeline started
+2026-04-19 18:49:17.432306 - ❌ Error: Ingestion failed
+
+2026-04-19 18:49:35.209983 - 🚀 Pipeline started
+2026-04-19 18:49:35.280819 - ❌ Error: Ingestion failed
+
+2026-04-19 18:49:47.434911 - 🚀 Pipeline started
+2026-04-19 18:49:47.514705 - ❌ Error: Ingestion failed
+
+2026-04-19 18:50:05.294423 - 🚀 Pipeline started
+2026-04-19 18:50:05.364364 - ❌ Error: Ingestion failed
+
+2026-04-19 18:50:17.516892 - 🚀 Pipeline started
+2026-04-19 18:50:17.574020 - ❌ Error: Ingestion failed
+
+2026-04-19 18:50:35.369172 - 🚀 Pipeline started
+2026-04-19 18:50:35.440749 - ❌ Error: Ingestion failed
+
+2026-04-19 18:50:47.581166 - 🚀 Pipeline started
+2026-04-19 18:50:47.647678 - ❌ Error: Ingestion failed
+
+2026-04-19 18:51:05.444055 - 🚀 Pipeline started
+2026-04-19 18:51:05.522148 - ❌ Error: Ingestion failed
+
+2026-04-19 18:51:17.650265 - 🚀 Pipeline started
+2026-04-19 18:51:17.739566 - ❌ Error: Ingestion failed
+
+2026-04-19 18:51:35.523729 - 🚀 Pipeline started
+2026-04-19 18:51:35.592511 - ❌ Error: Ingestion failed
+
+2026-04-19 18:51:47.748462 - 🚀 Pipeline started
+2026-04-19 18:51:47.816186 - ❌ Error: Ingestion failed
+
+2026-04-19 18:52:05.602826 - 🚀 Pipeline started
+2026-04-19 18:52:05.674391 - ❌ Error: Ingestion failed
+
+2026-04-19 18:52:17.819581 - 🚀 Pipeline started
+2026-04-19 18:52:17.898810 - ❌ Error: Ingestion failed
+
+2026-04-19 18:52:35.686054 - 🚀 Pipeline started
+2026-04-19 18:52:35.760722 - ❌ Error: Ingestion failed
+
+2026-04-19 18:52:47.900406 - 🚀 Pipeline started
+2026-04-19 18:52:47.974152 - ❌ Error: Ingestion failed
+
+2026-04-19 18:53:05.768321 - 🚀 Pipeline started
+2026-04-19 18:53:05.848528 - ❌ Error: Ingestion failed
+
+2026-04-19 18:53:17.976875 - 🚀 Pipeline started
+2026-04-19 18:53:18.057141 - ❌ Error: Ingestion failed
+
+2026-04-19 18:53:35.849455 - 🚀 Pipeline started
+2026-04-19 18:53:35.941972 - ❌ Error: Ingestion failed
+
+2026-04-19 18:53:48.060748 - 🚀 Pipeline started
+2026-04-19 18:53:48.129320 - ❌ Error: Ingestion failed
+
+2026-04-19 18:54:05.945381 - 🚀 Pipeline started
+2026-04-19 18:54:06.015598 - ❌ Error: Ingestion failed
+
+2026-04-19 18:54:18.132031 - 🚀 Pipeline started
+2026-04-19 18:54:18.210910 - ❌ Error: Ingestion failed
+
+2026-04-19 18:54:36.026162 - 🚀 Pipeline started
+2026-04-19 18:54:36.105270 - ❌ Error: Ingestion failed
+
+2026-04-19 18:54:48.214845 - 🚀 Pipeline started
+2026-04-19 18:54:48.288805 - ❌ Error: Ingestion failed
+
+2026-04-19 18:55:06.107784 - 🚀 Pipeline started
+2026-04-19 18:55:06.186095 - ❌ Error: Ingestion failed
+
+2026-04-19 18:55:18.292879 - 🚀 Pipeline started
+2026-04-19 18:55:18.373026 - ❌ Error: Ingestion failed
+
+2026-04-19 18:55:36.189472 - 🚀 Pipeline started
+2026-04-19 18:55:36.261783 - ❌ Error: Ingestion failed
+
+2026-04-19 18:55:48.375348 - 🚀 Pipeline started
+2026-04-19 18:55:48.450415 - ❌ Error: Ingestion failed
+
+2026-04-19 18:56:06.264786 - 🚀 Pipeline started
+2026-04-19 18:56:06.335143 - ❌ Error: Ingestion failed
+
+2026-04-19 18:56:18.452657 - 🚀 Pipeline started
+2026-04-19 18:56:18.514283 - ❌ Error: Ingestion failed
+
+2026-04-19 18:56:36.337046 - 🚀 Pipeline started
+2026-04-19 18:56:36.398315 - ❌ Error: Ingestion failed
+
+2026-04-19 18:56:48.518815 - 🚀 Pipeline started
+2026-04-19 18:56:48.590897 - ❌ Error: Ingestion failed
+
+2026-04-19 18:57:06.414059 - 🚀 Pipeline started
+2026-04-19 18:57:06.483992 - ❌ Error: Ingestion failed
+
+2026-04-19 18:57:18.593879 - 🚀 Pipeline started
+2026-04-19 18:57:18.661941 - ❌ Error: Ingestion failed
+
+2026-04-19 18:57:36.491788 - 🚀 Pipeline started
+2026-04-19 18:57:36.549342 - ❌ Error: Ingestion failed
+
+2026-04-19 18:57:48.666857 - 🚀 Pipeline started
+2026-04-19 18:57:48.739378 - ❌ Error: Ingestion failed
+
+2026-04-19 18:58:06.557315 - 🚀 Pipeline started
+2026-04-19 18:58:06.618958 - ❌ Error: Ingestion failed
+
+2026-04-19 18:58:18.744158 - 🚀 Pipeline started
+2026-04-19 18:58:18.823157 - ❌ Error: Ingestion failed
+
+2026-04-19 18:58:36.630020 - 🚀 Pipeline started
+2026-04-19 18:58:36.695494 - ❌ Error: Ingestion failed
+
+2026-04-19 18:58:48.825501 - 🚀 Pipeline started
+2026-04-19 18:58:48.895081 - ❌ Error: Ingestion failed
+
+2026-04-19 18:59:06.701678 - 🚀 Pipeline started
+2026-04-19 18:59:06.773304 - ❌ Error: Ingestion failed
+
+2026-04-19 18:59:18.896599 - 🚀 Pipeline started
+2026-04-19 18:59:18.967891 - ❌ Error: Ingestion failed
+
+2026-04-19 18:59:36.786829 - 🚀 Pipeline started
+2026-04-19 18:59:36.861639 - ❌ Error: Ingestion failed
+
+2026-04-19 18:59:48.970212 - 🚀 Pipeline started
+2026-04-19 18:59:49.037525 - ❌ Error: Ingestion failed
+
+2026-04-19 19:00:06.864704 - 🚀 Pipeline started
+2026-04-19 19:00:06.934938 - ❌ Error: Ingestion failed
+
+2026-04-19 19:00:19.039497 - 🚀 Pipeline started
+2026-04-19 19:00:19.116858 - ❌ Error: Ingestion failed
+
+2026-04-19 19:00:36.942833 - 🚀 Pipeline started
+2026-04-19 19:00:37.028801 - ❌ Error: Ingestion failed
+
+2026-04-19 19:00:49.118948 - 🚀 Pipeline started
+2026-04-19 19:00:49.199634 - ❌ Error: Ingestion failed
+
+2026-04-19 19:01:07.030522 - 🚀 Pipeline started
+2026-04-19 19:01:07.102625 - ❌ Error: Ingestion failed
+
+2026-04-19 19:01:19.208106 - 🚀 Pipeline started
+2026-04-19 19:01:19.288063 - ❌ Error: Ingestion failed
+
+2026-04-19 19:01:37.118247 - 🚀 Pipeline started
+2026-04-19 19:01:37.206328 - ❌ Error: Ingestion failed
+
+2026-04-19 19:01:49.293865 - 🚀 Pipeline started
+2026-04-19 19:01:49.370531 - ❌ Error: Ingestion failed
+
+2026-04-19 19:02:07.210737 - 🚀 Pipeline started
+2026-04-19 19:02:07.289848 - ❌ Error: Ingestion failed
+
+2026-04-19 19:02:19.375130 - 🚀 Pipeline started
+2026-04-19 19:02:19.458196 - ❌ Error: Ingestion failed
+
+2026-04-19 19:02:37.298606 - 🚀 Pipeline started
+2026-04-19 19:02:37.387386 - ❌ Error: Ingestion failed
+
+2026-04-19 19:02:49.466876 - 🚀 Pipeline started
+2026-04-19 19:02:49.557311 - ❌ Error: Ingestion failed
+
+2026-04-19 19:03:07.388617 - 🚀 Pipeline started
+2026-04-19 19:03:07.479545 - ❌ Error: Ingestion failed
+
+2026-04-19 19:03:19.559433 - 🚀 Pipeline started
+2026-04-19 19:03:19.623603 - ❌ Error: Ingestion failed
+
+2026-04-19 19:28:40.908936 - 🚀 Pipeline started
+2026-04-19 19:28:40.916624 - 🚀 Pipeline started
+2026-04-19 19:28:42.871455 - ❌ Error: Ingestion failed
+
+2026-04-19 19:28:42.900512 - ❌ Error: Ingestion failed
+
+2026-04-19 19:46:21.966715 - 🚀 Pipeline started
+2026-04-19 19:46:22.222278 - 🚀 Pipeline started
+2026-04-19 19:46:22.295662 - ❌ Error: Ingestion failed
+
+2026-04-19 19:46:22.295662 - ❌ Error: Ingestion failed
+
+2026-04-19 19:46:52.297216 - 🚀 Pipeline started
+2026-04-19 19:46:52.297216 - 🚀 Pipeline started
+2026-04-19 19:46:52.368163 - ❌ Error: Ingestion failed
+
+2026-04-19 19:46:52.368163 - ❌ Error: Ingestion failed
+
+2026-04-19 19:47:22.369214 - 🚀 Pipeline started
+2026-04-19 19:47:22.371341 - 🚀 Pipeline started
+2026-04-19 19:47:22.435005 - ❌ Error: Ingestion failed
+
+2026-04-19 19:47:22.435005 - ❌ Error: Ingestion failed
+
+2026-04-19 19:47:52.440381 - 🚀 Pipeline started
+2026-04-19 19:47:52.440381 - 🚀 Pipeline started
+2026-04-19 19:47:52.570076 - ❌ Error: Ingestion failed
+
+2026-04-19 19:48:22.584187 - 🚀 Pipeline started
+2026-04-19 19:48:22.587295 - 🚀 Pipeline started
+2026-04-19 19:48:22.697400 - ❌ Error: Ingestion failed
+
+2026-04-19 19:48:22.714084 - ❌ Error: Ingestion failed
+
+2026-04-19 19:48:52.710331 - 🚀 Pipeline started
+2026-04-19 19:48:52.718686 - 🚀 Pipeline started
+2026-04-19 19:48:52.776788 - ❌ Error: Ingestion failed
+
+2026-04-19 19:48:52.778794 - ❌ Error: Ingestion failed
+
+2026-04-19 19:49:22.779182 - 🚀 Pipeline started
+2026-04-19 19:49:22.780726 - 🚀 Pipeline started
+2026-04-19 19:49:22.922031 - ❌ Error: Ingestion failed
+
+2026-04-19 19:49:22.924068 - ❌ Error: Ingestion failed
+
+2026-04-19 19:50:51.914569 - 🚀 Pipeline started
+2026-04-19 19:50:51.917677 - 🚀 Pipeline started
+2026-04-19 19:50:52.965034 - ❌ Error: Ingestion failed
+
+2026-04-19 19:50:53.014288 - ❌ Error: Ingestion failed
+
+2026-04-19 20:12:05.875368 - 🚀 Pipeline started
+2026-04-19 20:12:05.902115 - 🚀 Pipeline started
+2026-04-19 20:12:05.999155 - ❌ Error: Ingestion failed
+
+2026-04-19 20:12:05.999155 - ❌ Error: Ingestion failed
+
+2026-04-19 20:12:36.013628 - 🚀 Pipeline started
+2026-04-19 20:12:36.015239 - 🚀 Pipeline started
+2026-04-19 20:12:36.139964 - ❌ Error: Ingestion failed
+
+2026-04-19 20:12:36.167198 - ❌ Error: Ingestion failed
+
+2026-04-19 20:13:06.155666 - 🚀 Pipeline started
+2026-04-19 20:13:06.175837 - 🚀 Pipeline started
+2026-04-19 20:13:06.225989 - ❌ Error: Ingestion failed
+
+2026-04-19 20:13:06.233242 - ❌ Error: Ingestion failed
+
+2026-04-19 20:13:36.228506 - 🚀 Pipeline started
+2026-04-19 20:13:36.241436 - 🚀 Pipeline started
+2026-04-19 20:13:36.291793 - ❌ Error: Ingestion failed
+
+2026-04-19 20:13:36.308439 - ❌ Error: Ingestion failed
+
+2026-04-19 20:14:06.300678 - 🚀 Pipeline started
+2026-04-19 20:14:06.312664 - 🚀 Pipeline started
+2026-04-19 20:14:06.369622 - ❌ Error: Ingestion failed
+
+2026-04-19 20:14:36.376509 - 🚀 Pipeline started
+2026-04-19 20:14:36.376509 - 🚀 Pipeline started
+2026-04-19 20:14:36.440633 - ❌ Error: Ingestion failed
+
+2026-04-19 20:14:36.440633 - ❌ Error: Ingestion failed
+
+2026-04-19 20:15:06.447135 - 🚀 Pipeline started
+2026-04-19 20:15:06.449687 - 🚀 Pipeline started
+2026-04-19 20:15:06.516706 - ❌ Error: Ingestion failed
+
+2026-04-19 20:15:06.516706 - ❌ Error: Ingestion failed
+
+2026-04-19 20:15:36.518622 - 🚀 Pipeline started
+2026-04-19 20:15:36.525402 - 🚀 Pipeline started
+2026-04-19 20:15:36.593906 - ❌ Error: Ingestion failed
+
+2026-04-19 20:15:36.593906 - ❌ Error: Ingestion failed
+
+2026-04-19 20:16:06.597739 - 🚀 Pipeline started
+2026-04-19 20:16:06.600475 - 🚀 Pipeline started
+2026-04-19 20:16:06.668578 - ❌ Error: Ingestion failed
+
+2026-04-19 20:16:06.668578 - ❌ Error: Ingestion failed
+
+2026-04-19 20:16:36.670031 - 🚀 Pipeline started
+2026-04-19 20:16:36.754128 - ❌ Error: Ingestion failed
+
+2026-04-19 20:16:36.762736 - ❌ Error: Ingestion failed
+
+2026-04-19 20:17:06.759905 - 🚀 Pipeline started
+2026-04-19 20:17:06.767889 - 🚀 Pipeline started
+2026-04-19 20:17:06.857309 - ❌ Error: Ingestion failed
+
+2026-04-19 20:17:06.857309 - ❌ Error: Ingestion failed
+
+2026-04-19 20:17:36.858862 - 🚀 Pipeline started
+2026-04-19 20:17:36.858862 - 🚀 Pipeline started
+2026-04-19 20:17:36.916580 - ❌ Error: Ingestion failed
+
+2026-04-19 20:17:36.916580 - ❌ Error: Ingestion failed
+
+2026-04-19 20:18:06.920433 - 🚀 Pipeline started
+2026-04-19 20:18:06.920433 - 🚀 Pipeline started
+2026-04-19 20:18:06.989454 - ❌ Error: Ingestion failed
+
+2026-04-19 20:18:06.992498 - ❌ Error: Ingestion failed
+
+2026-04-19 20:18:36.993827 - 🚀 Pipeline started
+2026-04-19 20:18:37.064897 - ❌ Error: Ingestion failed
+
+2026-04-19 20:19:07.068546 - 🚀 Pipeline started
+2026-04-19 20:19:07.127812 - ❌ Error: Ingestion failed
+
+2026-04-19 20:19:07.129697 - ❌ Error: Ingestion failed
+
+2026-04-19 20:19:37.128619 - 🚀 Pipeline started
+2026-04-19 20:19:37.131363 - 🚀 Pipeline started
+2026-04-19 20:19:37.203267 - ❌ Error: Ingestion failed
+
+2026-04-19 20:20:07.204913 - 🚀 Pipeline started
+2026-04-19 20:20:07.204913 - 🚀 Pipeline started
+2026-04-19 20:20:07.273442 - ❌ Error: Ingestion failed
+
+2026-04-19 20:20:07.273442 - ❌ Error: Ingestion failed
+
+2026-04-19 20:20:37.277017 - 🚀 Pipeline started
+2026-04-19 20:20:37.278076 - 🚀 Pipeline started
+2026-04-19 20:20:37.342987 - ❌ Error: Ingestion failed
+
+2026-04-19 20:20:37.342987 - ❌ Error: Ingestion failed
+
+2026-04-19 20:21:07.345946 - 🚀 Pipeline started
+2026-04-19 20:21:07.346569 - 🚀 Pipeline started
+2026-04-19 20:21:07.411761 - ❌ Error: Ingestion failed
+
+2026-04-19 20:21:07.411761 - ❌ Error: Ingestion failed
+
+2026-04-19 20:21:37.416456 - 🚀 Pipeline started
+2026-04-19 20:21:37.416456 - 🚀 Pipeline started
+2026-04-19 20:21:37.494655 - ❌ Error: Ingestion failed
+
+2026-04-19 20:22:07.496142 - 🚀 Pipeline started
+2026-04-19 20:22:07.569784 - ❌ Error: Ingestion failed
+
+2026-04-19 20:22:37.571734 - 🚀 Pipeline started
+2026-04-19 20:22:37.573747 - 🚀 Pipeline started
+2026-04-19 20:22:37.662285 - ❌ Error: Ingestion failed
+
+2026-04-19 20:23:07.663731 - 🚀 Pipeline started
+2026-04-19 20:23:07.664245 - 🚀 Pipeline started
+2026-04-19 20:23:07.721461 - ❌ Error: Ingestion failed
+
+2026-04-19 20:23:07.721461 - ❌ Error: Ingestion failed
+
+2026-04-19 20:23:37.728198 - 🚀 Pipeline started
+2026-04-19 20:23:37.800310 - ❌ Error: Ingestion failed
+
+2026-04-19 20:23:37.800310 - ❌ Error: Ingestion failed
+
+2026-04-19 20:24:07.803189 - 🚀 Pipeline started
+2026-04-19 20:24:07.803189 - 🚀 Pipeline started
+2026-04-19 20:24:07.919785 - ❌ Error: Ingestion failed
+
+2026-04-19 20:24:07.921535 - ❌ Error: Ingestion failed
+
+2026-04-19 20:24:37.922829 - 🚀 Pipeline started
+2026-04-19 20:24:37.924198 - 🚀 Pipeline started
+2026-04-19 20:24:37.986365 - ❌ Error: Ingestion failed
+
+2026-04-19 20:25:07.989015 - 🚀 Pipeline started
+2026-04-19 20:25:07.989015 - 🚀 Pipeline started
+2026-04-19 20:25:08.053929 - ❌ Error: Ingestion failed
+
+2026-04-19 20:25:08.053929 - ❌ Error: Ingestion failed
+
+2026-04-19 20:25:38.062720 - 🚀 Pipeline started
+2026-04-19 20:25:38.128605 - ❌ Error: Ingestion failed
+
+2026-04-19 20:25:38.128605 - ❌ Error: Ingestion failed
+
+2026-04-19 20:26:08.133330 - 🚀 Pipeline started
+2026-04-19 20:26:08.133330 - 🚀 Pipeline started
+2026-04-19 20:26:08.211265 - ❌ Error: Ingestion failed
+
+2026-04-19 20:26:38.213332 - 🚀 Pipeline started
+2026-04-19 20:26:38.213332 - 🚀 Pipeline started
+2026-04-19 20:26:38.282769 - ❌ Error: Ingestion failed
+
+2026-04-19 20:26:38.282769 - ❌ Error: Ingestion failed
+
+2026-04-19 20:27:08.290102 - 🚀 Pipeline started
+2026-04-19 20:27:08.356359 - ❌ Error: Ingestion failed
+
+2026-04-19 20:27:08.364464 - ❌ Error: Ingestion failed
+
+2026-04-19 20:27:38.364875 - 🚀 Pipeline started
+2026-04-19 20:27:38.365919 - 🚀 Pipeline started
+2026-04-19 20:27:38.463524 - ❌ Error: Ingestion failed
+
+2026-04-19 20:27:38.469717 - ❌ Error: Ingestion failed
+
+2026-04-19 20:28:08.467836 - 🚀 Pipeline started
+2026-04-19 20:28:08.471952 - 🚀 Pipeline started
+2026-04-19 20:28:08.628397 - ❌ Error: Ingestion failed
+
+2026-04-19 20:28:08.628397 - ❌ Error: Ingestion failed
+
+2026-04-19 20:28:38.634962 - 🚀 Pipeline started
+2026-04-19 20:28:38.634962 - 🚀 Pipeline started
+2026-04-19 20:28:38.705658 - ❌ Error: Ingestion failed
+
+2026-04-19 20:28:38.706684 - ❌ Error: Ingestion failed
+
+2026-04-19 20:29:08.707006 - 🚀 Pipeline started
+2026-04-19 20:29:08.708190 - 🚀 Pipeline started
+2026-04-19 20:29:08.782355 - ❌ Error: Ingestion failed
+
+2026-04-19 20:29:08.783926 - ❌ Error: Ingestion failed
+
+2026-04-19 20:29:38.784150 - 🚀 Pipeline started
+2026-04-19 20:29:38.785703 - 🚀 Pipeline started
+2026-04-19 20:29:38.888548 - ❌ Error: Ingestion failed
+
+2026-04-19 20:29:38.893485 - ❌ Error: Ingestion failed
+
+2026-04-19 20:30:08.893040 - 🚀 Pipeline started
+2026-04-19 20:30:08.895805 - 🚀 Pipeline started
+2026-04-19 20:30:08.963850 - ❌ Error: Ingestion failed
+
+2026-04-19 20:30:38.969847 - 🚀 Pipeline started
+2026-04-19 20:30:39.055697 - ❌ Error: Ingestion failed
+
+2026-04-19 20:31:09.058776 - 🚀 Pipeline started
+2026-04-19 20:31:09.058776 - 🚀 Pipeline started
+2026-04-19 20:31:09.146214 - ❌ Error: Ingestion failed
+
+2026-04-19 20:31:09.151461 - ❌ Error: Ingestion failed
+
+2026-04-19 20:31:39.152981 - 🚀 Pipeline started
+2026-04-19 20:31:39.153565 - 🚀 Pipeline started
+2026-04-19 20:31:39.245444 - ❌ Error: Ingestion failed
+
+2026-04-19 20:31:39.247068 - ❌ Error: Ingestion failed
+
+2026-04-19 20:32:09.247291 - 🚀 Pipeline started
+2026-04-19 20:32:09.249359 - 🚀 Pipeline started
+2026-04-19 20:32:09.322452 - ❌ Error: Ingestion failed
+
+2026-04-19 20:32:39.326495 - 🚀 Pipeline started
+2026-04-19 20:32:39.326495 - 🚀 Pipeline started
+2026-04-19 20:32:39.413787 - ❌ Error: Ingestion failed
+
+2026-04-19 20:32:39.413787 - ❌ Error: Ingestion failed
+
+2026-04-19 20:33:09.419023 - 🚀 Pipeline started
+2026-04-19 20:33:09.419023 - 🚀 Pipeline started
+2026-04-19 20:33:09.490825 - ❌ Error: Ingestion failed
+
+2026-04-19 20:33:39.496575 - 🚀 Pipeline started
+2026-04-19 20:33:39.583570 - ❌ Error: Ingestion failed
+
+2026-04-19 20:33:39.584248 - ❌ Error: Ingestion failed
+
+2026-04-19 20:34:09.586357 - 🚀 Pipeline started
+2026-04-19 20:34:09.587903 - 🚀 Pipeline started
+2026-04-19 20:34:09.654995 - ❌ Error: Ingestion failed
+
+2026-04-19 20:34:09.654995 - ❌ Error: Ingestion failed
+
+2026-04-19 20:34:39.658209 - 🚀 Pipeline started
+2026-04-19 20:34:39.751240 - ❌ Error: Ingestion failed
+
+2026-04-19 20:35:09.753791 - 🚀 Pipeline started
+2026-04-19 20:35:09.838117 - ❌ Error: Ingestion failed
+
+2026-04-19 20:35:09.842174 - ❌ Error: Ingestion failed
+
+2026-04-19 20:35:39.840945 - 🚀 Pipeline started
+2026-04-19 20:35:39.844025 - 🚀 Pipeline started
+2026-04-19 20:35:39.930502 - ❌ Error: Ingestion failed
+
+2026-04-19 20:35:39.930502 - ❌ Error: Ingestion failed
+
+2026-04-19 20:36:09.935088 - 🚀 Pipeline started
+2026-04-19 20:36:10.012376 - ❌ Error: Ingestion failed
+
+2026-04-19 20:36:40.017622 - 🚀 Pipeline started
+2026-04-19 20:36:40.017622 - 🚀 Pipeline started
+2026-04-19 20:36:40.098075 - ❌ Error: Ingestion failed
+
+2026-04-19 20:37:10.108138 - 🚀 Pipeline started
+2026-04-19 20:37:10.196985 - ❌ Error: Ingestion failed
+
+2026-04-19 20:37:40.201621 - 🚀 Pipeline started
+2026-04-19 20:37:40.292632 - ❌ Error: Ingestion failed
+
+2026-04-19 20:37:40.293164 - ❌ Error: Ingestion failed
+
+2026-04-19 20:38:10.295921 - 🚀 Pipeline started
+2026-04-19 20:38:10.295921 - 🚀 Pipeline started
+2026-04-19 20:38:10.366518 - ❌ Error: Ingestion failed
+
+2026-04-19 20:38:10.366518 - ❌ Error: Ingestion failed
+
+2026-04-19 20:38:40.370587 - 🚀 Pipeline started
+2026-04-19 20:38:40.371775 - 🚀 Pipeline started
+2026-04-19 20:38:40.441749 - ❌ Error: Ingestion failed
+
+2026-04-19 20:38:40.441749 - ❌ Error: Ingestion failed
+
+2026-04-19 20:39:10.447391 - 🚀 Pipeline started
+2026-04-19 20:39:10.447391 - 🚀 Pipeline started
+2026-04-19 20:39:10.520969 - ❌ Error: Ingestion failed
+
+2026-04-19 20:39:40.525941 - 🚀 Pipeline started
+2026-04-19 20:39:40.527545 - 🚀 Pipeline started
+2026-04-19 20:39:40.617664 - ❌ Error: Ingestion failed
+
+2026-04-19 20:39:40.619205 - ❌ Error: Ingestion failed
+
+2026-04-19 20:40:10.620782 - 🚀 Pipeline started
+2026-04-19 20:40:10.620782 - 🚀 Pipeline started
+2026-04-19 20:40:10.857081 - ❌ Error: Ingestion failed
+
+2026-04-19 20:40:10.857081 - ❌ Error: Ingestion failed
+
+2026-04-19 20:40:40.860761 - 🚀 Pipeline started
+2026-04-19 20:40:40.951452 - ❌ Error: Ingestion failed
+
+2026-04-19 20:41:10.954922 - 🚀 Pipeline started
+2026-04-19 20:41:10.955433 - 🚀 Pipeline started
+2026-04-19 20:41:11.044225 - ❌ Error: Ingestion failed
+
+2026-04-19 20:41:11.045880 - ❌ Error: Ingestion failed
+
+2026-04-19 20:41:41.046173 - 🚀 Pipeline started
+2026-04-19 20:41:41.047276 - 🚀 Pipeline started
+2026-04-19 20:41:41.115525 - ❌ Error: Ingestion failed
+
+2026-04-19 20:41:41.115525 - ❌ Error: Ingestion failed
+
+2026-04-19 20:42:11.122412 - 🚀 Pipeline started
+2026-04-19 20:42:11.123990 - 🚀 Pipeline started
+2026-04-19 20:42:11.216925 - ❌ Error: Ingestion failed
+
+2026-04-19 20:42:11.216925 - ❌ Error: Ingestion failed
+
+2026-04-19 20:42:41.219291 - 🚀 Pipeline started
+2026-04-19 20:42:41.219291 - 🚀 Pipeline started
+2026-04-19 20:42:41.294924 - ❌ Error: Ingestion failed
+
+2026-04-19 20:42:41.294924 - ❌ Error: Ingestion failed
+
+2026-04-19 20:43:11.297717 - 🚀 Pipeline started
+2026-04-19 20:43:11.388765 - ❌ Error: Ingestion failed
+
+2026-04-19 20:43:11.391388 - ❌ Error: Ingestion failed
+
+2026-04-19 20:43:41.391646 - 🚀 Pipeline started
+2026-04-19 20:43:41.395821 - 🚀 Pipeline started
+2026-04-19 20:43:41.480468 - ❌ Error: Ingestion failed
+
+2026-04-19 20:43:41.482024 - ❌ Error: Ingestion failed
+
+2026-04-19 20:44:11.483710 - 🚀 Pipeline started
+2026-04-19 20:44:11.565954 - ❌ Error: Ingestion failed
+
+2026-04-19 20:44:41.570524 - 🚀 Pipeline started
+2026-04-19 20:44:41.670818 - ❌ Error: Ingestion failed
+
+2026-04-19 20:45:11.672276 - 🚀 Pipeline started
+2026-04-19 20:45:11.672276 - 🚀 Pipeline started
+2026-04-19 20:45:11.763314 - ❌ Error: Ingestion failed
+
+2026-04-19 20:45:41.766743 - 🚀 Pipeline started
+2026-04-19 20:45:41.855684 - ❌ Error: Ingestion failed
+
+2026-04-19 20:46:11.859162 - 🚀 Pipeline started
+2026-04-19 20:46:11.859162 - 🚀 Pipeline started
+2026-04-19 20:46:11.946634 - ❌ Error: Ingestion failed
+
+2026-04-19 20:46:11.946634 - ❌ Error: Ingestion failed
+
+2026-04-19 20:46:41.949154 - 🚀 Pipeline started
+2026-04-19 20:46:41.950209 - 🚀 Pipeline started
+2026-04-19 20:46:42.033442 - ❌ Error: Ingestion failed
+
+2026-04-19 20:46:42.033442 - ❌ Error: Ingestion failed
+
+2026-04-19 20:47:12.034711 - 🚀 Pipeline started
+2026-04-19 20:47:12.039130 - 🚀 Pipeline started
+2026-04-19 20:47:12.130986 - ❌ Error: Ingestion failed
+
+2026-04-19 20:47:12.130986 - ❌ Error: Ingestion failed
+
+2026-04-19 20:47:42.133534 - 🚀 Pipeline started
+2026-04-19 20:47:42.222199 - ❌ Error: Ingestion failed
+
+2026-04-19 20:47:42.223605 - ❌ Error: Ingestion failed
+
+2026-04-19 20:48:12.224850 - 🚀 Pipeline started
+2026-04-19 20:48:12.224850 - 🚀 Pipeline started
+2026-04-19 20:48:12.296312 - ❌ Error: Ingestion failed
+
+2026-04-19 20:48:42.298753 - 🚀 Pipeline started
+2026-04-19 20:48:42.298753 - 🚀 Pipeline started
+2026-04-19 20:48:42.388406 - ❌ Error: Ingestion failed
+
+2026-04-19 20:49:12.391177 - 🚀 Pipeline started
+2026-04-19 20:49:12.391177 - 🚀 Pipeline started
+2026-04-19 20:49:12.480313 - ❌ Error: Ingestion failed
+
+2026-04-19 20:49:12.480313 - ❌ Error: Ingestion failed
+
+2026-04-19 20:49:42.486001 - 🚀 Pipeline started
+2026-04-19 20:49:42.577548 - ❌ Error: Ingestion failed
+
+2026-04-19 20:50:12.580036 - 🚀 Pipeline started
+2026-04-19 20:50:12.581084 - 🚀 Pipeline started
+2026-04-19 20:50:12.650035 - ❌ Error: Ingestion failed
+
+2026-04-19 20:50:12.650035 - ❌ Error: Ingestion failed
+
+2026-04-19 20:50:42.652638 - 🚀 Pipeline started
+2026-04-19 20:50:42.652638 - 🚀 Pipeline started
+2026-04-19 20:50:42.725434 - ❌ Error: Ingestion failed
+
+2026-04-19 20:50:42.725434 - ❌ Error: Ingestion failed
+
+2026-04-19 20:51:12.728226 - 🚀 Pipeline started
+2026-04-19 20:51:12.728226 - 🚀 Pipeline started
+2026-04-19 20:51:12.824575 - ❌ Error: Ingestion failed
+
+2026-04-19 20:51:42.826894 - 🚀 Pipeline started
+2026-04-19 20:51:42.826894 - 🚀 Pipeline started
+2026-04-19 20:51:42.921598 - ❌ Error: Ingestion failed
+
+2026-04-19 20:52:12.925119 - 🚀 Pipeline started
+2026-04-19 20:52:12.925119 - 🚀 Pipeline started
+2026-04-19 20:52:13.014478 - ❌ Error: Ingestion failed
+
+2026-04-19 20:52:13.014478 - ❌ Error: Ingestion failed
+
+2026-04-19 20:52:43.017775 - 🚀 Pipeline started
+2026-04-19 20:52:43.017775 - 🚀 Pipeline started
+2026-04-19 20:52:43.087617 - ❌ Error: Ingestion failed
+
+2026-04-19 20:53:13.093425 - 🚀 Pipeline started
+2026-04-19 20:53:13.093425 - 🚀 Pipeline started
+2026-04-19 20:53:13.167978 - ❌ Error: Ingestion failed
+
+2026-04-19 20:53:13.167978 - ❌ Error: Ingestion failed
+
+2026-04-19 20:53:43.170781 - 🚀 Pipeline started
+2026-04-19 20:53:43.170781 - 🚀 Pipeline started
+2026-04-19 20:53:43.239229 - ❌ Error: Ingestion failed
+
+2026-04-19 20:54:13.248094 - 🚀 Pipeline started
+2026-04-19 20:54:13.340846 - ❌ Error: Ingestion failed
+
+2026-04-19 20:54:13.340846 - ❌ Error: Ingestion failed
+
+2026-04-19 20:54:43.348096 - 🚀 Pipeline started
+2026-04-19 20:54:43.348096 - 🚀 Pipeline started
+2026-04-19 20:54:43.441052 - ❌ Error: Ingestion failed
+
+2026-04-19 20:55:13.443275 - 🚀 Pipeline started
+2026-04-19 20:55:13.443275 - 🚀 Pipeline started
+2026-04-19 20:55:13.511526 - ❌ Error: Ingestion failed
+
+2026-04-19 20:55:13.511526 - ❌ Error: Ingestion failed
+
+2026-04-19 20:55:43.513777 - 🚀 Pipeline started
+2026-04-19 20:55:43.598937 - ❌ Error: Ingestion failed
+
+2026-04-19 20:55:43.598937 - ❌ Error: Ingestion failed
+
+2026-04-19 20:56:13.607595 - 🚀 Pipeline started
+2026-04-19 20:56:13.695736 - ❌ Error: Ingestion failed
+
+2026-04-19 20:56:43.698195 - 🚀 Pipeline started
+2026-04-19 20:56:43.698195 - 🚀 Pipeline started
+2026-04-19 20:56:43.784861 - ❌ Error: Ingestion failed
+
+2026-04-19 20:56:43.788191 - ❌ Error: Ingestion failed
+
+2026-04-19 20:57:13.788981 - 🚀 Pipeline started
+2026-04-19 20:57:13.790163 - 🚀 Pipeline started
+2026-04-19 20:57:13.861436 - ❌ Error: Ingestion failed
+
+2026-04-19 20:57:13.861436 - ❌ Error: Ingestion failed
+
+2026-04-19 20:57:43.866934 - 🚀 Pipeline started
+2026-04-19 20:57:43.866934 - 🚀 Pipeline started
+2026-04-19 20:57:43.958892 - ❌ Error: Ingestion failed
+
+2026-04-19 20:58:13.961476 - 🚀 Pipeline started
+2026-04-19 20:58:13.961476 - 🚀 Pipeline started
+2026-04-19 20:58:14.030008 - ❌ Error: Ingestion failed
+
+2026-04-19 20:58:14.030008 - ❌ Error: Ingestion failed
+
+2026-04-19 20:58:44.038299 - 🚀 Pipeline started
+2026-04-19 20:58:44.117164 - ❌ Error: Ingestion failed
+
+2026-04-19 20:58:44.117164 - ❌ Error: Ingestion failed
+
+2026-04-19 20:59:14.118355 - 🚀 Pipeline started
+2026-04-19 20:59:14.119406 - 🚀 Pipeline started
+2026-04-19 20:59:14.199653 - ❌ Error: Ingestion failed
+
+2026-04-19 20:59:14.199653 - ❌ Error: Ingestion failed
+
+2026-04-19 20:59:44.201697 - 🚀 Pipeline started
+2026-04-19 20:59:44.201697 - 🚀 Pipeline started
+2026-04-19 20:59:44.271101 - ❌ Error: Ingestion failed
+
+2026-04-19 20:59:44.278204 - ❌ Error: Ingestion failed
+
+2026-04-19 21:00:14.276991 - 🚀 Pipeline started
+2026-04-19 21:00:14.283071 - 🚀 Pipeline started
+2026-04-19 21:00:14.364159 - ❌ Error: Ingestion failed
+
+2026-04-19 21:00:44.366421 - 🚀 Pipeline started
+2026-04-19 21:00:44.366421 - 🚀 Pipeline started
+2026-04-19 21:00:44.434798 - ❌ Error: Ingestion failed
+
+2026-04-19 21:00:44.436370 - ❌ Error: Ingestion failed
+
+2026-04-19 21:01:14.437853 - 🚀 Pipeline started
+2026-04-19 21:01:14.532250 - ❌ Error: Ingestion failed
+
+2026-04-19 21:01:44.534702 - 🚀 Pipeline started
+2026-04-19 21:01:44.534702 - 🚀 Pipeline started
+2026-04-19 21:01:44.623308 - ❌ Error: Ingestion failed
+
+2026-04-19 21:01:44.623308 - ❌ Error: Ingestion failed
+
+2026-04-19 21:02:14.626183 - 🚀 Pipeline started
+2026-04-19 21:02:14.722879 - ❌ Error: Ingestion failed
+
+2026-04-19 21:02:44.725312 - 🚀 Pipeline started
+2026-04-19 21:02:44.725829 - 🚀 Pipeline started
+2026-04-19 21:02:44.782300 - ❌ Error: Ingestion failed
+
+2026-04-19 21:03:14.789441 - 🚀 Pipeline started
+2026-04-19 21:03:14.858611 - ❌ Error: Ingestion failed
+
+2026-04-19 21:03:14.858611 - ❌ Error: Ingestion failed
+
+2026-04-19 21:03:44.860249 - 🚀 Pipeline started
+2026-04-19 21:03:44.860249 - 🚀 Pipeline started
+2026-04-19 21:03:44.928327 - ❌ Error: Ingestion failed
+
+2026-04-19 21:03:44.928327 - ❌ Error: Ingestion failed
+
+2026-04-19 21:04:14.933547 - 🚀 Pipeline started
+2026-04-19 21:04:14.933547 - 🚀 Pipeline started
+2026-04-19 21:04:15.011410 - ❌ Error: Ingestion failed
+
+2026-04-19 21:04:15.011410 - ❌ Error: Ingestion failed
+
+2026-04-19 21:04:45.012690 - 🚀 Pipeline started
+2026-04-19 21:04:45.013851 - 🚀 Pipeline started
+2026-04-19 21:04:45.103746 - ❌ Error: Ingestion failed
+
+2026-04-19 21:05:15.109612 - 🚀 Pipeline started
+2026-04-19 21:05:15.109612 - 🚀 Pipeline started
+2026-04-19 21:05:15.184688 - ❌ Error: Ingestion failed
+
+2026-04-19 21:05:15.184688 - ❌ Error: Ingestion failed
+
+2026-04-19 21:05:45.188454 - 🚀 Pipeline started
+2026-04-19 21:05:45.261007 - ❌ Error: Ingestion failed
+
+2026-04-19 21:05:45.261007 - ❌ Error: Ingestion failed
+
+2026-04-19 21:06:15.268714 - 🚀 Pipeline started
+2026-04-19 21:06:15.363628 - ❌ Error: Ingestion failed
+
+2026-04-19 21:06:15.363628 - ❌ Error: Ingestion failed
+
+2026-04-19 21:06:45.367629 - 🚀 Pipeline started
+2026-04-19 21:06:45.367629 - 🚀 Pipeline started
+2026-04-19 21:06:45.441074 - ❌ Error: Ingestion failed
+
+2026-04-19 21:07:15.443802 - 🚀 Pipeline started
+2026-04-19 21:07:15.511165 - ❌ Error: Ingestion failed
+
+2026-04-19 21:07:15.511165 - ❌ Error: Ingestion failed
+
+2026-04-19 21:07:45.513782 - 🚀 Pipeline started
+2026-04-19 21:07:45.513782 - 🚀 Pipeline started
+2026-04-19 21:07:45.586330 - ❌ Error: Ingestion failed
+
+2026-04-19 21:07:45.586330 - ❌ Error: Ingestion failed
+
+2026-04-19 21:08:15.592733 - 🚀 Pipeline started
+2026-04-19 21:08:15.592733 - 🚀 Pipeline started
+2026-04-19 21:08:15.660249 - ❌ Error: Ingestion failed
+
+2026-04-19 21:08:15.660249 - ❌ Error: Ingestion failed
+
+2026-04-19 21:08:45.662676 - 🚀 Pipeline started
+2026-04-19 21:08:45.662676 - 🚀 Pipeline started
+2026-04-19 21:08:45.733479 - ❌ Error: Ingestion failed
+
+2026-04-19 21:08:45.733479 - ❌ Error: Ingestion failed
+
+2026-04-19 21:09:15.736300 - 🚀 Pipeline started
+2026-04-19 21:09:15.830074 - ❌ Error: Ingestion failed
+
+2026-04-19 21:09:15.831144 - ❌ Error: Ingestion failed
+
+2026-04-19 21:09:45.831883 - 🚀 Pipeline started
+2026-04-19 21:09:45.836526 - 🚀 Pipeline started
+2026-04-19 21:09:45.896758 - ❌ Error: Ingestion failed
+
+2026-04-19 21:09:45.898298 - ❌ Error: Ingestion failed
+
+2026-04-19 21:10:15.899297 - 🚀 Pipeline started
+2026-04-19 21:10:15.899297 - 🚀 Pipeline started
+2026-04-19 21:10:15.993843 - ❌ Error: Ingestion failed
+
+2026-04-19 21:10:15.993843 - ❌ Error: Ingestion failed
+
+2026-04-19 21:10:45.997074 - 🚀 Pipeline started
+2026-04-19 21:10:45.998226 - 🚀 Pipeline started
+2026-04-19 21:10:46.091817 - ❌ Error: Ingestion failed
+
+2026-04-19 21:10:46.091817 - ❌ Error: Ingestion failed
+
+2026-04-19 21:11:16.095368 - 🚀 Pipeline started
+2026-04-19 21:11:16.186138 - ❌ Error: Ingestion failed
+
+2026-04-19 21:11:16.186138 - ❌ Error: Ingestion failed
+
+2026-04-19 21:11:46.187461 - 🚀 Pipeline started
+2026-04-19 21:11:46.187461 - 🚀 Pipeline started
+2026-04-19 21:11:46.268363 - ❌ Error: Ingestion failed
+
+2026-04-19 21:11:46.268363 - ❌ Error: Ingestion failed
+
+2026-04-19 21:12:16.270542 - 🚀 Pipeline started
+2026-04-19 21:12:16.270542 - 🚀 Pipeline started
+2026-04-19 21:12:16.333232 - ❌ Error: Ingestion failed
+
+2026-04-19 21:12:46.344319 - 🚀 Pipeline started
+2026-04-19 21:12:46.418007 - ❌ Error: Ingestion failed
+
+2026-04-19 21:13:16.426799 - 🚀 Pipeline started
+2026-04-19 21:13:16.426799 - 🚀 Pipeline started
+2026-04-19 21:13:16.519878 - ❌ Error: Ingestion failed
+
+2026-04-19 21:13:16.519878 - ❌ Error: Ingestion failed
+
+2026-04-19 21:13:46.523220 - 🚀 Pipeline started
+2026-04-19 21:13:46.610441 - ❌ Error: Ingestion failed
+
+2026-04-19 21:14:16.615788 - 🚀 Pipeline started
+2026-04-19 21:14:16.706028 - ❌ Error: Ingestion failed
+
+2026-04-19 21:14:46.711230 - 🚀 Pipeline started
+2026-04-19 21:14:46.711230 - 🚀 Pipeline started
+2026-04-19 21:14:46.825131 - ❌ Error: Ingestion failed
+
+2026-04-19 21:14:46.825131 - ❌ Error: Ingestion failed
+
+2026-04-19 21:15:16.830893 - 🚀 Pipeline started
+2026-04-19 21:15:16.830893 - 🚀 Pipeline started
+2026-04-19 21:15:16.910619 - ❌ Error: Ingestion failed
+
+2026-04-19 21:15:16.910619 - ❌ Error: Ingestion failed
+
+2026-04-19 21:15:46.912213 - 🚀 Pipeline started
+2026-04-19 21:15:46.913646 - 🚀 Pipeline started
+2026-04-19 21:15:46.979940 - ❌ Error: Ingestion failed
+
+2026-04-19 21:15:46.979940 - ❌ Error: Ingestion failed
+
+2026-04-19 21:16:16.983709 - 🚀 Pipeline started
+2026-04-19 21:16:17.055184 - ❌ Error: Ingestion failed
+
+2026-04-19 21:16:17.055184 - ❌ Error: Ingestion failed
+
+2026-04-19 21:16:47.060816 - 🚀 Pipeline started
+2026-04-19 21:16:47.136198 - ❌ Error: Ingestion failed
+
+2026-04-19 21:17:17.139175 - 🚀 Pipeline started
+2026-04-19 21:17:17.205750 - ❌ Error: Ingestion failed
+
+2026-04-19 21:17:17.205750 - ❌ Error: Ingestion failed
+
+2026-04-19 21:17:47.207614 - 🚀 Pipeline started
+2026-04-19 21:17:47.207614 - 🚀 Pipeline started
+2026-04-19 21:17:47.278509 - ❌ Error: Ingestion failed
+
+2026-04-19 21:17:47.278509 - ❌ Error: Ingestion failed
+
+2026-04-19 21:18:17.279582 - 🚀 Pipeline started
+2026-04-19 21:18:17.280607 - 🚀 Pipeline started
+2026-04-19 21:18:17.348440 - ❌ Error: Ingestion failed
+
+2026-04-19 21:18:17.348440 - ❌ Error: Ingestion failed
+
+2026-04-19 21:18:47.349900 - 🚀 Pipeline started
+2026-04-19 21:18:47.349900 - 🚀 Pipeline started
+2026-04-19 21:18:47.422388 - ❌ Error: Ingestion failed
+
+2026-04-19 21:19:17.428151 - 🚀 Pipeline started
+2026-04-19 21:19:17.504442 - ❌ Error: Ingestion failed
+
+2026-04-19 21:19:47.509193 - 🚀 Pipeline started
+2026-04-19 21:19:47.509193 - 🚀 Pipeline started
+2026-04-19 21:19:47.582374 - ❌ Error: Ingestion failed
+
+2026-04-19 21:19:47.582374 - ❌ Error: Ingestion failed
+
+2026-04-19 21:20:17.585819 - 🚀 Pipeline started
+2026-04-19 21:20:17.586794 - 🚀 Pipeline started
+2026-04-19 21:20:17.656434 - ❌ Error: Ingestion failed
+
+2026-04-19 21:20:47.661171 - 🚀 Pipeline started
+2026-04-19 21:20:47.661171 - 🚀 Pipeline started
+2026-04-19 21:20:47.733675 - ❌ Error: Ingestion failed
+
+2026-04-19 21:20:47.733675 - ❌ Error: Ingestion failed
+
+2026-04-19 21:21:17.739916 - 🚀 Pipeline started
+2026-04-19 21:21:17.812195 - ❌ Error: Ingestion failed
+
+2026-04-19 21:21:17.812195 - ❌ Error: Ingestion failed
+
+2026-04-19 21:21:47.817980 - 🚀 Pipeline started
+2026-04-19 21:21:47.908405 - ❌ Error: Ingestion failed
+
+2026-04-19 21:21:47.908405 - ❌ Error: Ingestion failed
+
+2026-04-19 21:22:17.910688 - 🚀 Pipeline started
+2026-04-19 21:22:17.911324 - 🚀 Pipeline started
+2026-04-19 21:22:17.980513 - ❌ Error: Ingestion failed
+
+2026-04-19 21:22:17.980513 - ❌ Error: Ingestion failed
+
+2026-04-19 21:22:47.982738 - 🚀 Pipeline started
+2026-04-19 21:22:47.982738 - 🚀 Pipeline started
+2026-04-19 21:22:48.046364 - ❌ Error: Ingestion failed
+
+2026-04-19 21:22:48.046364 - ❌ Error: Ingestion failed
+
+2026-04-19 21:23:18.053464 - 🚀 Pipeline started
+2026-04-19 21:23:18.054243 - 🚀 Pipeline started
+2026-04-19 21:23:18.122506 - ❌ Error: Ingestion failed
+
+2026-04-19 21:23:18.122506 - ❌ Error: Ingestion failed
+
+2026-04-19 21:23:48.126230 - 🚀 Pipeline started
+2026-04-19 21:23:48.127806 - 🚀 Pipeline started
+2026-04-19 21:23:48.198928 - ❌ Error: Ingestion failed
+
+2026-04-19 21:23:48.198928 - ❌ Error: Ingestion failed
+
+2026-04-19 21:24:18.202194 - 🚀 Pipeline started
+2026-04-19 21:24:18.202194 - 🚀 Pipeline started
+2026-04-19 21:24:18.267554 - ❌ Error: Ingestion failed
+
+2026-04-19 21:24:18.267554 - ❌ Error: Ingestion failed
+
+2026-04-19 21:24:48.274182 - 🚀 Pipeline started
+2026-04-19 21:24:48.347686 - ❌ Error: Ingestion failed
+
+2026-04-19 21:25:18.356535 - 🚀 Pipeline started
+2026-04-19 21:25:18.439994 - ❌ Error: Ingestion failed
+
+2026-04-19 21:25:48.443209 - 🚀 Pipeline started
+2026-04-19 21:25:48.514973 - ❌ Error: Ingestion failed
+
+2026-04-19 21:26:18.518039 - 🚀 Pipeline started
+2026-04-19 21:26:18.518039 - 🚀 Pipeline started
+2026-04-19 21:26:18.588768 - ❌ Error: Ingestion failed
+
+2026-04-19 21:26:18.588768 - ❌ Error: Ingestion failed
+
+2026-04-19 21:26:48.590718 - 🚀 Pipeline started
+2026-04-19 21:26:48.593584 - 🚀 Pipeline started
+2026-04-19 21:26:48.648564 - ❌ Error: Ingestion failed
+
+2026-04-19 21:26:48.657771 - ❌ Error: Ingestion failed
+
+2026-04-19 21:27:18.652204 - 🚀 Pipeline started
+2026-04-19 21:27:18.658481 - 🚀 Pipeline started
+2026-04-19 21:27:18.714711 - ❌ Error: Ingestion failed
+
+2026-04-19 21:27:18.723162 - ❌ Error: Ingestion failed
+
+2026-04-19 21:27:48.722710 - 🚀 Pipeline started
+2026-04-19 21:27:48.726393 - 🚀 Pipeline started
+2026-04-19 21:27:48.798946 - ❌ Error: Ingestion failed
+
+2026-04-19 21:27:48.798946 - ❌ Error: Ingestion failed
+
+2026-04-19 21:28:18.801480 - 🚀 Pipeline started
+2026-04-19 21:28:18.803937 - 🚀 Pipeline started
+2026-04-19 21:28:18.871967 - ❌ Error: Ingestion failed
+
+2026-04-19 21:28:48.880394 - 🚀 Pipeline started
+2026-04-19 21:28:48.880394 - 🚀 Pipeline started
+2026-04-19 21:28:48.948020 - ❌ Error: Ingestion failed
+
+2026-04-19 21:28:48.948020 - ❌ Error: Ingestion failed
+
+2026-04-19 21:29:18.951820 - 🚀 Pipeline started
+2026-04-19 21:29:18.951820 - 🚀 Pipeline started
+2026-04-19 21:29:19.029880 - ❌ Error: Ingestion failed
+
+2026-04-19 21:29:49.033326 - 🚀 Pipeline started
+2026-04-19 21:29:49.033326 - 🚀 Pipeline started
+2026-04-19 21:29:49.108368 - ❌ Error: Ingestion failed
+
+2026-04-19 21:29:49.108368 - ❌ Error: Ingestion failed
+
+2026-04-19 21:30:19.110083 - 🚀 Pipeline started
+2026-04-19 21:30:19.216107 - ❌ Error: Ingestion failed
+
+2026-04-19 21:30:49.218042 - 🚀 Pipeline started
+2026-04-19 21:30:49.218042 - 🚀 Pipeline started
+2026-04-19 21:30:49.287138 - ❌ Error: Ingestion failed
+
+2026-04-19 21:30:49.287138 - ❌ Error: Ingestion failed
+
+2026-04-19 21:31:19.291889 - 🚀 Pipeline started
+2026-04-19 21:31:19.293990 - 🚀 Pipeline started
+2026-04-19 21:31:19.356917 - ❌ Error: Ingestion failed
+
+2026-04-19 21:31:49.358919 - 🚀 Pipeline started
+2026-04-19 21:31:49.426719 - ❌ Error: Ingestion failed
+
+2026-04-19 21:31:49.426719 - ❌ Error: Ingestion failed
+
+2026-04-19 21:32:19.428759 - 🚀 Pipeline started
+2026-04-19 21:32:19.428759 - 🚀 Pipeline started
+2026-04-19 21:32:19.526796 - ❌ Error: Ingestion failed
+
+2026-04-19 21:32:19.528171 - ❌ Error: Ingestion failed
+
+2026-04-19 21:32:49.528122 - 🚀 Pipeline started
+2026-04-19 21:32:49.530156 - 🚀 Pipeline started
+2026-04-19 21:32:49.593218 - ❌ Error: Ingestion failed
+
+2026-04-19 21:32:49.593218 - ❌ Error: Ingestion failed
+
+2026-04-19 21:33:19.597037 - 🚀 Pipeline started
+2026-04-19 21:33:19.665716 - ❌ Error: Ingestion failed
+
+2026-04-19 21:33:19.668093 - ❌ Error: Ingestion failed
+
+2026-04-19 21:33:49.667830 - 🚀 Pipeline started
+2026-04-19 21:33:49.669367 - 🚀 Pipeline started
+2026-04-19 21:33:49.726800 - ❌ Error: Ingestion failed
+
+2026-04-19 21:33:49.726800 - ❌ Error: Ingestion failed
+
+2026-04-19 21:34:19.738401 - 🚀 Pipeline started
+2026-04-19 21:34:19.808333 - ❌ Error: Ingestion failed
+
+2026-04-19 21:34:49.817144 - 🚀 Pipeline started
+2026-04-19 21:34:49.817144 - 🚀 Pipeline started
+2026-04-19 21:34:49.882420 - ❌ Error: Ingestion failed
+
+2026-04-19 21:35:19.888173 - 🚀 Pipeline started
+2026-04-19 21:35:19.888173 - 🚀 Pipeline started
+2026-04-19 21:35:19.962516 - ❌ Error: Ingestion failed
+
+2026-04-19 21:35:19.962516 - ❌ Error: Ingestion failed
+
+2026-04-19 21:35:49.964060 - 🚀 Pipeline started
+2026-04-19 21:35:49.964589 - 🚀 Pipeline started
+2026-04-19 21:35:50.027276 - ❌ Error: Ingestion failed
+
+2026-04-19 21:35:50.027276 - ❌ Error: Ingestion failed
+
+2026-04-19 21:36:20.033410 - 🚀 Pipeline started
+2026-04-19 21:36:20.033410 - 🚀 Pipeline started
+2026-04-19 21:36:20.099826 - ❌ Error: Ingestion failed
+
+2026-04-19 21:36:20.101045 - ❌ Error: Ingestion failed
+
+2026-04-19 21:36:50.100833 - 🚀 Pipeline started
+2026-04-19 21:36:50.102386 - 🚀 Pipeline started
+2026-04-19 21:36:50.164636 - ❌ Error: Ingestion failed
+
+2026-04-19 21:36:50.173348 - ❌ Error: Ingestion failed
+
+2026-04-19 21:37:20.173496 - 🚀 Pipeline started
+2026-04-19 21:37:20.177061 - 🚀 Pipeline started
+2026-04-19 21:37:20.246976 - ❌ Error: Ingestion failed
+
+2026-04-19 21:37:20.246976 - ❌ Error: Ingestion failed
+
+2026-04-19 21:37:50.250670 - 🚀 Pipeline started
+2026-04-19 21:37:50.250670 - 🚀 Pipeline started
+2026-04-19 21:37:50.316785 - ❌ Error: Ingestion failed
+
+2026-04-19 21:38:20.322013 - 🚀 Pipeline started
+2026-04-19 21:38:20.396426 - ❌ Error: Ingestion failed
+
+2026-04-19 21:38:50.403067 - 🚀 Pipeline started
+2026-04-19 21:38:50.404102 - 🚀 Pipeline started
+2026-04-19 21:38:50.505297 - ❌ Error: Ingestion failed
+
+2026-04-19 21:39:20.507075 - 🚀 Pipeline started
+2026-04-19 21:39:20.620458 - ❌ Error: Ingestion failed
+
+2026-04-19 21:39:50.628476 - 🚀 Pipeline started
+2026-04-19 21:39:50.628476 - 🚀 Pipeline started
+2026-04-19 21:39:50.714265 - ❌ Error: Ingestion failed
+
+2026-04-19 21:39:50.714265 - ❌ Error: Ingestion failed
+
+2026-04-19 21:40:20.720671 - 🚀 Pipeline started
+2026-04-19 21:40:20.723613 - 🚀 Pipeline started
+2026-04-19 21:40:20.855814 - ❌ Error: Ingestion failed
+
+2026-04-19 21:40:50.863312 - 🚀 Pipeline started
+2026-04-19 21:40:50.863312 - 🚀 Pipeline started
+2026-04-19 21:40:50.999023 - ❌ Error: Ingestion failed
+
+2026-04-19 21:41:21.001308 - 🚀 Pipeline started
+2026-04-19 21:41:21.001308 - 🚀 Pipeline started
+2026-04-19 21:41:21.106528 - ❌ Error: Ingestion failed
+
+2026-04-19 21:41:21.106528 - ❌ Error: Ingestion failed
+
+2026-04-19 21:41:51.110117 - 🚀 Pipeline started
+2026-04-19 21:41:51.231518 - ❌ Error: Ingestion failed
+
+2026-04-19 21:42:21.238249 - 🚀 Pipeline started
+2026-04-19 21:42:21.238249 - 🚀 Pipeline started
+2026-04-19 21:42:21.356814 - ❌ Error: Ingestion failed
+
+2026-04-19 21:42:21.356814 - ❌ Error: Ingestion failed
+
+2026-04-19 21:42:51.361086 - 🚀 Pipeline started
+2026-04-19 21:42:51.473740 - ❌ Error: Ingestion failed
+
+2026-04-19 21:43:21.477158 - 🚀 Pipeline started
+2026-04-19 21:43:21.594888 - ❌ Error: Ingestion failed
+
+2026-04-19 21:43:51.600690 - 🚀 Pipeline started
+2026-04-19 21:43:51.600690 - 🚀 Pipeline started
+2026-04-19 21:43:51.769162 - ❌ Error: Ingestion failed
+
+2026-04-19 21:43:51.779229 - ❌ Error: Ingestion failed
+
+2026-04-19 21:44:21.776589 - 🚀 Pipeline started
+2026-04-19 21:44:21.788387 - 🚀 Pipeline started
+2026-04-19 21:44:21.889027 - ❌ Error: Ingestion failed
+
+2026-04-19 21:44:21.902415 - ❌ Error: Ingestion failed
+
+2026-04-19 21:44:51.898044 - 🚀 Pipeline started
+2026-04-19 21:44:51.904436 - 🚀 Pipeline started
+2026-04-19 21:44:51.997180 - ❌ Error: Ingestion failed
+
+2026-04-19 21:44:51.997180 - ❌ Error: Ingestion failed
+
+2026-04-19 21:45:22.003441 - 🚀 Pipeline started
+2026-04-19 21:45:22.153531 - ❌ Error: Ingestion failed
+
+2026-04-19 21:45:22.153531 - ❌ Error: Ingestion failed
+
+2026-04-19 21:45:52.160209 - 🚀 Pipeline started
+2026-04-19 21:45:52.160209 - 🚀 Pipeline started
+2026-04-19 21:45:52.298812 - ❌ Error: Ingestion failed
+
+2026-04-20 22:25:55.428561 - 🚀 Pipeline started
+2026-04-20 22:25:55.505088 - ❌ Error: Ingestion failed
+
+2026-04-20 22:26:25.507147 - 🚀 Pipeline started
+2026-04-20 22:26:25.900897 - ❌ Error: Ingestion failed
+
+2026-04-20 22:26:55.913691 - 🚀 Pipeline started
+2026-04-20 22:26:56.028573 - ❌ Error: Ingestion failed
+
+2026-04-20 22:27:26.033665 - 🚀 Pipeline started
+2026-04-20 22:27:26.120785 - ❌ Error: Ingestion failed
+
+2026-04-20 22:27:56.125806 - 🚀 Pipeline started
+2026-04-20 22:27:56.200137 - ❌ Error: Ingestion failed
+
+2026-04-20 22:28:26.203235 - 🚀 Pipeline started
+2026-04-20 22:28:26.280976 - ❌ Error: Ingestion failed
+
+2026-04-20 22:28:56.282543 - 🚀 Pipeline started
+2026-04-20 22:28:56.358899 - ❌ Error: Ingestion failed
+
+2026-04-20 22:29:26.366271 - 🚀 Pipeline started
+2026-04-20 22:29:26.431850 - ❌ Error: Ingestion failed
+
+2026-04-20 22:29:56.442499 - 🚀 Pipeline started
+2026-04-20 22:29:56.535949 - ❌ Error: Ingestion failed
+
+2026-04-20 22:30:26.544552 - 🚀 Pipeline started
+2026-04-20 22:30:26.619877 - ❌ Error: Ingestion failed
+
+2026-04-20 22:30:56.621822 - 🚀 Pipeline started
+2026-04-20 22:30:56.693984 - ❌ Error: Ingestion failed
+
+2026-04-20 22:31:26.703564 - 🚀 Pipeline started
+2026-04-20 22:31:26.774212 - ❌ Error: Ingestion failed
+
+2026-04-20 22:31:56.776512 - 🚀 Pipeline started
+2026-04-20 22:31:56.899614 - ❌ Error: Ingestion failed
+
+2026-04-20 22:32:26.901903 - 🚀 Pipeline started
+2026-04-20 22:32:27.009544 - ❌ Error: Ingestion failed
+
+2026-04-20 22:32:57.018311 - 🚀 Pipeline started
+2026-04-20 22:32:57.090554 - ❌ Error: Ingestion failed
+
+2026-04-20 22:33:27.094395 - 🚀 Pipeline started
+2026-04-20 22:33:27.199697 - ❌ Error: Ingestion failed
+
+2026-04-20 22:33:57.203296 - 🚀 Pipeline started
+2026-04-20 22:33:57.399254 - ❌ Error: Ingestion failed
+
+2026-04-20 22:34:27.403706 - 🚀 Pipeline started
+2026-04-20 22:34:27.551253 - ❌ Error: Ingestion failed
+
+2026-04-20 22:34:57.560916 - 🚀 Pipeline started
+2026-04-20 22:34:57.719580 - ❌ Error: Ingestion failed
+
+2026-04-20 22:35:27.723834 - 🚀 Pipeline started
+2026-04-20 22:35:27.917444 - ❌ Error: Ingestion failed
+
+2026-04-20 22:35:57.930310 - 🚀 Pipeline started
+2026-04-20 22:35:58.080981 - ❌ Error: Ingestion failed
+
+2026-04-20 22:36:28.086754 - 🚀 Pipeline started
+2026-04-20 22:36:28.237095 - ❌ Error: Ingestion failed
+
+2026-04-20 22:36:58.243645 - 🚀 Pipeline started
+2026-04-20 22:36:58.399615 - ❌ Error: Ingestion failed
+
+2026-04-20 22:37:28.402382 - 🚀 Pipeline started
+2026-04-20 22:37:28.537170 - ❌ Error: Ingestion failed
+
+2026-04-20 22:37:58.542212 - 🚀 Pipeline started
+2026-04-20 22:37:58.629625 - ❌ Error: Ingestion failed
+
+2026-04-20 22:38:28.633479 - 🚀 Pipeline started
+2026-04-20 22:38:28.782930 - ❌ Error: Ingestion failed
+
+2026-04-20 22:38:58.789063 - 🚀 Pipeline started
+2026-04-20 22:38:58.889183 - ❌ Error: Ingestion failed
+
+2026-04-20 22:39:28.892628 - 🚀 Pipeline started
+2026-04-20 22:39:28.987420 - ❌ Error: Ingestion failed
+
+2026-04-20 22:39:58.989863 - 🚀 Pipeline started
+2026-04-20 22:39:59.061425 - ❌ Error: Ingestion failed
+
+2026-04-20 22:40:29.073964 - 🚀 Pipeline started
+2026-04-20 22:40:29.188909 - ❌ Error: Ingestion failed
+
+2026-04-20 22:40:59.197881 - 🚀 Pipeline started
+2026-04-20 22:40:59.270970 - ❌ Error: Ingestion failed
+
+2026-04-20 22:41:29.281444 - 🚀 Pipeline started
+2026-04-20 22:41:29.421381 - ❌ Error: Ingestion failed
+
+2026-04-20 22:41:59.430713 - 🚀 Pipeline started
+2026-04-20 22:41:59.553350 - ❌ Error: Ingestion failed
+
+2026-04-20 22:42:29.556976 - 🚀 Pipeline started
+2026-04-20 22:42:29.704981 - ❌ Error: Ingestion failed
+
+2026-04-20 22:42:59.706962 - 🚀 Pipeline started
+2026-04-20 22:42:59.811731 - ❌ Error: Ingestion failed
+
+2026-04-20 22:43:29.815593 - 🚀 Pipeline started
+2026-04-20 22:43:29.947039 - ❌ Error: Ingestion failed
+
+2026-04-20 22:43:59.951654 - 🚀 Pipeline started
+2026-04-20 22:44:00.110702 - ❌ Error: Ingestion failed
+
+2026-04-20 22:44:30.126308 - 🚀 Pipeline started
+2026-04-20 22:44:30.197150 - ❌ Error: Ingestion failed
+
+2026-04-20 22:45:00.204685 - 🚀 Pipeline started
+2026-04-20 22:45:00.278015 - ❌ Error: Ingestion failed
+
+2026-04-20 22:45:30.280707 - 🚀 Pipeline started
+2026-04-20 22:45:30.426470 - ❌ Error: Ingestion failed
+
+2026-04-20 22:46:00.430507 - 🚀 Pipeline started
+2026-04-20 22:46:00.517830 - ❌ Error: Ingestion failed
+
+2026-04-20 22:46:30.524547 - 🚀 Pipeline started
+2026-04-20 22:46:30.616958 - ❌ Error: Ingestion failed
+
+2026-04-20 22:47:00.624039 - 🚀 Pipeline started
+2026-04-20 22:47:00.703410 - ❌ Error: Ingestion failed
+
+2026-04-20 22:47:30.704875 - 🚀 Pipeline started
+2026-04-20 22:47:30.824442 - ❌ Error: Ingestion failed
+
+2026-04-20 22:48:00.828128 - 🚀 Pipeline started
+2026-04-20 22:48:00.898011 - ❌ Error: Ingestion failed
+
+2026-04-20 22:48:30.907314 - 🚀 Pipeline started
+2026-04-20 22:48:31.015238 - ❌ Error: Ingestion failed
+
+2026-04-20 22:49:01.020712 - 🚀 Pipeline started
+2026-04-20 22:49:01.220572 - ❌ Error: Ingestion failed
+
+2026-04-20 22:49:31.240897 - 🚀 Pipeline started
+2026-04-20 22:49:31.349062 - ❌ Error: Ingestion failed
+
+2026-04-20 22:50:01.351552 - 🚀 Pipeline started
+2026-04-20 22:50:01.473506 - ❌ Error: Ingestion failed
+
+2026-04-20 22:50:31.486474 - 🚀 Pipeline started
+2026-04-20 22:50:31.609221 - ❌ Error: Ingestion failed
+
+2026-04-20 22:51:01.612739 - 🚀 Pipeline started
+2026-04-20 22:51:01.738130 - ❌ Error: Ingestion failed
+
+2026-04-20 22:51:31.740367 - 🚀 Pipeline started
+2026-04-20 22:51:31.916219 - ❌ Error: Ingestion failed
+
+2026-04-20 22:52:01.923933 - 🚀 Pipeline started
+2026-04-20 22:52:02.095492 - ❌ Error: Ingestion failed
+
+2026-04-20 22:52:32.100151 - 🚀 Pipeline started
+2026-04-20 22:52:32.296936 - ❌ Error: Ingestion failed
+
+2026-04-20 22:53:02.302045 - 🚀 Pipeline started
+2026-04-20 22:53:02.487690 - ❌ Error: Ingestion failed
+
+2026-04-20 22:53:32.492955 - 🚀 Pipeline started
+2026-04-20 22:53:32.704562 - ❌ Error: Ingestion failed
+
+2026-04-20 22:54:02.711724 - 🚀 Pipeline started
+2026-04-20 22:54:02.833772 - ❌ Error: Ingestion failed
+
+2026-04-20 22:54:32.840454 - 🚀 Pipeline started
+2026-04-20 22:54:33.051443 - ❌ Error: Ingestion failed
+
+2026-04-20 22:55:03.057184 - 🚀 Pipeline started
+2026-04-20 22:55:03.251661 - ❌ Error: Ingestion failed
+
+2026-04-20 22:55:33.254373 - 🚀 Pipeline started
+2026-04-20 22:55:33.435446 - ❌ Error: Ingestion failed
+
+2026-04-20 22:56:03.443364 - 🚀 Pipeline started
+2026-04-20 22:56:03.618534 - ❌ Error: Ingestion failed
+
+2026-04-20 22:56:33.622099 - 🚀 Pipeline started
+2026-04-20 22:56:33.795399 - ❌ Error: Ingestion failed
+
+2026-04-20 22:57:03.800282 - 🚀 Pipeline started
+2026-04-20 22:57:03.975636 - ❌ Error: Ingestion failed
+
+2026-04-20 22:57:33.980997 - 🚀 Pipeline started
+2026-04-20 22:57:34.153860 - ❌ Error: Ingestion failed
+
+2026-04-20 22:58:04.161258 - 🚀 Pipeline started
+2026-04-20 22:58:04.332905 - ❌ Error: Ingestion failed
+
+2026-04-20 22:58:34.339150 - 🚀 Pipeline started
+2026-04-20 22:58:34.524374 - ❌ Error: Ingestion failed
+
+2026-04-20 22:59:04.527907 - 🚀 Pipeline started
+2026-04-20 22:59:04.705293 - ❌ Error: Ingestion failed
+
+2026-04-20 22:59:34.707685 - 🚀 Pipeline started
+2026-04-20 22:59:34.885689 - ❌ Error: Ingestion failed
+
+2026-04-20 23:00:04.890347 - 🚀 Pipeline started
+2026-04-20 23:00:05.040175 - ❌ Error: Ingestion failed
+
+2026-04-20 23:00:35.042425 - 🚀 Pipeline started
+2026-04-20 23:00:35.230375 - ❌ Error: Ingestion failed
+
+2026-04-20 23:01:05.234111 - 🚀 Pipeline started
+2026-04-20 23:01:05.373896 - ❌ Error: Ingestion failed
+
+2026-04-20 23:01:35.377568 - 🚀 Pipeline started
+2026-04-20 23:01:35.523989 - ❌ Error: Ingestion failed
+
+2026-04-20 23:02:05.529798 - 🚀 Pipeline started
+2026-04-20 23:02:05.665692 - ❌ Error: Ingestion failed
+
+2026-04-20 23:02:35.669204 - 🚀 Pipeline started
+2026-04-20 23:02:35.809249 - ❌ Error: Ingestion failed
+
+2026-04-20 23:03:05.813351 - 🚀 Pipeline started
+2026-04-20 23:03:05.956603 - ❌ Error: Ingestion failed
+
+2026-04-20 23:03:35.959611 - 🚀 Pipeline started
+2026-04-20 23:03:36.113451 - ❌ Error: Ingestion failed
+
+2026-04-20 23:19:53.132902 - 🚀 Pipeline started
+2026-04-20 23:19:53.667643 - ❌ Error: Ingestion failed
+
+2026-04-20 23:30:34.848969 - 🚀 Pipeline started
+2026-04-20 23:30:35.052628 - ❌ Error: Ingestion failed
+
+2026-04-22 09:02:41.734016 - 🚀 Pipeline started
+2026-04-22 09:02:42.082443 - ❌ Error: Ingestion failed
+
+2026-04-22 09:03:12.087532 - 🚀 Pipeline started
+2026-04-22 09:03:12.247990 - ❌ Error: Ingestion failed
+
+2026-04-22 09:03:42.258081 - 🚀 Pipeline started
+2026-04-22 09:03:42.375997 - ❌ Error: Ingestion failed
+
+2026-04-22 09:04:12.382388 - 🚀 Pipeline started
+2026-04-22 09:04:12.495086 - ❌ Error: Ingestion failed
+
+2026-04-22 09:04:42.500244 - 🚀 Pipeline started
+2026-04-22 09:04:42.612609 - ❌ Error: Ingestion failed
+
+2026-04-22 12:27:30.452254 - 🚀 Pipeline started
+2026-04-22 12:27:30.528246 - ❌ Error: Ingestion failed
+
+2026-04-22 12:28:00.533534 - 🚀 Pipeline started
+2026-04-22 12:28:00.619401 - ❌ Error: Ingestion failed
+
+2026-04-22 12:28:30.621419 - 🚀 Pipeline started
+2026-04-22 12:28:30.706440 - ❌ Error: Ingestion failed
+
+2026-04-22 12:29:00.712241 - 🚀 Pipeline started
+2026-04-22 12:29:00.768468 - ❌ Error: Ingestion failed
+
+2026-04-22 12:29:30.779677 - 🚀 Pipeline started
+2026-04-22 12:29:30.861597 - ❌ Error: Ingestion failed
+
+2026-04-22 12:30:00.872372 - 🚀 Pipeline started
+2026-04-22 12:30:00.949583 - ❌ Error: Ingestion failed
+
+2026-04-22 12:30:30.952827 - 🚀 Pipeline started
+2026-04-22 12:30:31.027605 - ❌ Error: Ingestion failed
+
+2026-04-22 12:31:01.034128 - 🚀 Pipeline started
+2026-04-22 12:31:01.158951 - ❌ Error: Ingestion failed
+
+2026-04-22 12:31:31.162857 - 🚀 Pipeline started
+2026-04-22 12:31:31.300485 - ❌ Error: Ingestion failed
+
+2026-04-22 12:32:01.301978 - 🚀 Pipeline started
+2026-04-22 12:32:01.390959 - ❌ Error: Ingestion failed
+
+2026-04-22 12:32:31.397453 - 🚀 Pipeline started
+2026-04-22 12:32:31.492172 - ❌ Error: Ingestion failed
+
+2026-04-22 12:33:01.495770 - 🚀 Pipeline started
+2026-04-22 12:33:01.577945 - ❌ Error: Ingestion failed
+
+2026-04-22 12:33:31.589109 - 🚀 Pipeline started
+2026-04-22 12:33:31.679424 - ❌ Error: Ingestion failed
+
+2026-04-22 12:34:01.691951 - 🚀 Pipeline started
+2026-04-22 12:34:01.817779 - ❌ Error: Ingestion failed
+
+2026-04-22 12:34:40.368962 - 🚀 Pipeline started
+2026-04-22 12:34:40.715904 - ❌ Error: Ingestion failed
+
+2026-04-22 12:35:10.718010 - 🚀 Pipeline started
+2026-04-22 12:35:10.803982 - ❌ Error: Ingestion failed
+
+2026-04-22 12:35:40.816246 - 🚀 Pipeline started
+2026-04-22 12:35:40.906965 - ❌ Error: Ingestion failed
+
+2026-04-22 12:36:10.916617 - 🚀 Pipeline started
+2026-04-22 12:36:11.005383 - ❌ Error: Ingestion failed
+
+2026-04-22 12:36:41.015668 - 🚀 Pipeline started
+2026-04-22 12:36:41.105273 - ❌ Error: Ingestion failed
+
+2026-04-22 12:37:11.111586 - 🚀 Pipeline started
+2026-04-22 12:37:11.172479 - ❌ Error: Ingestion failed
+
+2026-04-22 12:37:41.178878 - 🚀 Pipeline started
+2026-04-22 12:37:41.240726 - ❌ Error: Ingestion failed
+
+2026-04-22 12:38:31.784313 - 🚀 Pipeline started
+2026-04-22 12:38:32.138098 - ❌ Error: Ingestion failed
+
+2026-04-22 12:40:25.396591 - 🚀 Pipeline started
+2026-04-22 12:40:25.494810 - ❌ Error: Ingestion failed
+
+2026-04-22 12:40:55.505248 - 🚀 Pipeline started
+2026-04-22 12:40:55.586058 - ❌ Error: Ingestion failed
+
+2026-04-22 12:41:25.593893 - 🚀 Pipeline started
+2026-04-22 12:41:25.677260 - ❌ Error: Ingestion failed
+
+2026-04-22 12:41:55.678589 - 🚀 Pipeline started
+2026-04-22 12:41:55.736205 - ❌ Error: Ingestion failed
+
+2026-04-22 12:42:25.749252 - 🚀 Pipeline started
+2026-04-22 12:42:25.820332 - ❌ Error: Ingestion failed
+
+2026-04-22 12:42:55.821993 - 🚀 Pipeline started
+2026-04-22 12:42:55.919785 - ❌ Error: Ingestion failed
+
+2026-04-22 12:43:25.920910 - 🚀 Pipeline started
+2026-04-22 12:43:26.014070 - ❌ Error: Ingestion failed
+
+2026-04-22 12:43:56.016562 - 🚀 Pipeline started
+2026-04-22 12:43:56.104817 - ❌ Error: Ingestion failed
+
+2026-04-22 12:44:26.114739 - 🚀 Pipeline started
+2026-04-22 12:44:26.213452 - ❌ Error: Ingestion failed
+
+2026-04-22 12:44:56.216586 - 🚀 Pipeline started
+2026-04-22 12:44:56.304962 - ❌ Error: Ingestion failed
+
+2026-04-22 12:45:26.315857 - 🚀 Pipeline started
+2026-04-22 12:45:26.379265 - ❌ Error: Ingestion failed
+
+2026-04-22 12:45:56.391123 - 🚀 Pipeline started
+2026-04-22 12:45:56.453695 - ❌ Error: Ingestion failed
+
+2026-04-22 12:46:26.466181 - 🚀 Pipeline started
+2026-04-22 12:46:26.566458 - ❌ Error: Ingestion failed
+
+2026-04-22 12:46:56.572072 - 🚀 Pipeline started
+2026-04-22 12:46:56.670521 - ❌ Error: Ingestion failed
+
+2026-04-22 12:47:26.672376 - 🚀 Pipeline started
+2026-04-22 12:47:26.759519 - ❌ Error: Ingestion failed
+
+2026-04-22 12:47:56.760771 - 🚀 Pipeline started
+2026-04-22 12:47:56.837517 - ❌ Error: Ingestion failed
+
+2026-04-22 12:48:26.843608 - 🚀 Pipeline started
+2026-04-22 12:48:26.932043 - ❌ Error: Ingestion failed
+
+2026-04-22 12:48:56.937151 - 🚀 Pipeline started
+2026-04-22 12:48:57.029414 - ❌ Error: Ingestion failed
+

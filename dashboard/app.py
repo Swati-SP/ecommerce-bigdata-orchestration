@@ -3,12 +3,61 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
+theme = st.toggle("🌙 Dark Mode")
+
+if theme:
+    bg_color = "#0E1117"
+    text_color = "white"
+else:
+    bg_color = "white"
+    text_color = "black"
+
+st.markdown(f"""
+    <style>
+    .stApp {{
+        background-color: {bg_color};
+        color: {text_color};
+    }}
+    </style>
+""", unsafe_allow_html=True)
+
+
 # ================= PAGE CONFIG =================
 st.set_page_config(page_title="E-commerce Dashboard", layout="wide")
 
 # ================= TITLE =================
 st.title("🛒 E-commerce Analytics Dashboard")
 st.markdown("Analyze customer behavior, spending trends, and business insights")
+
+# ================= DATA UPLOAD =================
+st.sidebar.header("📂 Upload Data")
+
+uploaded_file = st.sidebar.file_uploader("Upload CSV Dataset", type=["csv"])
+
+transactions = None  # 🔥 important
+
+if uploaded_file is not None:
+    df_uploaded = pd.read_csv(uploaded_file)
+
+    # 🔥 Detect dataset type
+    if "transaction_id" in df_uploaded.columns:
+        transactions = df_uploaded
+        st.success("Transaction dataset uploaded successfully!")
+
+        # Load default customer dataset
+        df = pd.read_csv("data/raw/ecommerce_data.csv")
+
+    else:
+        df = df_uploaded
+        st.success("Customer dataset uploaded successfully!")
+
+else:
+    df = pd.read_csv("data/raw/ecommerce_data.csv")
+    st.info("Using default dataset")
+# Preview
+st.subheader("📄 Dataset Preview")
+st.dataframe(df.head())
+st.write("Total rows in dataset:", len(df))
 
 # ================= REAL-TIME INPUT =================
 st.markdown("### ➕ Add New Customer (Real-Time Ingestion)")
@@ -47,8 +96,14 @@ with st.form("add_data_form"):
 
         new_df = pd.DataFrame([new_row])
 
-        # Save for pipeline
-        new_df.to_csv("data/raw/live_data.csv", mode='a', header=False, index=False)
+          # 👉 Merge with main dataset
+        df = pd.concat([df, new_df], ignore_index=True)
+
+        st.success("New customer added successfully!")
+        if st.checkbox("Show Full Dataset"):
+            st.dataframe(df)
+        else:
+            st.dataframe(df.tail())
 
         # ================= FEATURE ENGINEERING =================
         def customer_category(spend):
@@ -106,12 +161,40 @@ if "live_data" in st.session_state:
     df = pd.concat([df, st.session_state.live_data], ignore_index=True)
 
 # ================= SIDEBAR =================
-st.sidebar.header("🔍 Filter Data")
+st.sidebar.markdown("## 📊 Filters")
 
-city = st.sidebar.multiselect("Select City", df["city"].unique(), default=df["city"].unique())
-membership = st.sidebar.multiselect("Membership Type", df["membership_type"].unique(), default=df["membership_type"].unique())
-category = st.sidebar.multiselect("Customer Category", df["customer_category"].unique(), default=df["customer_category"].unique())
+# 🌆 City Filter (Collapsible)
+with st.sidebar.expander("🏙️ Select City", expanded=True):
+    city = st.multiselect(
+        "City",
+        df["city"].unique(),
+        default=df["city"].unique()[:2]  # show only 2 by default
+    )
 
+# 💳 Membership Filter
+with st.sidebar.expander("💳 Membership Type"):
+    membership = st.multiselect(
+        "Membership",
+        df["membership_type"].unique(),
+        default=df["membership_type"].unique()
+    )
+
+# 👥 Category Filter
+with st.sidebar.expander("👥 Customer Category"):
+    category = st.multiselect(
+        "Category",
+        df["customer_category"].unique(),
+        default=df["customer_category"].unique()
+    )
+
+# 🔄 Reset Button
+st.sidebar.markdown("---")
+if st.sidebar.button("🔄 Reset Filters"):
+    st.rerun()
+
+# 👩‍💻 Footer
+st.sidebar.markdown("---")
+st.sidebar.write("👩‍💻 Developed by Swati")
 # ================= FILTER =================
 filtered_df = df[
     (df["city"].isin(city)) &
@@ -253,18 +336,332 @@ if page == "Customer Analysis":
     st.dataframe(filtered_df)
 
 elif page == "Transaction Analysis":
+    
+    import plotly.express as px
+    import plotly.graph_objects as go
+
     st.title("💳 Transaction Analysis")
-    if "amount" in df.columns:
-        st.bar_chart(df.groupby("date")["amount"].sum())
-    else:
-        st.warning("Transaction data not available")
+
+    try:
+        txn_df = pd.read_csv("data/raw/transactions.csv")
+        txn_df["date"] = pd.to_datetime(txn_df["date"])
+
+                # 📥 DOWNLOAD BUTTON
+        
+
+        csv = txn_df.to_csv(index=False).encode('utf-8')
+
+        col1, col2 = st.columns([7,3])
+
+        with col2:
+            st.markdown("""
+            <style>
+            .download-btn {
+                background-color: #6C63FF;
+                color: white;
+                padding: 10px 18px;
+                border-radius: 8px;
+                text-align: center;
+                font-weight: bold;
+             }
+        
+            </style>
+          """, unsafe_allow_html=True)
+
+            st.download_button(
+            label="⬇️ Download Report",
+            data=csv,
+            file_name="transaction_report.csv",
+            mime="text/csv"
+         )
+            
+        # ================= KPIs (COLORFUL CARDS) =================
+        st.markdown("### 📊 Key Metrics")
+
+        col1, col2, col3 = st.columns(3)
+
+        col1.markdown(f"""
+        <div style='background-color:#E3F2FD;padding:15px;border-radius:10px'>
+        <h4>Total Transactions</h4>
+        <h2>{len(txn_df)}</h2>
+        </div>
+        """, unsafe_allow_html=True)
+
+        col2.markdown(f"""
+        <div style='background-color:#E8F5E9;padding:15px;border-radius:10px'>
+        <h4>Total Revenue</h4>
+        <h2>₹{txn_df['amount'].sum():,.0f}</h2>
+        </div>
+        """, unsafe_allow_html=True)
+
+        col3.markdown(f"""
+        <div style='background-color:#FFF3E0;padding:15px;border-radius:10px'>
+        <h4>Avg Transaction</h4>
+        <h2>₹{txn_df['amount'].mean():.2f}</h2>
+        </div>
+        """, unsafe_allow_html=True)
+
+        st.markdown("---")
+        
+
+        # ================= MONTHLY TREND (PREMIUM UI) =================
+        st.subheader("📈 Revenue Over Time")
+
+        import plotly.graph_objects as go
+
+        txn_df["month"] = txn_df["date"].dt.strftime("%b %Y")
+        monthly = txn_df.groupby("month")["amount"].sum().reset_index()
+
+        fig = go.Figure()
+
+        fig.add_trace(go.Scatter(
+        x=monthly["month"],
+        y=monthly["amount"],
+        mode='lines+markers',
+        line=dict(color='#6C63FF', width=3),
+        marker=dict(size=8, color='#6C63FF'),
+        fill='tozeroy',
+        fillcolor='rgba(108, 99, 255, 0.2)'
+    ))
+
+        fig.update_layout(
+        title="Revenue Trend",
+        xaxis_title="Month",
+        yaxis_title="Revenue",
+        template="plotly_white"
+     )
+
+        st.plotly_chart(fig, use_container_width=True)
+
+
+        # ================= PAYMENT METHOD / DISTRIBUTION =================
+        st.subheader("💳 Transactions Distribution")
+
+        txn_df["day"] = txn_df["date"].dt.day_name()
+
+        dist = txn_df["day"].value_counts().reset_index()
+        dist.columns = ["day", "count"]
+
+        import plotly.express as px
+
+        fig_pie = px.pie(
+        dist,
+        names="day",
+        values="count",
+        hole=0.4,
+        color_discrete_sequence=px.colors.qualitative.Set3
+     )
+
+        st.plotly_chart(fig_pie, use_container_width=True)
+
+     # ================= TOP CUSTOMERS =================
+        st.subheader("🏆 Top Customers by Revenue")
+
+        top_customers = txn_df.groupby("customer_id")["amount"].sum().sort_values(ascending=False).head(5).reset_index()
+
+        import plotly.express as px
+
+        fig_top = px.bar(
+        top_customers,
+        x="amount",
+        y="customer_id",
+        orientation='h',
+        color="amount",
+        color_continuous_scale="plasma"
+     )
+
+        st.plotly_chart(fig_top, use_container_width=True)
+
+        # ================= DAY OF WEEK =================
+        st.subheader("📅 Transactions by Day of Week")
+
+        txn_df["day"] = txn_df["date"].dt.day_name()
+
+        day_data = txn_df["day"].value_counts().reset_index()
+        day_data.columns = ["day", "count"]
+
+        fig_day = px.bar(
+        day_data,
+        x="day",
+        y="count",
+        color="count",
+        color_continuous_scale="blues"
+     )
+
+        st.plotly_chart(fig_day, use_container_width=True)
+
+        col1, col2 = st.columns(2)
+
+        with col1:
+            st.subheader("🏆 Top Customers")
+
+            if transactions is not None:
+                top_customers = (
+                transactions.groupby("customer_id")["amount"]
+                .sum()
+                .sort_values(ascending=False)
+                .head(5)
+              )
+
+                st.dataframe(top_customers)
+
+            else:
+                 st.info("Upload transaction dataset to view top customers")
+
+        # ================= HIGH VALUE =================
+        st.subheader("⚠️ High Value Transactions")
+
+        if transactions is not None:
+            high_txn = transactions[transactions["amount"] > 400]
+
+            if not high_txn.empty:
+                st.dataframe(high_txn)
+            else:
+                st.info("No high value transactions")
+
+        else:
+            st.info("Upload transaction dataset to view high value transactions")
+        # ================= INSIGHTS =================
+        st.markdown("### 🧠 Key Insights")
+
+        peak_month = monthly.loc[monthly["amount"].idxmax()]["month"]
+
+        st.success(f"📈 Highest revenue in {peak_month}")
+
+    except:
+        st.info("Upload transaction dataset to view top customers")
 
 elif page == "Product Analysis":
+
+    import plotly.express as px
+    import plotly.graph_objects as go
+
     st.title("📦 Product Analysis")
-    if "category" in df.columns:
-        st.bar_chart(df.groupby("category")["amount"].sum())
-    else:
-        st.warning("Product data not available")
+
+    try:
+        product_df = pd.read_csv("data/raw/products.csv")
+
+        # ================= DOWNLOAD BUTTON =================
+        csv = product_df.to_csv(index=False).encode('utf-8')
+
+        col1, col2 = st.columns([8,2])
+        with col2:
+            st.download_button(
+                label="⬇️ Download Report",
+                data=csv,
+                file_name="product_report.csv",
+                mime="text/csv"
+            )
+
+        # ================= KPI CARDS =================
+        st.markdown("### 📊 Key Metrics")
+
+        avg_price = product_df["price"].mean()
+        max_price = product_df["price"].max()
+        min_price = product_df["price"].min()
+
+        c1, c2, c3 = st.columns(3)
+
+        c1.markdown(f"""
+        <div style='background-color:#E3F2FD;padding:15px;border-radius:10px'>
+        <h4>Avg Price</h4>
+        <h2>₹{avg_price:.2f}</h2>
+        </div>
+        """, unsafe_allow_html=True)
+
+        c2.markdown(f"""
+        <div style='background-color:#E8F5E9;padding:15px;border-radius:10px'>
+        <h4>Max Price</h4>
+        <h2>₹{max_price:.0f}</h2>
+        </div>
+        """, unsafe_allow_html=True)
+
+        c3.markdown(f"""
+        <div style='background-color:#FFF3E0;padding:15px;border-radius:10px'>
+        <h4>Min Price</h4>
+        <h2>₹{min_price:.0f}</h2>
+        </div>
+        """, unsafe_allow_html=True)
+
+        st.markdown("---")
+
+        # ================= CATEGORY DISTRIBUTION =================
+        st.subheader("📦 Category Distribution")
+
+        cat_dist = product_df["category"].value_counts().reset_index()
+        cat_dist.columns = ["category", "count"]
+
+        fig_pie = px.pie(
+            cat_dist,
+            names="category",
+            values="count",
+            hole=0.4,
+            color_discrete_sequence=px.colors.qualitative.Set3
+        )
+
+        st.plotly_chart(fig_pie, use_container_width=True)
+
+        # ================= CATEGORY PRICE =================
+        st.subheader("💰 Category-wise Revenue")
+
+        cat_price = product_df.groupby("category")["price"].sum().reset_index()
+
+        fig_bar = px.bar(
+            cat_price,
+            x="category",
+            y="price",
+            color="price",
+            color_continuous_scale="viridis"
+        )
+
+        st.plotly_chart(fig_bar, use_container_width=True)
+
+        # ================= TOP PRODUCTS =================
+        st.subheader("🏆 Top Products")
+
+        top_products = product_df.sort_values(by="price", ascending=False).head(5)
+
+        fig_top = px.bar(
+            top_products,
+            x="price",
+            y="product_id",
+            orientation='h',
+            color="price",
+            color_continuous_scale="plasma"
+        )
+
+        st.plotly_chart(fig_top, use_container_width=True)
+
+        # ================= PRICE DISTRIBUTION =================
+        st.subheader("📈 Price Distribution")
+
+        fig_hist = px.histogram(
+          product_df,
+          x="price",
+          nbins=10,
+          color_discrete_sequence=["#6C63FF"]  # purple theme
+         )
+
+        st.plotly_chart(fig_hist, use_container_width=True)
+
+        # ================= HIGH VALUE PRODUCTS =================
+        st.subheader("⚠️ High Price Products")
+
+        high_price = product_df[product_df["price"] > product_df["price"].mean()]
+
+        st.dataframe(high_price.head(10))
+
+        # ================= INSIGHTS =================
+        st.subheader("🧠 Key Insights")
+
+        top_category = cat_price.sort_values(by="price", ascending=False).iloc[0]["category"]
+
+        st.success(f"💰 {top_category} category generates highest revenue")
+        st.info(f"📊 Average product price is ₹{avg_price:.2f}")
+        st.warning(f"⚠️ {len(high_price)} products are priced above average")
+
+    except:
+        st.error("❌ Product data not found")
 
 # ================= AI CHATBOT =================
 st.markdown("### 🤖 AI Assistant")
@@ -274,8 +671,29 @@ question = st.text_input("Ask something about your data")
 if question:
     q = question.lower()
 
-    # 💰 Revenue / Spending
-    if "revenue" in q or "spend" in q or "spending" in q:
+    # 📈 Month Revenue (PUT FIRST - IMPORTANT)
+    if "month" in q and "revenue" in q:
+        txn_df["month"] = txn_df["date"].dt.strftime("%b %Y")
+        monthly = txn_df.groupby("month")["amount"].sum()
+        max_month = monthly.idxmax()
+        st.write(f"📈 Highest revenue is in {max_month}")
+
+    # 💰 Total Revenue
+    elif "total revenue" in q:
+        st.write(f"💰 Total revenue is ₹{txn_df['amount'].sum():,.0f}")
+
+    # 🏆 Top Customer
+    elif "top customer" in q:
+        top = txn_df.groupby("customer_id")["amount"].sum().idxmax()
+        st.write(f"🏆 Top customer is ID {top}")
+
+    # 📅 Day-wise
+    elif "day" in q:
+        day = txn_df["date"].dt.day_name().value_counts().idxmax()
+        st.write(f"📅 Most transactions happen on {day}")
+
+    # 💰 City Revenue
+    elif "revenue" in q or "spend" in q or "spending" in q:
         top_city = filtered_df.groupby("city")["total_spend"].sum().idxmax()
         st.write(f"💰 Highest spending comes from {top_city}")
 
@@ -294,8 +712,7 @@ if question:
         st.write(f"⭐ Average rating is {avg_rating:.2f}")
 
     else:
-        st.write("🤖 Try asking about revenue, spending, churn, customers, or rating")
-
+        st.write("🤖 Try asking about revenue, month, customer, churn, or transactions")
 # ================= FOOTER =================
 st.markdown("---")
 st.markdown("🚀 Developed by Swati Prajapati | Big Data Orchestration Project")
